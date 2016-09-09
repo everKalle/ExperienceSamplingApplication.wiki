@@ -3,4 +3,5 @@ Tere tulemast Kogemuse väljavõtte meetodi rakenduse wikisse.
 [Projekti püstitus](https://courses.cs.ut.ee/MTAT.03.138/2015_fall/uploads/Main/ExperienceSamplingApplicationForAndroid.pdf)
 
 [Funktsionaalsed nõuded](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Funktsionaalsed-n%C3%B5uded)
+
 [Mittefunktsionaalsed nõuded](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Mittefunktsionaalsed-n%C3%B5uded)
