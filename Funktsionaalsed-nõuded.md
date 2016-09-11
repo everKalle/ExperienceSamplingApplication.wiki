@@ -1,4 +1,5 @@
-Terminoloogia:
+### Terminoloogia:
+
 "piiks" - Androidi rakendus kuvab uuringus osalejale teate, kus palutakse küsimustikule vastata, vastamine N minutit edasi lükata või hetkel mitte vastata
 
 ## Androidi rakendus
