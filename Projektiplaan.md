@@ -5,9 +5,9 @@
 * Joosep Tenn - Android arendus, wiki korrashoid, disain, testimine 
 
 ### Suhtlusvahendid
-* Meeskonnasisene suhtlus - Discord, Facebook, ...
+* Meeskonnasisene suhtlus - Discord, Facebook, arutelud koolis, kohtumised vähemalt 2 korda nädalas
 * Kliendiga suhtlus - e-mail, telefonikõne, kohtumised kord nädalas
-* Mentoriga suhtlus - kohtumine kord nädalas
+* Mentoriga suhtlus - kohtumised kord nädalas, e-mail
 
 ### Töö protsess
 _//TODO: kirjeldada töö protsess_
