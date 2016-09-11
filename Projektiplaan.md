@@ -1,7 +1,7 @@
 ### Rollid projektis
-* Kalle Ever - _//TODO: määrata rollid_
-* Kaspar Kliimask -
-* Madis Kariler -
+* Kalle Ever - Projektijuht, back-end arendus
+* Kaspar Kliimask - _//TODO: määrata rollid_
+* Madis Kariler - _//TODO: määrata rollid_
 * Joosep Tenn - Android arendus, wiki korrashoid, disain, testimine 
 
 ### Suhtlusvahendid
