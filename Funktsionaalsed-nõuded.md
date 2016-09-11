@@ -11,9 +11,8 @@
     2. Kategooriate abil
     3. Kuupäevade abil
   2. Liituda sobiva(te) uuringu(te)ga
-3. Kasutaja peab saama uuringutega liituda
-4. Rakendus peab saama enne küsimuste esitamist kasutajalt nõusoleku
-5. Rakendus peab kasutajale küsimusi esitama vastavalt uuringu sätetele
+3. Rakendus peab saama enne küsimuste esitamist kasutajalt nõusoleku
+4. Rakendus peab kasutajale küsimusi esitama vastavalt uuringu sätetele
 5. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale väljalülitamise järgset sisselülitamist
 6. Rakendus sulgub, kui kasutaja soovib uuringu lõpetada või kui uuring saab läbi
 7. Kasutaja peab saama vaigistada alarme
