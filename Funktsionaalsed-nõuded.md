@@ -16,8 +16,7 @@
 3. Rakendus peab kasutajale märku andma uue küsimuste sessiooni ehk uue sündmuse algusest
   1. Märku andmine peab toimuma alarmiga
     1. Alarmi peab kasutaja saama konfigureerida
-      1. Kasutaja peab saama muuta alarmi helitugevust
-        1. Alarmi peab saama ka hääletuks panna
+      1. Kasutaja peab saama muuta alarmi helitugevust (ka hääletuks)
       2. Kasutajal peab olema võimalus valida endale sobiv alarm
         1. Lisaks helilistele alarmidele peab olema võimalik valida ka vibratsioon
   2. Kasutaja peab saama valida "ok" ja "refuse" vahel. Lisaks võib olla ka valik "postpone"
