@@ -24,14 +24,10 @@
     2. Valides "refuse" keeldub kasutaja küsimustele vastamast ning rakendus ei tohi küsimusi kasutajale esitada
     3. Valides "postpone" lükkab kasutaja küsimustele vastamise N minutit edasi ning küsimuste küsimine peab algama N minuti pärast
       1. Küsimuste edasilükkamise aeg peab sõltuma sellest, kuidas uuring on üles seatud
-4. Rakendus peab kasutajale küsimusi esitama vastavalt uuringu sätetele
+4. Rakendus peab kasutajale küsimusi esitama vastavalt uuringu sätetele (??)
 5. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale väljalülitamise järgset sisselülitamist
 6. Rakendus sulgub, kui kasutaja soovib uuringu lõpetada või kui uuring saab läbi
-7. Kasutaja peab saama vaigistada alarme
-8. Kasutaja peab saama valida alarmi
-9. Sündmuse korral peab rakendus kasutajale alarmiga märku andma
-10. Sündmuse korral peab kasutajal olema võimalik valida "ok", "refuse" ja "postpone" vahel (kirjeldada eraldi neid ka ?)
-11. ...
+7. ...
 ## Back-end (Veebirakendus)
 
 1. Login
