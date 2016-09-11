@@ -11,7 +11,6 @@
     2. Kategooriate abil
     3. Kuupäevade abil
   2. Liituda sobiva(te) uuringu(te)ga
-Kasutajal peab olema võimalik filtreerida uuringuid
 3. Kasutaja peab saama uuringutega liituda
 4. Rakendus peab saama enne küsimuste esitamist kasutajalt nõusoleku
 5. Rakendus peab kasutajale küsimusi esitama vastavalt uuringu sätetele
