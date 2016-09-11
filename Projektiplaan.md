@@ -2,7 +2,7 @@
 * Kalle Ever - _//TODO: määrata rollid_
 * Kaspar Kliimask -
 * Madis Kariler -
-* Joosep Tenn - Android arendaja, wiki korrashoid, disain 
+* Joosep Tenn - Android arendus, wiki korrashoid, disain, testimine 
 
 ### Suhtlusvahendid
 * Meeskonnasisene suhtlus - Discord, Facebook, ...
