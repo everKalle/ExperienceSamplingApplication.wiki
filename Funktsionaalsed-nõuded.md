@@ -6,10 +6,12 @@
 1. Login
 2. Kasutaja peab saama uuringutega liituda:
   1. Uuringute vaatesse navigeerimine
-  2. Uuringute filtreerimine:
+  2. Kasutaja peab saama filtreerida uuringuid:
     1. Märksõna abil
+      1. Süsteem peab tuvastama kõik uuringud, mille nimes esineb sisestaud märksõna
     2. Kategooriate abil
     3. Kuupäevade abil
+      1. Peab olema võimalik valida filtreerimiseks nii uuringu alguse kuupäev, lõpukuupäev kui ka ajavahemik (nt 01.01.2017 - 05.01.2017)
   2. Liituda sobiva(te) uuringu(te)ga
 3. Rakendus peab saama enne küsimuste esitamist kasutajalt nõusoleku
 4. Rakendus peab kasutajale küsimusi esitama vastavalt uuringu sätetele
