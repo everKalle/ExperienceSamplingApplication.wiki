@@ -4,7 +4,14 @@
 
 ## Androidi rakendus
 1. Login
-2. Kasutajal peab olema võimalik filtreerida uuringuid
+2. Uuringuga liitumine:
+  1. Uuringute vaatesse navigeerimine
+  2. Uuringute filtreerimine:
+    1. Märksõna abil
+    2. Kategooriate abil
+    3. Kuupäevade abil
+  2. Liituda sobiva(te) uuringu(te)ga
+Kasutajal peab olema võimalik filtreerida uuringuid
 3. Kasutaja peab saama uuringutega liituda
 4. Rakendus peab saama enne küsimuste esitamist kasutajalt nõusoleku
 5. Rakendus peab kasutajale küsimusi esitama vastavalt uuringu sätetele
