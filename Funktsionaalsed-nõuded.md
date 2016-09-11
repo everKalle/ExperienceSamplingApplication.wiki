@@ -3,9 +3,18 @@
 "piiks" - Androidi rakendus kuvab uuringus osalejale teate, kus palutakse küsimustikule vastata, vastamine N minutit edasi lükata või hetkel mitte vastata
 
 ## Androidi rakendus
-
-//TODO
-
+1. Login
+2. Kasutajal peab olema võimalik filtreerida uuringuid
+3. Kasutaja peab saama uuringutega liituda
+4. Rakendus peab saama enne küsimuste esitamist kasutajalt nõusoleku
+5. Rakendus peab kasutajale küsimusi esitama vastavalt uuringu sätetele
+5. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale väljalülitamise järgset sisselülitamist
+6. Rakendus sulgub, kui kasutaja soovib uuringu lõpetada või kui uuring saab läbi
+7. Kasutaja peab saama vaigistada alarme
+8. Kasutaja peab saama valida alarmi
+9. Sündmuse korral peab rakendus kasutajale alarmiga märku andma
+10. Sündmuse korral peab kasutajal olema võimalik valida "ok", "refuse" ja "postpone" vahel (kirjeldada eraldi neid ka ?)
+11. ...
 ## Back-end (Veebirakendus)
 
 1. Login
