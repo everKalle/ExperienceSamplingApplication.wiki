@@ -13,7 +13,16 @@
     3. Kuupäevade abil
       1. Peab olema võimalik valida filtreerimiseks nii uuringu alguse kuupäev, lõpukuupäev kui ka ajavahemik (nt 01.01.2017 - 05.01.2017)
   2. Liituda sobiva(te) uuringu(te)ga
-3. Rakendus peab saama enne küsimuste esitamist kasutajalt nõusoleku
+3. Rakendus peab kasutajale märku andma uue küsimuste sessiooni ehk uue sündmuse algusest
+  1. Märku andmine peab toimuma alarmiga
+    1. Alarmi peab kasutaja saama konfigureerida
+      1. Kasutaja peab saama muuta alarmi helitugevust
+      2. Kasutajal peab olema võimalus valida endale sobiv alarm
+  2. Kasutaja peab saama valida "ok" ja "refuse" vahel. Lisaks võib olla ka valik "postpone"
+    1. Valides "ok" nõustub kasutaja küsimustele vastama ning küsimuste küsimine peab pihta hakkama
+    2. Valides "refuse" keeldub kasutaja küsimustele vastamast ning rakendus ei tohi küsimusi kasutajale esitada
+    3. Valides "postpone" lükkab kasutaja küsimustele vastamise N minutit edasi ning küsimuste küsimine peab algama N minuti pärast
+      1. Küsimuste edasilükkamise aeg peab sõltuma sellest, kuidas uuring on üles seatud
 4. Rakendus peab kasutajale küsimusi esitama vastavalt uuringu sätetele
 5. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale väljalülitamise järgset sisselülitamist
 6. Rakendus sulgub, kui kasutaja soovib uuringu lõpetada või kui uuring saab läbi
