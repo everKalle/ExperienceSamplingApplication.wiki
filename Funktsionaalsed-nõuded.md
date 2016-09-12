@@ -24,6 +24,7 @@
     2. Valides "refuse" keeldub kasutaja küsimustele vastamast ning rakendus ei tohi küsimusi kasutajale esitada
     3. Valides "postpone" lükkab kasutaja küsimustele vastamise N minutit edasi ning küsimuste küsimine peab algama N minuti pärast
       1. Küsimuste edasilükkamise aeg peab sõltuma sellest, kuidas uuring on üles seatud
+4. Kasutaja peab saama seadistada nn "piiksuvaba" perioodi, mille jooksul kasutajat ei tüüdata
 4. Rakendust peab olema võimalik seadistada küsimusi esitama kas suvalistel momentidel päeva jooksul või kindlaksmääratud aegadel
   1. See peab sõltuma sellest, kuidas uuring on üles seatud
 5. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale seadme väljalülitamise järgset sisselülitamist
