@@ -4,7 +4,7 @@
 
 ## Androidi rakendus
 1. Login
-2. Kasutaja peab saama uuringutega liituda:
+2. Kasutaja peab saama uuringutega liituda (mitmega):
   1. Uuringute vaatesse navigeerimine
   2. Kasutaja peab saama filtreerida uuringuid:
     1. Märksõna abil
