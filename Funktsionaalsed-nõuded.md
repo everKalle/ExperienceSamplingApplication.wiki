@@ -30,6 +30,7 @@
 6. Rakendus sulgub, kui kasutaja soovib uuringu lõpetada või kui uuring saab läbi
 7. Ajutiselt peab rakendus andmed salvestama telefoni mällu
   1. Andmed tuleb saata kas kord päevas või otsekohe peale andmete kogumist veebiserverile
+
 ## Back-end (Veebirakendus)
 
 1. Login
