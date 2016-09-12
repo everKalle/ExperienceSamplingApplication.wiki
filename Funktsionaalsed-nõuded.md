@@ -25,7 +25,7 @@
     3. Valides "postpone" lükkab kasutaja küsimustele vastamise N minutit edasi ning küsimuste küsimine peab algama N minuti pärast
       1. Küsimuste edasilükkamise aeg peab sõltuma sellest, kuidas uuring on üles seatud
 4. Rakendus peab kasutajale küsimusi esitama vastavalt uuringu sätetele (??)
-5. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale väljalülitamise järgset sisselülitamist
+5. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale seadme väljalülitamise järgset sisselülitamist
 6. Rakendus sulgub, kui kasutaja soovib uuringu lõpetada või kui uuring saab läbi
 7. ...
 ## Back-end (Veebirakendus)
@@ -52,6 +52,8 @@
         3. Küsimus mille vastuseks esitatakse helilindistus
   9. Lisada uuringusse nö "custom event"-e - tegevused, mille aega mõõdetakse (näiteks magamine, jooksmine):
     1. Määrata "custom event"-i nimi
-    2. Määrata kontrollaeg _//TODO: vajab selgitust_
+    2. Määrata kontrollaeg (kui sündmuse alustamisest on möödunud kontrollaeg, antakse kasutajale märku. Vajalik juhul kui uuringus osaleja unustab tegevuse lõpetada.)
 4. Anda teis(te)le konto(de)le ligipääs oma uuringule
 5. Laadida uuringu vastused alla CSV-failina
+6. Lubab teha päringu mis tagastab aktiivsete uuringute nimekirja
+7. Lubab teha päringu kindla uuringu kohta, tagastades uuringu küsimused ja "custom event"-id
