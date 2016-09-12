@@ -28,7 +28,8 @@
   1. See peab sõltuma sellest, kuidas uuring on üles seatud
 5. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale seadme väljalülitamise järgset sisselülitamist
 6. Rakendus sulgub, kui kasutaja soovib uuringu lõpetada või kui uuring saab läbi
-7. ...
+7. Ajutiselt peab rakendus andmed salvestama telefoni mällu
+  1. Andmed tuleb saata kas kord päevas või otsekohe peale andmete kogumist veebiserverile
 ## Back-end (Veebirakendus)
 
 1. Login
