@@ -48,7 +48,7 @@
 
 1. Login
 2. Ülemkontol peab olema võimalik luua uusi kontosid
-3. Uue uuringu loomine:
+3. Rakenduses peab olema võimalik luua uut uuringut, kusjuures uuringu loomisel peab olema võimalik:
   1. Määrata uuringu algus ja lõppkuupäev
   2. Määrata uuringu kestvus uuringus osaleja jaoks
   3. Määrata "piiksude" arv päevas
@@ -57,7 +57,7 @@
   6. Määrata vastamise edasilükkamise aeg minutites
   7. Keelata vastamise edasilükkamine
   8. Lisada uuringusse küsimusi:
-    1. Määrata küsimus.
+    1. Määrata küsimuse sisu.
     2. Järgnevad küsimuste tüübid peavad olema võimalikud:
       1. Valikvastusega küsimused:
         1. Peab olema võimalik määrata, et võimalik on valida mitu vastust
@@ -69,7 +69,7 @@
   9. Lisada uuringusse nö "custom event"-e - tegevused, mille aega mõõdetakse (näiteks magamine, jooksmine):
     1. Määrata "custom event"-i nimi
     2. Määrata kontrollaeg (kui sündmuse alustamisest on möödunud kontrollaeg, antakse kasutajale märku. Vajalik juhul kui uuringus osaleja unustab tegevuse lõpetada.)
-4. Anda teis(te)le konto(de)le ligipääs oma uuringule
-5. Laadida uuringu vastused alla CSV-failina
-6. Lubab teha päringu mis tagastab aktiivsete uuringute nimekirja
-7. Lubab teha päringu kindla uuringu kohta, tagastades uuringu küsimused ja "custom event"-id
+4. Rakenduses peab olema võimalik anda teis(te)le konto(de)le ligipääs oma uuringule
+5. Rakenduses peab saama alla laadida uuringu vastused alla CSV-failina
+6. Rakendus peab lubama teha päringu mis tagastab aktiivsete uuringute nimekirja
+7. Rakendus peab lubama teha päringu kindla uuringu kohta, tagastades uuringu küsimused ja "custom event"-id
