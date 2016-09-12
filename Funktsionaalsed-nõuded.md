@@ -31,6 +31,18 @@
 7. Rakendus sulgub, kui kasutaja soovib uuringu lõpetada või kui uuring saab läbi
 8. Ajutiselt peab rakendus andmed salvestama telefoni mällu
   1. Andmed tuleb saata kas kord päevas või otsekohe peale andmete kogumist veebiserverile
+    1. Andmed tuleks saata serverile turvaliselt (näiteks enkrüpteeritud kujul)
+9. Rakenduses peab olema "event" ikoon
+  1. Sellele ikoonile vajutades peab kasutaja saama valida "event" tüübi (näiteks jooksmine, jalutamine, ujumine jne) sõltuvalt sellest, kuidas uuring on üles seatud
+    1. Peale "event"-i tüübi määramist peab kasutaja vajutama "Start"
+      1. Nupule "Start" vajutamise aeg tuleb salvestada
+    2. Teadete ribasse ("Notification bar") peab ilmuma kirje "active event"
+      1. Kirje juures peab olema ka nupp "Stop", millega saab "event"-i peatada
+      2. "event"-i peatamisel tuleb "event"-i lõpuaeg salvestada
+      3. Samuti peab saama seadistada kontroll alarmi, kui "event" on kestnud rohkem kui X aega (näiteks kasutaja on jooksnud juba 7 tundi, aga pole ikka veel seda "event"-i lõpetanud)
+10. Rakendus peaks salvestama GPS-koordinaate, kui kasutaja nõustub
+11. Rakenduse peaks saama lisada erinevaid keele versioone (näiteks eesti, inglise, saksa)
+
 
 ## Back-end (Veebirakendus)
 
