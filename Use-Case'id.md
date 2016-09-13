@@ -13,6 +13,6 @@
 
 **- Eeltingimused:** Rakendus on avatud, kasutajal on ees vaade e-maili- ja parooliväljaga.       
 
-**- Järeltingimused:** Kasutaja on enda e-maili ning parooliga edukalt sisse loginud ning suunatud rakenduse avalehele.  
+**- Järeltingimused:** Kasutaja on enda e-maili ja parooliga edukalt sisse loginud ning on suunatud rakenduse avalehele.  
     
 
