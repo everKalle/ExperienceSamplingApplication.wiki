@@ -1,6 +1,6 @@
 // Work in progress
 
-## Use Case UC-1: Androidi rakendusse sisselogimine      
+## Use Case UC-A-1: Androidi rakendusse sisselogimine      
 
 
 **Seotud funktsionaalsed nõuded:**     
