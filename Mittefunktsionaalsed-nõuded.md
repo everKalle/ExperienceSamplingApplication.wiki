@@ -12,14 +12,14 @@
 
 # Projekti läbiviimiseks kasutatavad tehnoloogiad:
 
-Üldine:
-VCS: Github
+**Üldine:**
+* VCS: Github
 
-Veebirakendus:
-Raamistik: CodeIgniter + Bootstrap
-Testserver, CI: Amazon EC2
-Andmebaas: MySQL
+**Veebirakendus:**
+* Raamistik: CodeIgniter + Bootstrap
+* Testserver, CI: Amazon EC2
+* Andmebaas: MySQL
 
-Androidi rakendus:
-_//TODO: lisada raamistikud jms asjad_
-CI: GreenhouseCI
+**Androidi rakendus:**
+* _//TODO: lisada raamistikud jms asjad_
+* CI: GreenhouseCI
