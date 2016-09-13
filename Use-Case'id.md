@@ -16,7 +16,7 @@ Logida rakendusse sisse.
 1. Androidil baseeruv nutitelefon. ??         
 
 **Eeltingimused:**    
-1. Kasutajal on süsteemis vähemalt üks konto, mille e-mailist ning paroolist ta teadlik on    
+1. Kasutajal on süsteemis vähemalt üks konto, mille e-mailist ning paroolist on ta teadlik.    
 2. Rakendus on avatud ning kasutajal on ees vaade e-maili- ja parooliväljaga.        
 
 **Järeltingimused:** Kasutaja on enda e-maili ja parooliga edukalt sisse loginud ning on suunatud rakenduse avalehele.  
