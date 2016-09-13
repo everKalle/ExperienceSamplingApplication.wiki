@@ -23,6 +23,7 @@ Logida rakendusse sisse.
 1. Kasutaja on enda e-maili ja parooliga edukalt sisse loginud.    
 2. Kasutaja on suunatud rakenduse avalehele.     
     
+
 ### **Sündmused eduka stsenaariumi puhul**    
 
 <== 1. Rakendus küsib kasutaja käest e-maili aadressi ja parooli.    
