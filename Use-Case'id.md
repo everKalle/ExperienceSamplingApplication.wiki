@@ -11,8 +11,8 @@
 
 **- Participating Actors - tõlge??:** Androidil baseeruv nutitelefon. ??      
 
-**- Eeltingimused:** Rakendus on avatud, kasutajal on ees vaade e-maili- ja parooliväljaga.       
+**- Eeltingimused:** 1. Kasutajal on süsteemis vähemalt üks konto, mille e-maili ning parooli ta teab; 2. Rakendus on avatud ning kasutajal on ees vaade e-maili- ja parooliväljaga.       
 
 **- Järeltingimused:** Kasutaja on enda e-maili ja parooliga edukalt sisse loginud ning on suunatud rakenduse avalehele.  
     
-
+**- Sündmused eduka stsenaariumi puhul:** 
