@@ -19,6 +19,8 @@ Logida rakendusse sisse.
 1. Kasutajal on süsteemis vähemalt üks konto, mille e-mailist ning paroolist on ta teadlik.    
 2. Rakendus on avatud ning kasutajal on ees vaade e-maili- ja parooliväljaga.        
 
-**Järeltingimused:** Kasutaja on enda e-maili ja parooliga edukalt sisse loginud ning on suunatud rakenduse avalehele.  
+**Järeltingimused:**    
+1. Kasutaja on enda e-maili ja parooliga edukalt sisse loginud.    
+2. Kasutaja on suunatud rakenduse avalehele.     
     
 **Sündmused eduka stsenaariumi puhul:** 
