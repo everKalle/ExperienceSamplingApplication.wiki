@@ -9,7 +9,8 @@
 **- Tegevust sooritav(ad) isik(ud):**    
 1. Uuringus osaleja või isik, kes soovib mõnest uuringust osa võtta.      
  
-**- Tegevuse eesmärk:** Logida rakendusse sisse.      
+**- Tegevuse eesmärk:**   
+Logida rakendusse sisse.      
 
 **- Participating Actors - tõlge??:**     
 1. Androidil baseeruv nutitelefon. ??         
