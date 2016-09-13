@@ -14,7 +14,7 @@ Logida rakendusse sisse.
 
 **Participating Actors - tõlge??:**     
 1. Androidil baseeruv nutitelefon. ??         
-
+ˇˇˇ
 **Eeltingimused:**    
 1. Kasutajal on süsteemis vähemalt üks konto.    
 2. Rakendus on avatud ning kasutajal on ees vaade e-maili- ja parooliväljaga.        
