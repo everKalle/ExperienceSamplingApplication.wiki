@@ -1,7 +1,6 @@
 // Work in progress
 
 ## Use Case UC-1: Androidi rakendusse sisselogimine      
-
 ***
 **Seotud funktsionaalsed nõuded:** Androidi rakendus, funktsionaalne nõue nr 1.     
 **Tegevust sooritav(ad) isik(ud):** Uuringus osaleja või isik, kes soovib mõnest uuringust osa võtta.     
