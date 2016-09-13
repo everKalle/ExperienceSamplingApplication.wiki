@@ -32,7 +32,7 @@ Logida rakendusse sisse.
 
 ### **Sündmused alternatiivstsenaariumite puhul**    
 
-Alternatiivstsenaarium: Sisestatud e-maili aadress ja/või parool on valed:    
+**Alternatiivstsenaarium: Sisestatud e-maili aadress ja/või parool on valed**       
 <== 1. Süsteem (a) tuvastab et antud e-maili aadressi ja parooliga kontot ei eksisteeri ning (b) annab sellest kasutajale teada.    
 ==> 2. Kasutaja sisestab õige õige e-maili aadressi ja parooli.     
     3. Jätkub eduka stsenaariumi punktist 3.     
