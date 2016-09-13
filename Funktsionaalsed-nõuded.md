@@ -1,3 +1,27 @@
+# Projekti visioon
+
+## Miks antud süsteemi luuakse?
+
+Peamine eesmärk on võimaldada teadlastel teha uurimistööd. Lisaks sellele on võimalik, et antud süsteemi arendatakse edasi nutitelefoni- ja veebipõhiseks psühholoogilise- ja tervisenõustamise süsteemiks.
+
+## Kes süsteemi kasutab?
+
+**Veebirakendust** kasutavad teadlased
+
+**Androidi rakendust** kasutavad uuringutes osalejad
+
+## Mis tüüpi rakendusega on tegemist?
+
+Tegemist on kahe rakendusega:
+
+**Veebirakendus** võimaldab teadlastel koostada uuringuid ning hiljem nende vastused CSV failina alla laadida
+
+**Androidi rakendus** võimaldab uuringus osalejatel vastata uuringute küsimustele
+
+***
+
+# Funktsionaalsed nõuded
+
 ### Terminoloogia:
 
 "piiks" - Androidi rakendus kuvab uuringus osalejale teate, kus palutakse küsimustikule vastata, vastamine N minutit edasi lükata või hetkel mitte vastata
