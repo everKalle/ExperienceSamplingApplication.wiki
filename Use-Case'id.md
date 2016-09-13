@@ -3,16 +3,16 @@
 ## Use Case UC-1: Androidi rakendusse sisselogimine      
 
 
-* Seotud funktsionaalsed nõuded: Androidi rakendus, funktsionaalne nõue nr 1.     //parem viitamine teha
+**- Seotud funktsionaalsed nõuded:** Androidi rakendus, funktsionaalne nõue nr 1.     //parem viitamine teha
 
-**Tegevust sooritav(ad) isik(ud):** Uuringus osaleja või isik, kes soovib mõnest uuringust osa võtta.    
+**- Tegevust sooritav(ad) isik(ud):** Uuringus osaleja või isik, kes soovib mõnest uuringust osa võtta.    
  
-**Tegevuse eesmärk:** Logida rakendusse sisse.      
+**- Tegevuse eesmärk:** Logida rakendusse sisse.      
 
-**Participating Actors - tõlge??:** Androidil baseeruv nutitelefon. ??      
+**- Participating Actors - tõlge??:** Androidil baseeruv nutitelefon. ??      
 
-**Eeltingimused:** Rakendus on avatud, kasutajal on ees vaade e-maili- ja parooliväljaga.       
+**- Eeltingimused:** Rakendus on avatud, kasutajal on ees vaade e-maili- ja parooliväljaga.       
 
-**Järeltingimused:** Kasutaja on enda e-maili ning parooliga edukalt sisse loginud ning suunatud rakenduse avalehele.  
+**- Järeltingimused:** Kasutaja on enda e-maili ning parooliga edukalt sisse loginud ning suunatud rakenduse avalehele.  
     
 
