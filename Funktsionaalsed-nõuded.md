@@ -69,27 +69,15 @@ Tegemist on kahe rakendusega:
 
 1. Administraatoril peab olema rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-1-veebirakendusse-rakendusse-sisselogimine)
 2. Ülemkontol (Super-administraatoril) peab olema võimalik luua uusi kontosid
-3. Administraatoril peab olema võimalik luua uut uuringut, kusjuures uuringu loomisel peab olema võimalik:
-  1. Määrata uuringu algus ja lõppkuupäev
-  2. Määrata uuringu kestvus uuringus osaleja jaoks
-  3. Määrata "piiksude" arv päevas
-  4. Määrata minimaalne aeg kahe "piiksu" vahel
-  5. Määrata ajavahemik millal "piiksud" võivad toimuda (eg. 08:00 - 21:00)
-  6. Määrata vastamise edasilükkamise aeg minutites
-  7. Keelata vastamise edasilükkamine
-  8. Lisada uuringusse küsimusi:
-    1. Määrata küsimuse sisu.
-    2. Järgnevad küsimuste tüübid peavad olema võimalikud:
-      1. Valikvastusega küsimused:
-        1. Peab olema võimalik määrata, et võimalik on valida mitu vastust
-      2. Vabateksti küsimused
-      3. Järgnevad tüübid pole prioriteet, aga on nö nice-to-have:
-        1. Valikvastustega küsimus, kus vastusevariandid on pildid
-        2. Küsimus mille vastuseks esitatakse pilt
-        3. Küsimus mille vastuseks esitatakse helilindistus
-  9. Lisada uuringusse nö "custom event"-e - tegevused, mille aega mõõdetakse (näiteks magamine, jooksmine):
-    1. Määrata "custom event"-i nimi
-    2. Määrata kontrollaeg (kui sündmuse alustamisest on möödunud kontrollaeg, antakse kasutajale märku. Vajalik juhul kui uuringus osaleja unustab tegevuse lõpetada.)
+3. Administraatoril peab olema võimalik luua uut uuringut [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-3-uue-uuringu-loomine), kusjuures:
+  1. Järgnevad küsimuste tüübid peavad olema võimalikud:
+    1. Valikvastusega küsimused:
+    2. Vabateksti küsimused
+    3. Järgnevad tüübid pole prioriteet, aga on _nice-to-have_:
+      1. Valikvastustega küsimus, kus vastusevariandid on pildid
+      2. Küsimus mille vastuseks esitatakse pilt
+      3. Küsimus mille vastuseks esitatakse helilindistus
+  2. Administraatoril peab olema võimalik lisada uuringusse nö "custom event"-e - tegevused, mille aega mõõdetakse (näiteks magamine, jooksmine)
 4. Administraatoril peab olema võimalik anda teis(te)le administraatori(de)le ligipääs oma uuringule
 5. Administraatoril peab olema võimalik laadida uuringu tulemused alla CSV failina
 6. Rakendus peab lubama teha päringu mis tagastab aktiivsete uuringute nimekirja
