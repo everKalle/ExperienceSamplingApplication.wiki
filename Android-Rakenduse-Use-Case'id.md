@@ -1,5 +1,3 @@
-// Work in progress
-
 # Use Case UC-A-1: Androidi rakendusse sisselogimine      
 
 
