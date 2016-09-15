@@ -10,7 +10,7 @@
 1. Uuringus osaleja või isik, kes soovib mõnest uuringust osa võtta.      
  
 ### **Tegevuse eesmärk:**   
-Logida rakendusse sisse.      
+1. Logida rakendusse sisse.      
 
 ### **Participating Actors - tõlge??:**     
 1. Androidil baseeruv nutitelefon. ??         
