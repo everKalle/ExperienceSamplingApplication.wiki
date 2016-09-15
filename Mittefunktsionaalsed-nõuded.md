@@ -2,14 +2,12 @@
 
 ## Androidi rakendus
 
-1. Rakendus peaks töötama vähemalt 97%-l android telefonidest
-2. Kasutajakonto loomine ei tohi võtta kauem kui 3 minutit
-3. Esmakordsel kasutajal ei tohiks esimese uuringuga liitumine võtta rohkem kui 1 minut eeldustel, et ta teab, millistest uuringutest on huvitatud ning uuringud on saadaval
-4. Mitte rohkem, kui üks kasutaja kümnest (olenemata sellest, kas on algaja või mitte) ei tohiks hätta jääda alarmide seadistamisega (helitugevus, alarmi tüüp)
-5. Igast põhivaatest peab igasse teise põhivaatesse jõudma 2 puudutusega 
-6. Peale sisse logimist peab iga sätte muutmiseni jõudma maksimaalselt 3 puudutusega
-7. Küsimustele vastamine (protsess mitte vastuse mõtlemine) ei tohi valmistada raskuski vähemalt 90%-le kasutajatest
-8. Sellest, et kasutaja jaoks huvi pakkuvaid uuringuid ei ole, peab kasutaja teada saama vähemalt 2 minuti jooksul peale uuringute otsimise alustamist
+1. Kasutajakonto loomine ei tohi võtta kauem kui 3 minutit
+2. Esmakordsel kasutajal ei tohiks esimese uuringuga liitumine võtta rohkem kui 1 minut eeldustel, et ta teab, millistest uuringutest on huvitatud ning uuringud on saadaval
+3. Mitte rohkem, kui üks kasutaja kümnest (olenemata sellest, kas on algaja või mitte) ei tohiks hätta jääda alarmide seadistamisega (helitugevus, alarmi tüüp)
+4. Igast põhivaatest peab igasse teise põhivaatesse jõudma 2 puudutusega 
+5. Peale sisse logimist peab iga sätte muutmiseni jõudma maksimaalselt 3 puudutusega
+6. Sellest, et kasutaja jaoks huvi pakkuvaid uuringuid ei ole, peab kasutaja teada saama vähemalt 2 minuti jooksul peale uuringute otsimise alustamist
 
 ## Back-end (Veebirakendus)
 
