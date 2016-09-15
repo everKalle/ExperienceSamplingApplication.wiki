@@ -12,8 +12,8 @@
 ### **Tegevuse eesmärk:**   
 1. Logida rakendusse sisse.      
 
-### **Participating Actors - tõlge??:**     
-1. Androidil baseeruv nutitelefon. ??         
+### **Osalevad süsteemid:**     
+1. Androidil baseeruv nutitelefon.         
 
 ### **Eeltingimused:**    
 1. Kasutajal on süsteemis vähemalt üks konto.    
