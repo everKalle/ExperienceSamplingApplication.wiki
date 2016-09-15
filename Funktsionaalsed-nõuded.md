@@ -27,22 +27,15 @@ Tegemist on kahe rakendusega:
 "piiks" - Androidi rakendus kuvab uuringus osalejale teate, kus palutakse küsimustikule vastata, vastamine N minutit edasi lükata või hetkel mitte vastata
 
 ## Androidi rakendus
-1. Login
+1. Kasutajal peab olema rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli
 2. Kasutaja peab saama uuringutega liituda (mitmega):
-  1. Uuringute vaatesse navigeerimine
-  2. Kasutaja peab saama filtreerida uuringuid:
+  1. Kasutaja peab saama filtreerida uuringuid:
     1. Märksõna abil
-      1. Süsteem peab tuvastama kõik uuringud, mille nimes esineb sisestaud märksõna
-    2. Kategooriate abil
-    3. Kuupäevade abil
-      1. Peab olema võimalik valida filtreerimiseks nii uuringu alguse kuupäev, lõpukuupäev kui ka ajavahemik (nt 01.01.2017 - 05.01.2017)
-  2. Liituda sobiva(te) uuringu(te)ga
-3. Rakendus peab kasutajale märku andma uue küsimuste sessiooni ehk uue sündmuse algusest
+    2. Kuupäevade abil
+      1. Kasutajal peab olema võimalik valida filtreerimiseks nii uuringu alguse kuupäev, lõpukuupäev kui ka ajavahemik (nt 01.01.2017 - 05.01.2017)
+  2. Kasutaja peab saama iituda sobiva(te) uuringu(te)ga
+3. Kasutaja peab saama uue küsimuste sessiooni alguses märguande
   1. Märku andmine peab toimuma alarmiga
-    1. Alarmi peab kasutaja saama konfigureerida
-      1. Kasutaja peab saama muuta alarmi helitugevust (ka hääletuks)
-      2. Kasutajal peab olema võimalus valida endale sobiv alarm
-        1. Lisaks helilistele alarmidele peab olema võimalik valida ka vibratsioon
   2. Kasutaja peab saama valida "ok" ja "refuse" vahel. Lisaks võib olla ka valik "postpone"
     1. Valides "ok" nõustub kasutaja küsimustele vastama ning küsimuste küsimine peab pihta hakkama
     2. Valides "refuse" keeldub kasutaja küsimustele vastamast ning rakendus ei tohi küsimusi kasutajale esitada
@@ -64,15 +57,19 @@ Tegemist on kahe rakendusega:
       1. Kirje juures peab olema ka nupp "Stop", millega saab "event"-i peatada
       2. "event"-i peatamisel tuleb "event"-i lõpuaeg salvestada
       3. Samuti peab saama seadistada kontroll alarmi, kui "event" on kestnud rohkem kui X aega (näiteks kasutaja on jooksnud juba 7 tundi, aga pole ikka veel seda "event"-i lõpetanud)
-10. Rakendus peaks salvestama GPS-koordinaate, kui kasutaja nõustub
-11. Rakenduse peaks saama lisada erinevaid keele versioone (näiteks eesti, inglise, saksa)
+10. Kasutajal peab olema võimalik konfigureerida küsimustiku algust tähistavat alarmi
+  1. Kasutaja peab saama muuta alarmi helitugevust (ka hääletuks)
+  2. Kasutajal peab olema võimalus valida endale sobiv alarm
+    1. Lisaks helilistele alarmidele peab olema võimalik valida ka vibratsioon
+11. Rakendus peaks salvestama GPS-koordinaate, kui kasutaja nõustub
+12. Rakenduse peaks saama lisada erinevaid keele versioone (näiteks eesti, inglise, saksa)
 
 
 ## Back-end (Veebirakendus)
 
-1. Login
-2. Ülemkontol peab olema võimalik luua uusi kontosid
-3. Rakenduses peab olema võimalik luua uut uuringut, kusjuures uuringu loomisel peab olema võimalik:
+1. Administraatoril peab olema rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli
+2. Ülemkontol (Super-administraatoril) peab olema võimalik luua uusi kontosid
+3. Administraatoril peab olema võimalik luua uut uuringut, kusjuures uuringu loomisel peab olema võimalik:
   1. Määrata uuringu algus ja lõppkuupäev
   2. Määrata uuringu kestvus uuringus osaleja jaoks
   3. Määrata "piiksude" arv päevas
@@ -93,7 +90,7 @@ Tegemist on kahe rakendusega:
   9. Lisada uuringusse nö "custom event"-e - tegevused, mille aega mõõdetakse (näiteks magamine, jooksmine):
     1. Määrata "custom event"-i nimi
     2. Määrata kontrollaeg (kui sündmuse alustamisest on möödunud kontrollaeg, antakse kasutajale märku. Vajalik juhul kui uuringus osaleja unustab tegevuse lõpetada.)
-4. Rakenduses peab olema võimalik anda teis(te)le konto(de)le ligipääs oma uuringule
-5. Rakenduses peab saama alla laadida uuringu vastused alla CSV-failina
+4. Administraatoril peab olema võimalik anda teis(te)le administraatori(de)le ligipääs oma uuringule
+5. Administraatoril peab olema võimalik laadida uuringu tulemused alla CSV failina
 6. Rakendus peab lubama teha päringu mis tagastab aktiivsete uuringute nimekirja
 7. Rakendus peab lubama teha päringu kindla uuringu kohta, tagastades uuringu küsimused ja "custom event"-id
