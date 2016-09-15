@@ -1,9 +1,9 @@
 // Work in progress
 
-## Use Case UC-A-1: Androidi rakendusse sisselogimine      
+# Use Case UC-A-1: Androidi rakendusse sisselogimine      
 
 
-**Seotud funktsionaalsed nõuded:**     
+### **Seotud funktsionaalsed nõuded:**     
 1. Androidi rakenduse funktsionaalne nõue nr 1.     //parem viitamine teha   
 
 **Tegevust sooritav(ad) isik(ud):**    
