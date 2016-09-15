@@ -13,8 +13,8 @@
 
 ## Back-end (Veebirakendus)
 
-5. Rakendus peab suutma vastata vähemalt 100-le uuringute listi ja uuringute sisu päringule minutis
-6. Rakendus peab suutma vastu võtta vähemalt 100 uuringu vastust minutis
+5. Rakendus peab suutma vastata vähemalt 100-le uuringute listi ja uuringute sisu päringule sekundis
+6. Rakendus peab suutma vastu võtta vähemalt 100 uuringu vastust sekundis
 7. Üksiku küsimuse seadistamine ei tohi võtta kauem kui 2 minutit
 8. "Custom event"-i seadistamine ei tohi võtta kauem kui 1 minut.
 
