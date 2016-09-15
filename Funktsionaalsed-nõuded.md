@@ -27,7 +27,7 @@ Tegemist on kahe rakendusega:
 "piiks" - Androidi rakendus kuvab uuringus osalejale teate, kus palutakse küsimustikule vastata, vastamine N minutit edasi lükata või hetkel mitte vastata
 
 ## Androidi rakendus
-1. Kasutajal peab olema rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli
+1. Kasutajal peab olema rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-Rakenduse-Use-Case'id#use-case-uc-a-1-androidi-rakendusse-sisselogimine)
 2. Kasutaja peab saama uuringutega liituda (mitmega):
   1. Kasutaja peab saama filtreerida uuringuid:
     1. Märksõna abil
@@ -67,7 +67,7 @@ Tegemist on kahe rakendusega:
 
 ## Back-end (Veebirakendus)
 
-1. Administraatoril peab olema rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli
+1. Administraatoril peab olema rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-1-veebirakendusse-rakendusse-sisselogimine)
 2. Ülemkontol (Super-administraatoril) peab olema võimalik luua uusi kontosid
 3. Administraatoril peab olema võimalik luua uut uuringut, kusjuures uuringu loomisel peab olema võimalik:
   1. Määrata uuringu algus ja lõppkuupäev
