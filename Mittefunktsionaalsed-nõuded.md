@@ -8,6 +8,7 @@
 4. Igast põhivaatest peab igasse teise põhivaatesse jõudma 2 puudutusega 
 5. Peale sisse logimist peab iga sätte muutmiseni jõudma maksimaalselt 3 puudutusega
 6. Sellest, et kasutaja jaoks huvi pakkuvaid uuringuid ei ole, peab kasutaja teada saama vähemalt 2 minuti jooksul peale uuringute otsimise alustamist
+7. Peale seda kui kasutaja vajutab nupule, nõustumaks küsimustikule vastama, peaks kasutaja ette vastav küsimustik ilmuma vähemalt 5 sekundiga.
 
 ## Back-end (Veebirakendus)
 
