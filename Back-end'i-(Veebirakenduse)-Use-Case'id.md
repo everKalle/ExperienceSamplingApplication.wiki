@@ -2,10 +2,10 @@
 
 
 ### **Seotud funktsionaalsed nõuded:**     
-1. Back-endi funktsionaalne nõue 1   
+1. Back-endi funktsionaalne nõue 1.   
 
 ### **Tegevust sooritav(ad) isik(ud):**    
-1. Administraator      
+1. Administraator.      
  
 ### **Tegevuse eesmärk:**   
 1. Logida rakendusse sisse.      
@@ -14,19 +14,19 @@
 -        
 
 ### **Eeltingimused:**    
-1. Süsteemi andmebaasis on vähemalt üks kasutajakonto    
-2. Administraator pole süsteemi sisse logitud
-3. Administraator asub sisselogimise lehel        
+1. Süsteemi andmebaasis on vähemalt üks kasutajakonto.    
+2. Administraator pole süsteemi sisse logitud.
+3. Administraator asub sisselogimise lehel.        
 
 ### **Järeltingimused:**    
-1. Administraator on edukalt tuvastatud ning süsteemi sisse logitud 
+1. Administraator on edukalt tuvastatud ning süsteemi sisse logitud. 
     
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-<== 1. Süsteem küsib administraatori käest e-maili aadressi ja parooli     
-==> 2. Administraator sisestab oma e-maili aadressi ja parooli     
-<== 3. Süsteem (a) kontrollib et antud e-maili aadressi ja parooliga konto eksisteerib ja (b) logib kasutaja süsteemi sisse ning suunab avalehele  
+<== 1. Süsteem küsib administraatori käest e-maili aadressi ja parooli.     
+==> 2. Administraator sisestab oma e-maili aadressi ja parooli.     
+<== 3. Süsteem (a) kontrollib et antud e-maili aadressi ja parooliga konto eksisteerib ja (b) logib kasutaja süsteemi sisse ning suunab avalehele.  
 
 ## **Sündmused alternatiivstsenaariumite puhul**    
 
@@ -34,3 +34,120 @@
 <== 1. Süsteem (a) tuvastab et antud e-maili aadressi ja parooliga kontot ei eksisteeri ning (b) annab sellest administraatorile teada.    
 ==> 2. Administraator sisestab õige õige e-maili aadressi ja parooli.     
     3. Jätkub eduka stsenaariumi punktist 3.     
+
+***
+
+# Use Case UC-B-2: Uue adminstraatori konto loomine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Back-endi funktsionaalne nõue 2   
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Administraator      
+ 
+### **Tegevuse eesmärk:**   
+1. Luua uus administraatori konto      
+
+### **Participating Actors**  
+-        
+
+### **Eeltingimused:**    
+1. Süsteemi on sisse logitud ülemkontoga      
+
+### **Järeltingimused:**    
+_//TODO: järeltingimused_ 
+    
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+_//TODO: sündmused_
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+_//TODO: alternatiivstsenaariumid_  
+
+***
+
+# Use Case UC-B-3: Uue uuringu loomine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Back-endi funktsionaalne nõue 3.   
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Administraator.      
+ 
+### **Tegevuse eesmärk:**   
+1. Luua uus uuring.      
+
+### **Participating Actors**  
+-        
+
+### **Eeltingimused:**    
+1. Administraator on süsteemi sisse logitud.        
+
+### **Järeltingimused:**    
+1. Uus uuring on edukalt loodud. 
+    
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Administraator valib navigatsiooniribalt “Uus uuring”.     
+<== 2. Süsteem avab uuringu loomise lehe.     
+==> 3. Administraator sisestab uuringu nime.     
+==> 4. Administraator määrab (a) uuringu algus-ja lõppkuupäeva.  
+==> 5. Administraator määrab “piiksude” arvu päevas.  
+==> 6. Administraator määrab minimaalse aja kahe “piiksu” vahel.  
+==> 7. Administraator määrab ajavahemiku, millal “piiksud” võivad toimuda.  
+==> 8. Administraator määrab (a) vastamise edasilükkamise aja minutites või (b) keelab vastamise edasilükkamise.  
+==> 9. Administraator lisab uuringusse vähemalt ühe küsimuse.  
+==> 10. [VALIKULINE] Administraator lisab uuringusse ühe või rohkem “custom event”-i.   
+==> 11. Administraator vajutab nupul “Salvesta uuring”.  
+==> 12. Süsteem (a) kontrollib kas kohustuslikud väljad on täidetud ja (b) kas uuringus on vähemalt üks küsimus ning (c) salvestab uuringu andmed andmebaasi.   
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+### **3a. Administraator proovib navigeerida teisele lehele enne uuringu salvestamist**       
+==> 1. Administraator täidab vähemalt ühe välja ja/või lisab uuringusse küsimuse/”custom event”-i.    
+==> 2. Administraator üritab uuringu loomise lehelt teisele lehele navigeerida.    
+<== 3. Süsteem (a) annab administraatorile teada, et tal on salvestamata muudatusi ning (b) küsib administraatorilt äranavigeerimise kohta kinnitust.     
+==> 4. Administraator valib sobiva variandi.     
+<== 5a. Kui administraator valib uuringu loomise lehele jäämise jätkub uuringu loomine punktikst, kus see jäi pooleli.     
+<== 5b. Kui administraator valib uuringu loomise lehelt äranavigeerimise, siis süsteem (a) katkestab uuringu loomise ja (b) ei salvesta uuringu andmeid andmebaasi.     
+
+### **4a. Uuringu lõppkuupäev on varasem kui uuringu alguskuupäev**       
+==> 1. Administraator sisestab uuringu lõppkuupäevaks väärtuse mis eelneb, või on võrdne alguskuupäevaga.    
+<== 2. Süsteem annab administraatorile teada et uuringu lõppkuupäev on ebasobiv.    
+==> 3. Administraator muudab algus- ja/või lõppkuupäeva nii, et alguskuupäev eelneb lõppkuupäevale.      
+    4. Jätkub eduka stsenaariumi punktist 5. 
+
+### **4b. Uuringu algus- ja/või lõppkuupäev on varasem kui kuupäev uuringu loomise hetkel**       
+==> 1. Administraator sisestab uuringu algus ja/või lõppkuupäevaks väärtuse mis eelneb kuupäevale uuringu loomise hetkel.    
+<== 2. Süsteem annab administraatorile teada et uuringu algus- ja/või lõppkuupäev on ebasobiv.    
+==> 3. Administraator muudab algus/lõppkuupäeva nii, et need on (a) alguskuupäev on võrdne või suurem praegusest kuupäevast ja (b) lõppkuupäev on hilisem kui alguskuupäev.      
+    4. Jätkub eduka stsenaariumi punktist 5. 
+
+### **5a. Määratud "piiksude" arv ei mahu lubatud ajavahemiku sisse ära (arvestades minimaalset aega "piiksude" vahel)**       
+==> 1. Administraator määrab "piiksude" arvu, nendevahelise minimaalse aja ning nende toimumiste lubatud ajavahemiku nii, et määratud "piiksude" arv ei mahu lubatud ajavahemikku.   
+<== 2. Süsteem annab administraatorile teada, et antud väärtustel ei mahu kõik "piiksud" lubatud ajavahemikku.    
+==> 3. Administraator muudab "piiksude" arvu, minimaalset aega nende vahel ja/või lubatud ajavahemikku nii, et kõik "piiksud" mahuvad antud ajavahemiku sisse.      
+    4. Jätkub eduka stsenaariumi punktist 6. 
+
+### **7a. Uuringu edasilükkamine on lubatud, aga edasilükkamise aeg pole määratud.**       
+==> 1. Administraator lubab vastamise edasilükkamise, aga ei määra edasilükkamise aega.   
+<== 2. Süsteem annab administraatorile teada, vastamise edasilükkamine on lubatud, aga edasilükkamise aeg on määramata.    
+==> 3. Administraator määrab vastamise edasilükkamise aja või keelab vastamise edasilükkamise.      
+    4. Jätkub eduka stsenaariumi punktist 9. 
+
+### **11a. Mõni kohustuslikest väljadest on täitmata**       
+==> 1. Administraator jätab sammudel 3-8 mõne välja täitmata.    
+<== 2. Süsteem annab administraatorile teada millised väljad on tühjad.    
+==> 3. Administraator täidab nõutud väljad.      
+    4. Jätkub eduka stsenaariumi punktist 12.  
+
+### **11b. Uuringusse pole lisatud ühtegi küsimust**       
+==> 1. Administraator ei lisa sammul 9 ühtegi küsimust.    
+<== 2. Süsteem annab administraatorile teada, et uuringus puuduvad küsimused.    
+==> 3. Administraator lisab uuringusse vähemalt ühe küsimuse.      
+    4. Jätkub eduka stsenaariumi punktist 12. 
