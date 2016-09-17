@@ -2,7 +2,7 @@
 
 
 ### **Seotud funktsionaalsed nõuded:**     
-1. Androidi rakenduse funktsionaalne nõue nr 1.     //parem viitamine teha   
+1. Androidi rakenduse funktsionaalne nõue 1.  
 
 ### **Tegevust sooritav(ad) isik(ud):**    
 1. Uuringus osaleja või isik, kes soovib mõnest uuringust osa võtta.      
