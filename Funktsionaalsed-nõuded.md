@@ -33,7 +33,7 @@ Tegemist on kahe rakendusega:
     1. Märksõna abil
     2. Kuupäevade abil
       1. Kasutajal peab olema võimalik valida filtreerimiseks nii uuringu alguse kuupäev, lõpukuupäev kui ka ajavahemik (nt 01.01.2017 - 05.01.2017)
-  2. Kasutaja peab saama iituda sobiva(te) uuringu(te)ga
+  2. Kasutaja peab saama liituda sobiva(te) uuringu(te)ga
 3. Kasutaja peab saama uue küsimuste sessiooni alguses märguande
   1. Märku andmine peab toimuma alarmiga
   2. Kasutaja peab saama valida "ok" ja "refuse" vahel. Lisaks võib olla ka valik "postpone"
