@@ -27,7 +27,7 @@ Tegemist on kahe rakendusega:
 "piiks" - Androidi rakendus kuvab uuringus osalejale teate, kus palutakse küsimustikule vastata, vastamine N minutit edasi lükata või hetkel mitte vastata
 
 ## Androidi rakendus
-1. Kasutajal peab olema rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-Rakenduse-Use-Case'id#use-case-uc-a-1-androidi-rakendusse-sisselogimine)
+1. Kasutaja peab saama rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-Rakenduse-Use-Case'id#use-case-uc-a-1-androidi-rakendusse-sisselogimine)
 2. Kasutaja peab saama uuringutega liituda (mitmega):
   1. Kasutaja peab saama filtreerida uuringuid:
     1. Märksõna abil
@@ -45,24 +45,24 @@ Tegemist on kahe rakendusega:
 5. Kasutajale peab olema võimalik esitada küsimusi kas suvalistel momentidel päeva jooksul või kindlaksmääratud aegadel
   1. See peab sõltuma sellest, kuidas uuring on üles seatud
 6. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale seadme väljalülitamise järgset sisselülitamist
-7. Rakendus sulgub, kui kasutaja soovib uuringu lõpetada või kui uuring saab läbi
+7. Rakendus sulgub, kui kasutaja soovib viimase aktiivse uuringu lõpetada või kui viimane aktiivne uuring saab läbi
 8. Ajutiselt peab rakendus andmed salvestama telefoni mällu
   1. Andmed tuleb saata kas kord päevas või otsekohe peale andmete kogumist veebiserverile
     1. Andmed tuleks saata serverile turvaliselt (näiteks enkrüpteeritud kujul)
-9. Rakenduses peab olema "event" ikoon
+9. Kasutaja jaoks peab rakenduses olema "event" ikoon
   1. Sellele ikoonile vajutades peab kasutaja saama valida "event" tüübi (näiteks jooksmine, jalutamine, ujumine jne) sõltuvalt sellest, kuidas uuring on üles seatud
     1. Peale "event"-i tüübi määramist peab kasutaja vajutama "Start"
       1. Nupule "Start" vajutamise aeg tuleb salvestada
     2. Teadete ribasse ("Notification bar") peab ilmuma kirje "active event"
       1. Kirje juures peab olema ka nupp "Stop", millega saab "event"-i peatada
       2. "event"-i peatamisel tuleb "event"-i lõpuaeg salvestada
-      3. Samuti peab saama seadistada kontroll alarmi, kui "event" on kestnud rohkem kui X aega (näiteks kasutaja on jooksnud juba 7 tundi, aga pole ikka veel seda "event"-i lõpetanud)
+      3. Samuti peab uuringu ülesseadja saama seadistada kontroll alarmi, kui "event" on kestnud rohkem kui X aega (näiteks kasutaja on jooksnud juba 7 tundi, aga pole ikka veel seda "event"-i lõpetanud)
 10. Kasutajal peab olema võimalik konfigureerida küsimustiku algust tähistavat alarmi
   1. Kasutaja peab saama muuta alarmi helitugevust (ka hääletuks)
   2. Kasutajal peab olema võimalus valida endale sobiv alarm
     1. Lisaks helilistele alarmidele peab olema võimalik valida ka vibratsioon
 11. Rakendus peaks salvestama GPS-koordinaate, kui kasutaja nõustub
-12. Rakenduse peaks saama lisada erinevaid keele versioone (näiteks eesti, inglise, saksa)
+12. Kasutajal peab olema võimalik valida teine keel (näiteks eesti, inglise, saksa)
 
 
 ## Back-end (Veebirakendus)
