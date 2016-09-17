@@ -10,7 +10,7 @@
 ### **Tegevuse eesmärk:**   
 1. Logida rakendusse sisse.      
 
-### **Participating Actors**  
+### **Osalevad süsteemid**  
 -        
 
 ### **Eeltingimused:**    
@@ -49,7 +49,7 @@
 ### **Tegevuse eesmärk:**   
 1. Luua uus administraatori konto      
 
-### **Participating Actors**  
+### **Osalevad süsteemid**  
 -        
 
 ### **Eeltingimused:**    
@@ -81,7 +81,7 @@ _//TODO: alternatiivstsenaariumid_
 ### **Tegevuse eesmärk:**   
 1. Luua uus uuring.      
 
-### **Participating Actors**  
+### **Osalevad süsteemid**  
 -        
 
 ### **Eeltingimused:**    
