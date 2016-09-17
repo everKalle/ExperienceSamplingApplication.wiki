@@ -21,4 +21,5 @@ Kohtumisel käsitlesime järgmiseid teemasid:
 * Käisime üle funktsionaalsed nõuded, arutasime nende osasid aspekte
 * Kuidas ja millal GPS koordinaate salvestada, samuti teisi näitajaid
 * Näitasime esimesi veebirakenduse ja androidi rakenduse mockup'e.
+* Minimaalseks Androidi versiooniks peaks jääma 4.0.3 (IceCreamSandwich).
 * Samuti tulid jutuks ideed, mida rakenduses veel olla võiks
