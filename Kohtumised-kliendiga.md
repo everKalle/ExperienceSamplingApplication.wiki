@@ -21,3 +21,4 @@ Kohtumisel käsitlesime järgmiseid teemasid:
 * Käisime üle funktsionaalsed nõuded, arutasime nende osasid aspekte
 * Kuidas ja millal GPS koordinaate salvestada, samuti teisi näitajaid
 * Näitasime esimesi veebirakenduse ja androidi rakenduse mockup'e.
+* Samuti tulid jutuks ideed, mida rakenduses veel olla võiks
