@@ -42,7 +42,7 @@ Tegemist on kahe rakendusega:
     3. Valides "postpone" lükkab kasutaja küsimustele vastamise N minutit edasi ning küsimuste küsimine peab algama N minuti pärast
       1. Küsimuste edasilükkamise aeg peab sõltuma sellest, kuidas uuring on üles seatud
 4. Kasutaja peab saama seadistada nn "piiksuvaba" perioodi, mille jooksul kasutajat ei tüüdata
-5. Rakendust peab olema võimalik seadistada küsimusi esitama kas suvalistel momentidel päeva jooksul või kindlaksmääratud aegadel
+5. Kasutajale peab olema võimalik esitada küsimusi kas suvalistel momentidel päeva jooksul või kindlaksmääratud aegadel
   1. See peab sõltuma sellest, kuidas uuring on üles seatud
 6. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale seadme väljalülitamise järgset sisselülitamist
 7. Rakendus sulgub, kui kasutaja soovib uuringu lõpetada või kui uuring saab läbi
