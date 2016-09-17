@@ -13,6 +13,7 @@ Kohtumisel käsitlesime järgmiseid teemasid:
 * Edasine kontakt, kohtumiste sagedus
 
 
+***
 
 **16.09.16** - 40 minutit
 
