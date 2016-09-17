@@ -18,6 +18,6 @@ Kohtumisel käsitlesime järgmiseid teemasid:
 **16.09.16** - 40 minutit
 
 Kohtumisel käsitlesime järgmiseid teemasid:
-* Käisime üle funktsionaalsed nõuded
+* Käisime üle funktsionaalsed nõuded, arutasime nende osasid aspekte
 * Kuidas ja millal GPS koordinaate salvestada, samuti teisi näitajaid
 * Näitasime esimesi veebirakenduse ja androidi rakenduse mockup'e.
