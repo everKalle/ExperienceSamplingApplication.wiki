@@ -61,7 +61,7 @@ Tegemist on kahe rakendusega:
   1. Kasutaja peab saama muuta alarmi helitugevust (ka hääletuks)
   2. Kasutajal peab olema võimalus valida endale sobiv alarm
     1. Lisaks helilistele alarmidele peab olema võimalik valida ka vibratsioon
-11. Rakendus peaks salvestama GPS-koordinaate, kui kasutaja nõustub
+11. Kasutaja nõustumisel peab rakendus kasutaja GPS-koordinaate salvestama
 12. Kasutajal peab olema võimalik valida teine keel (näiteks eesti, inglise, saksa)
 
 
