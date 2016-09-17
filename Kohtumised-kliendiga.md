@@ -19,7 +19,7 @@ Kohtumisel käsitlesime järgmiseid teemasid:
 
 Kohtumisel käsitlesime järgmiseid teemasid:
 * Käisime üle funktsionaalsed nõuded, arutasime nende osasid aspekte
-* Uuringut luues saab looja valida kas tegu on n-ö avatud või kinnise uuringuga. St kasutaja saab vastavalt kas otse läbi Androidi rakenduse uuringuga liituda, või kutsub uuringu looja vaid kindlaid inimesi
+* Uuringut luues saab looja valida kas tegu on n-ö avatud või kinnise uuringuga. St kasutaja saab vastavalt kas otse läbi Androidi rakenduse uuringuga liituda, või kutsub uuringu looja ise inimesi
 * Kuidas ja millal GPS koordinaate salvestada, samuti teisi näitajaid
 * Näitasime esimesi veebirakenduse ja androidi rakenduse mockup'e.
 * Minimaalseks Androidi versiooniks peaks jääma 4.0.3 (IceCreamSandwich).
