@@ -11,3 +11,12 @@ Kohtumisel käsitlesime järgmiseid teemasid:
 * Vastamise edasilükkamine - peaks olema vaikimisi lubatud, vaikimisi aeg 10-15 minutit
 * Repositooriumi avalikkus
 * Edasine kontakt, kohtumiste sagedus
+
+
+
+**16.09.16** - 40 minutit
+
+Kohtumisel käsitlesime järgmiseid teemasid:
+*Käisime üle funktsionaalsed nõuded
+*Kuidas ja millal GPS koordinaate salvestada, samuti teisi näitajaid
+*Näitasime esimesi veebirakenduse ja androidi rakenduse mockup'e.
