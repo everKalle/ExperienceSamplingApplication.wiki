@@ -14,9 +14,9 @@ Peamine eesmärk on võimaldada teadlastel teha uurimistööd. Lisaks sellele on
 
 Tegemist on kahe rakendusega:
 
-**Veebirakendus** võimaldab teadlastel koostada uuringuid ning hiljem nende vastused CSV failina alla laadida
+**Veebirakendus** võimaldab teadlastel koostada uuringuid, mis sisaldavad küsimustikku ning vajaduse korral ka sündmusi (eg jooksmine, magamine), mille aega on võimalik uuringus osalejal mõõta. Uuringu tulemused saab laadida alla CSV failina.
 
-**Androidi rakendus** võimaldab uuringus osalejatel vastata uuringute küsimustele
+**Androidi rakendus** võimaldab uuringus osalejatel vastata uuringute küsimustele ning mõõta sündmuste aega
 
 ***
 
