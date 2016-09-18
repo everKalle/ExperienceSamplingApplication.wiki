@@ -4,8 +4,12 @@ Tere tulemast Kogemuse väljavõtte meetodi rakenduse wikisse.
 
 [Projektiplaan](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Projektiplaan)
 
+[Kohtumised kliendiga](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Kohtumised-kliendiga)
+
 ***
 
 [Funktsionaalsed nõuded](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Funktsionaalsed-n%C3%B5uded)
 
 [Mittefunktsionaalsed nõuded](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Mittefunktsionaalsed-n%C3%B5uded)
+
+[Back-Endi mockupid](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view)
