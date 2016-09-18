@@ -37,34 +37,54 @@
 3. Valmis on projektiplaan, esialgsed funktsionaalsed- ja mittefunktsionaalsed nõuded ning osad use case'id
 
 ### Iteratsioon 2
-**Android:**    
 
-1. Aktiivsete uuringute kuvamine     
-  1. Uuringust lahkumine   
-2. Küsimustikud    
-  1. Vabateksti ja valikvastustega tüübi küsimused    
-  2. Kuvamine   
-  3. Vastuste salvestamine telefoni mällu    
-  4. Teadete ribas uuest küsimustikust teavitamine (ok / refuse / postpone)    
-3. Seaded     
-  1. Alarmi seadistamine (heli ja/või vibratsioon)    
-  2. "Piiksuvaba" perioodi seadistamine    
-4. Töötav kasutaliides kõikidele 2. iteratsioonis implementeeritud funktsionaalsustele.    
-
-**Back-end:**    
-
-1. Sisselogimine
-2. Uuringute loomine
-  1. Uuringu sätted
-  2. Küsimuste lisamine
-  3. Sündmuste lisamine
-  4. Uuringu salvestamine
-3. Uuringute list
-4. Uuringute andmete vaatamine
+1. Android  
+  1. Aktiivsete uuringute kuvamine     
+    1. Uuringust lahkumine   
+  2. Küsimustikud    
+    1. Vabateksti ja valikvastustega tüübi küsimused    
+    2. Kuvamine   
+    3. Vastuste salvestamine telefoni mällu    
+    4. Teadete ribas uuest küsimustikust teavitamine (ok / refuse / postpone)    
+  3. Seaded     
+    1. Alarmi seadistamine (heli ja/või vibratsioon)    
+    2. "Piiksuvaba" perioodi seadistamine    
+  4. Töötav kasutaliides kõikidele 2. iteratsioonis implementeeritud funktsionaalsustele.      
+2. Back-end
+  1. Sisselogimine
+  2. Uuringute loomine
+    1. Uuringu sätted
+    2. Küsimuste lisamine
+    3. Sündmuste lisamine
+    4. Uuringu salvestamine
+  3. Uuringute list
+  4. Uuringute andmete vaatamine
 
 ### Iteratsioon 3
-**Android:**
-**Back-end:**
+
+1. Suhtlus Androidi rakenduse ja Back-endi vahel
+  1. Uuringute listi päring
+  2. Uuringu sisu päring
+  3. Uuringu vastuste edastus serverisse
+2. Android
+  1. Sisselogimine
+  2. Seaded
+    1. Keele valik
+  3. Uuringute otsimine
+    1. Filtreerimine erinevate parameetrite abil
+    2. Otsingutulemuste järjestamine
+  4. "Event"-ide käsitlemine
+    1. "Event"-i valimine
+    2. Ajakulu salvestamine
+    3. GPS-koordinaatide salvestamine
+    4. "Event"-i teadete ribasse ilmumine
+    5. "Event"-i peatamine
+3. Back-end
+  1. Uuringu muutmine/kustutamine
+  2. Uute administratiivkontode loomine
+  3. Uuringute ligipääsu jagamine
+  4. Uuringu tulemuste allalaadimine
+  5. Piiratud ligipääsuga uuringutesse osalejate lisamine
 
 ### Iteratsioon 4
 **Android:**
