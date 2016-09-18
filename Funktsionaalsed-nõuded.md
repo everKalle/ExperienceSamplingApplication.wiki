@@ -63,7 +63,7 @@ Tegemist on kahe rakendusega:
   2. Kasutajal peab olema võimalus valida endale sobiv alarm
     1. Lisaks helilistele alarmidele peab olema võimalik valida ka vibratsioon
 12. Kasutaja nõustumisel peab rakendus kasutaja GPS-koordinaate salvestama
-13. Kasutajal peab olema võimalik valida teine keel (näiteks eesti, inglise, saksa)
+13. Kasutajal peab olema võimalik valida teine keel (näiteks eesti, inglise, saksa) [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/40)
 
 
 ## Back-end (Veebirakendus)
