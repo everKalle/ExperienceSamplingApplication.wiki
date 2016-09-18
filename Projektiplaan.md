@@ -37,7 +37,7 @@
 3. Valmis on projektiplaan, esialgsed funktsionaalsed- ja mittefunktsionaalsed nõuded ning osad use case'id
 
 ### Iteratsioon 2
-**Android:**
+**Android:**    
 1. Aktiivsete uuringute kuvamine
 * Uuringust lahkumine
 **Back-end:**
