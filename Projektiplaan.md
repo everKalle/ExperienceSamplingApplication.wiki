@@ -10,4 +10,17 @@
 * Mentoriga suhtlus - kohtumised kord nädalas, e-mail
 
 ### Töö protsess
-_//TODO: kirjeldada töö protsess_
+Kuidas klient aru saab, mida me täpselt ehitame?
+* Räägime kliendiga ning veendume, et ta on lahendusega nõus.
+
+Kuidas me tiimisiseselt lahendusi ehitame (kes jagab ülesandeid, kes implementeerib jne)?
+* Projektijuht, kes tegeleb põhiliselt back-endiga jaotab põhiliselt selle haruga seonduvaid ülesanded. Androidi rakendusega seotud ülesandeid täpsustab ja jagab Androidi haru juht. Ülesannete jaotamine käib vastavalt defineeritud rollidele ning omavaheliste kokkulepete alusel. Meeskonna liige, kellele ülesanne on antud vastutab täielikult ülesande valmissaamise eest.
+
+Millal me otsustame, et mingi lahendus on väärt kliendile näitamist?
+* Funktsionaalsus on valmis kliendile demomiseks, kui selles puuduvad suuremad bug-id (väljaarvatud juhul kui “bug” on põhjustatud sellest, et mõni teine funktsionaalsus on veel implementeerimata)
+
+Kuidas me kliendilt tagasisidet saame?
+* Iganädalasel kohtumisel tutvustame kliendile selleks hetkeks tehtud tööd ning saame tagasisidet.
+
+Milline on meie definitsioon "valmis lahendusest"?
+* Kui funktsionaalsus töötab nii nagu oli ette nähtud ning puuduvad bug-id.
