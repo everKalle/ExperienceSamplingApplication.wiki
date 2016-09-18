@@ -28,5 +28,5 @@
 * Andmebaas: MySQL
 
 **Androidi rakendus:**
-* _//TODO: lisada raamistikud jms asjad_
+* Android Studio
 * CI: GreenhouseCI
