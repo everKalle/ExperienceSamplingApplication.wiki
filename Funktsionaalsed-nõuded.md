@@ -80,5 +80,6 @@ Tegemist on kahe rakendusega:
   2. Administraatoril peab olema võimalik lisada uuringusse nö "custom event"-e - tegevused, mille aega mõõdetakse (näiteks magamine, jooksmine)
 4. Administraatoril peab olema võimalik anda teis(te)le administraatori(de)le ligipääs oma uuringule
 5. Administraatoril peab olema võimalik laadida uuringu tulemused alla CSV failina
-6. Rakendus peab lubama teha päringu mis tagastab aktiivsete uuringute nimekirja
-7. Rakendus peab lubama teha päringu kindla uuringu kohta, tagastades uuringu küsimused ja "custom event"-id
+6. Administraatoril peab olema võimalik lisada piiratud ligipääsuga uuringu(te)sse osalejaid e-maili aadressi abil
+7. Rakendus peab lubama teha päringu mis tagastab aktiivsete uuringute nimekirja
+8. Rakendus peab lubama teha päringu kindla uuringu kohta, tagastades uuringu küsimused ja "custom event"-id
