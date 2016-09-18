@@ -96,7 +96,7 @@ _//TODO: alternatiivstsenaariumid_
 ==> 1. Administraator valib navigatsiooniribalt “Uus uuring”.     
 <== 2. Süsteem avab uuringu loomise lehe.     
 ==> 3. Administraator sisestab uuringu nime.     
-==> 4. Administraator määrab, kas uuring on avatud või suletud. 
+==> 4. Administraator määrab, kas uuring on avatud või suletud.    
 ==> 5. Administraator määrab (a) uuringu algus-ja lõppkuupäeva.  
 ==> 6. Administraator määrab “piiksude” arvu päevas.  
 ==> 7. Administraator määrab minimaalse aja kahe “piiksu” vahel.  
