@@ -14,7 +14,7 @@
 * Enne iteratsiooni lõppu tutvustame kliendile iteratsiooni jooksul tehtud tööd (näitame olemasolevaid vaateid või nende mockup’e, tutvustame funktsionaalsust)
 
 **Kuidas me veendume, et klient on meie lahenduse ettepanekuga nõus?**
-* Räägime kliendiga ning veendume, et ta on lahendusega nõus.
+* Räägime kliendiga ning veendume, et ta on lahendusega nõus. Vajadusel arutleme lahenduse aspektide üle ning kuulame kliendi arvamust ja/või ettepanekuid.
 
 **Kuidas me tiimisiseselt lahendusi ehitame (kes jagab ülesandeid, kes implementeerib jne)?**
 * Projektijuht, kes tegeleb põhiliselt back-endiga jaotab põhiliselt selle haruga seonduvaid ülesanded. Androidi rakendusega seotud ülesandeid täpsustab ja jagab Androidi haru juht. Ülesannete jaotamine käib vastavalt defineeritud rollidele ning omavaheliste kokkulepete alusel. Meeskonna liige, kellele ülesanne on antud vastutab täielikult ülesande valmissaamise eest.
