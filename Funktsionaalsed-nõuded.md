@@ -37,19 +37,19 @@ Tegemist on kahe rakendusega:
 3. Kasutaja peab saama uue küsimuste sessiooni alguses märguande
   1. Märku andmine peab toimuma alarmiga
   2. Kasutaja peab saama valida "ok" ja "refuse" vahel. Lisaks võib olla ka valik "postpone"
-    1. Valides "ok" nõustub kasutaja küsimustele vastama ning küsimuste küsimine peab pihta hakkama
-    2. Valides "refuse" keeldub kasutaja küsimustele vastamast ning rakendus ei tohi küsimusi kasutajale esitada
-    3. Valides "postpone" lükkab kasutaja küsimustele vastamise N minutit edasi ning küsimuste küsimine peab algama N minuti pärast
+    1. Valides "ok" nõustub kasutaja küsimustele vastama ning küsimuste küsimine peab pihta hakkama [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/19)
+    2. Valides "refuse" keeldub kasutaja küsimustele vastamast ning rakendus ei tohi küsimusi kasutajale esitada [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/25)
+    3. Valides "postpone" lükkab kasutaja küsimustele vastamise N minutit edasi ning küsimuste küsimine peab algama N minuti pärast [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/20)
       1. Küsimuste edasilükkamise aeg peab sõltuma sellest, kuidas uuring on üles seatud
-4. Kasutaja peab saama seadistada nn "piiksuvaba" perioodi, mille jooksul kasutajat ei tüüdata
+4. Kasutaja peab saama seadistada nn "piiksuvaba" perioodi, mille jooksul kasutajat ei tüüdata [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/36)
 5. Kasutajale peab olema võimalik esitada küsimusi kas suvalistel momentidel päeva jooksul või kindlaksmääratud aegadel
   1. See peab sõltuma sellest, kuidas uuring on üles seatud
-6. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale seadme väljalülitamise järgset sisselülitamist
+6. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale seadme väljalülitamise järgset sisselülitamist [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/38)
 7. Rakendus sulgub, kui kasutaja soovib viimase aktiivse uuringu lõpetada või kui viimane aktiivne uuring saab läbi
 8. Ajutiselt peab rakendus andmed salvestama telefoni mällu
   1. Andmed tuleb saata kas kord päevas või otsekohe peale andmete kogumist veebiserverile
     1. Andmed tuleks saata serverile turvaliselt (näiteks enkrüpteeritud kujul)
-9. Kasutaja jaoks peab rakenduses olema "event" ikoon
+9. Kasutaja jaoks peab rakenduses olema "event" ikoon [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/41)
   1. Sellele ikoonile vajutades peab kasutaja saama valida "event" tüübi (näiteks jooksmine, jalutamine, ujumine jne) sõltuvalt sellest, kuidas uuring on üles seatud
     1. Peale "event"-i tüübi määramist peab kasutaja vajutama "Start"
       1. Nupule "Start" vajutamise aeg tuleb salvestada
@@ -57,7 +57,7 @@ Tegemist on kahe rakendusega:
       1. Kirje juures peab olema ka nupp "Stop", millega saab "event"-i peatada
       2. "event"-i peatamisel tuleb "event"-i lõpuaeg salvestada
       3. Samuti peab uuringu ülesseadja saama seadistada kontroll alarmi, kui "event" on kestnud rohkem kui X aega (näiteks kasutaja on jooksnud juba 7 tundi, aga pole ikka veel seda "event"-i lõpetanud)
-10. Kasutajal peab olema võimalik konfigureerida küsimustiku algust tähistavat alarmi
+10. Kasutajal peab olema võimalik konfigureerida küsimustiku algust tähistavat alarmi [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/37)
   1. Kasutaja peab saama muuta alarmi helitugevust (ka hääletuks)
   2. Kasutajal peab olema võimalus valida endale sobiv alarm
     1. Lisaks helilistele alarmidele peab olema võimalik valida ka vibratsioon
