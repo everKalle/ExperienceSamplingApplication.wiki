@@ -39,7 +39,7 @@
 ### Iteratsioon 2
 **Android:**
 1. Aktiivsete uuringute kuvamine
-* * Uuringust lahkumine
+* Uuringust lahkumine
 **Back-end:**
 
 ### Iteratsioon 3
