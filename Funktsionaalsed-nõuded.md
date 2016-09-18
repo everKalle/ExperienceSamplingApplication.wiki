@@ -55,7 +55,7 @@ Tegemist on kahe rakendusega:
   1. Sellele ikoonile vajutades peab kasutaja saama valida "event" tüübi (näiteks jooksmine, jalutamine, ujumine jne) sõltuvalt sellest, kuidas uuring on üles seatud
     1. Peale "event"-i tüübi määramist peab kasutaja vajutama "Start"
       1. Nupule "Start" vajutamise aeg tuleb salvestada
-    2. Teadete ribasse ("Notification bar") peab ilmuma kirje "active event"
+    2. Teadete ribasse ("Notification bar") peab ilmuma kirje "active event" [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/15)
       1. Kirje juures peab olema ka nupp "Stop", millega saab "event"-i peatada
       2. "event"-i peatamisel tuleb "event"-i lõpuaeg salvestada
       3. Samuti peab uuringu ülesseadja saama seadistada kontroll alarmi, kui "event" on kestnud rohkem kui X aega (näiteks kasutaja on jooksnud juba 7 tundi, aga pole ikka veel seda "event"-i lõpetanud)
