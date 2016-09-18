@@ -41,13 +41,13 @@
 1. Aktiivsete uuringute kuvamine     
 * Uuringust lahkumine    
 2. Küsimustikud      
-* Vabateksti ja valikvastustega tüübi küsimused
-* Kuvamine
-* Vastuste salvestamine telefoni mällu
-* Teadete ribas uuest küsimustikust teavitamine (ok / refuse / postpone)
+* Vabateksti ja valikvastustega tüübi küsimused      
+* Kuvamine     
+* Vastuste salvestamine telefoni mällu     
+* Teadete ribas uuest küsimustikust teavitamine (ok / refuse / postpone)     
 3. Seaded     
-* Alarmi seadistamine (heli ja/või vibratsioon)
-* "Piiksuvaba" perioodi seadistamine
+* Alarmi seadistamine (heli ja/või vibratsioon)    
+* "Piiksuvaba" perioodi seadistamine     
 4. Töötav kasutaliides kõikidele 2. iteratsioonis implementeeritud funktsionaalsustele.    
 **Back-end:**
 
