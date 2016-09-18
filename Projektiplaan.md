@@ -32,3 +32,20 @@
 ## Skoop
 
 ### Iteratsioon 1
+1. Kliendiga on jõutud ühisele arusaamale selle osas, mis kursuse jooksul valmib
+2. Valmis on osade vaadete mockup'id
+3. Valmis on projektiplaan, esialgsed funktsionaalsed- ja mittefunktsionaalsed nõuded ning osad use case'id
+
+### Iteratsioon 2
+**Android:**
+1. Aktiivsete uuringute kuvamine
+* * Uuringust lahkumine
+**Back-end:**
+
+### Iteratsioon 3
+**Android:**
+**Back-end:**
+
+### Iteratsioon 4
+**Android:**
+**Back-end:**
