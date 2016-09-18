@@ -87,5 +87,9 @@
   5. Piiratud ligipääsuga uuringutesse osalejate lisamine
 
 ### Iteratsioon 4
-**Android:**
-**Back-end:**
+
+1. Valideerimine ja verifitseerimine
+2. Android
+  1. Võimalikud "Nice-to-have" funktsionaalsused
+3. Back-end
+  1. "Nice-to-have" funktsionaalsused - küsimuste tüübid
