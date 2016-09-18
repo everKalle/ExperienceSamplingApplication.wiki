@@ -49,7 +49,7 @@ Tegemist on kahe rakendusega:
   1. See peab sõltuma sellest, kuidas uuring on üles seatud
 8. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale seadme väljalülitamise järgset sisselülitamist [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/38)
 9. Rakendus sulgub, kui kasutaja soovib viimase aktiivse uuringu lõpetada või kui viimane aktiivne uuring saab läbi
-10. Ajutiselt peab rakendus andmed salvestama telefoni mällu
+10. Ajutiselt peab rakendus andmed salvestama telefoni mällu [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/11)
   1. Andmed tuleb saata kas kord päevas või otsekohe peale andmete kogumist veebiserverile
     1. Andmed tuleks saata serverile turvaliselt (näiteks enkrüpteeritud kujul)
 11. Kasutaja jaoks peab rakenduses olema "event" ikoon [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/41)
