@@ -28,7 +28,7 @@ Tegemist on kahe rakendusega:
 
 ## Androidi rakendus
 1. Kasutaja peab saama rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-Rakenduse-Use-Case'id#use-case-uc-a-1-androidi-rakendusse-sisselogimine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/39)
-2. Kasutaja peab saama uuringutega liituda (mitmega): [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/42)
+2. Kasutaja peab saama uuringutega liituda (mitmega) [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/42)
   1. Kasutaja peab saama filtreerida uuringuid:
     1. Märksõna abil
     2. Kuupäevade abil
@@ -46,8 +46,8 @@ Tegemist on kahe rakendusega:
     4. Samuti peab kasutaja teadete ribasse ("Notification bar") ilmuma teade uue küsimustiku olemasolu kohta [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/15)
 6. Kasutaja peab saama seadistada nn "piiksuvaba" perioodi, mille jooksul kasutajat ei tüüdata [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/36)
 7. Kasutaja peab saama küsimustele vastata:
-  1. Vabatekstiga
-  2. Valikvastustega
+  1. Vabatekstiga [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/43)
+  2. Valikvastustega [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/44)
 8. Kasutajale peab olema võimalik esitada küsimusi kas suvalistel momentidel päeva jooksul või kindlaksmääratud aegadel
   1. See peab sõltuma sellest, kuidas uuring on üles seatud
 9. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale seadme väljalülitamise järgset sisselülitamist [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/38)
