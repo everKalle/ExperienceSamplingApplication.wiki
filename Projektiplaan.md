@@ -27,3 +27,8 @@
 
 **Milline on meie definitsioon "valmis lahendusest"?**
 * Kui funktsionaalsus töötab nii nagu oli ette nähtud ning puuduvad bug-id.
+
+
+### Skoop
+
+## Iteratsioon 1
