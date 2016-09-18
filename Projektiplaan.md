@@ -10,7 +10,10 @@
 * Mentoriga suhtlus - kohtumised kord nädalas, e-mail
 
 ### Töö protsess
-**Kuidas klient aru saab, mida me täpselt ehitame?**
+**Kuidas klient aru saab, mida ja kuidas me täpselt ehitame?**
+* Enne iteratsiooni lõppu tutvustame kliendile iteratsiooni jooksul tehtud tööd (näitame olemasolevaid vaateid või nende mockup’e, tutvustame funktsionaalsust)
+
+**Kuidas me veendume, et klient on meie lahenduse ettepanekuga nõus?**
 * Räägime kliendiga ning veendume, et ta on lahendusega nõus.
 
 **Kuidas me tiimisiseselt lahendusi ehitame (kes jagab ülesandeid, kes implementeerib jne)?**
