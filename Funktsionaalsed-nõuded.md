@@ -28,7 +28,7 @@ Tegemist on kahe rakendusega:
 
 ## Androidi rakendus
 1. Kasutaja peab saama rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-Rakenduse-Use-Case'id#use-case-uc-a-1-androidi-rakendusse-sisselogimine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/39)
-2. Kasutaja peab saama uuringutega liituda (mitmega):
+2. Kasutaja peab saama uuringutega liituda (mitmega): [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/42)
   1. Kasutaja peab saama filtreerida uuringuid:
     1. Märksõna abil
     2. Kuupäevade abil
