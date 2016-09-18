@@ -38,20 +38,29 @@
 
 ### Iteratsioon 2
 **Android:**    
+
 1. Aktiivsete uuringute kuvamine     
-Uuringust lahkumine
-2. Küsimustikud
-Vabateksti ja valikvastustega tüübi küsimused
-Kuvamine
-Vastuste salvestamine telefoni mällu
-Teadete ribas uuest küsimustikust teavitamine (ok / refuse / postpone)
-3. Seaded
-Alarmi seadistamine (heli ja/või vibratsioon)
-"Piiksuvaba" perioodi seadistamine
-4. Töötav kasutaliides kõikidele 2. iteratsioonis implementeeritud funktsionaalsustele.
-Back-end:
- 
-**Back-end:**
+  1. Uuringust lahkumine   
+2. Küsimustikud    
+  1. Vabateksti ja valikvastustega tüübi küsimused    
+  2. Kuvamine   
+  3. Vastuste salvestamine telefoni mällu    
+  4. Teadete ribas uuest küsimustikust teavitamine (ok / refuse / postpone)    
+3. Seaded     
+  1. Alarmi seadistamine (heli ja/või vibratsioon)    
+  2. "Piiksuvaba" perioodi seadistamine    
+4. Töötav kasutaliides kõikidele 2. iteratsioonis implementeeritud funktsionaalsustele.    
+
+**Back-end:**    
+
+1. Sisselogimine
+2. Uuringute loomine
+  1. Uuringu sätted
+  2. Küsimuste lisamine
+  3. Sündmuste lisamine
+  4. Uuringu salvestamine
+3. Uuringute list
+4. Uuringute andmete vaatamine
 
 ### Iteratsioon 3
 **Android:**
