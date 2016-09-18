@@ -69,7 +69,7 @@ Tegemist on kahe rakendusega:
 
 1. Administraatoril peab olema võimalik rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-1-veebirakendusse-rakendusse-sisselogimine) [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/12) 
 2. Ülemkontol (Super-administraatoril) peab olema võimalik luua uusi kontosid [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/24) 
-3. Administraatoril peab olema võimalik luua uut uuringut [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-3-uue-uuringu-loomine) [Issue 1](https://github.com/everKalle/ExperienceSamplingApplication/issues/14) [Issue 2](https://github.com/everKalle/ExperienceSamplingApplication/issues/18) 
+3. Administraatoril peab olema võimalik luua uut uuringut [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-3-uue-uuringu-loomine) [Issue1](https://github.com/everKalle/ExperienceSamplingApplication/issues/14) [Issue2](https://github.com/everKalle/ExperienceSamplingApplication/issues/18) 
   1. Administraatoril peab olema võimalik lisada uuringusse järgmist tüüpi küsimusi: [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/16) 
     1. Valikvastusega küsimused:
     2. Vabateksti küsimused
