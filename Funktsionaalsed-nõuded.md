@@ -67,19 +67,21 @@ Tegemist on kahe rakendusega:
 
 ## Back-end (Veebirakendus)
 
-1. Administraatoril peab olema võimalik rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-1-veebirakendusse-rakendusse-sisselogimine) #12
+1. Administraatoril peab olema võimalik rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-1-veebirakendusse-rakendusse-sisselogimine) [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/12) 
 2. Ülemkontol (Super-administraatoril) peab olema võimalik luua uusi kontosid [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/24) 
-3. Administraatoril peab olema võimalik luua uut uuringut [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-3-uue-uuringu-loomine)
-  1. Administraatoril peab olema võimalik lisada uuringusse järgmist tüüpi küsimusi: 
+3. Administraatoril peab olema võimalik luua uut uuringut [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-3-uue-uuringu-loomine) [Issue 1](https://github.com/everKalle/ExperienceSamplingApplication/issues/14) [Issue 2](https://github.com/everKalle/ExperienceSamplingApplication/issues/18) 
+  1. Administraatoril peab olema võimalik lisada uuringusse järgmist tüüpi küsimusi: [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/16) 
     1. Valikvastusega küsimused:
     2. Vabateksti küsimused
-    3. Järgnevad tüübid pole prioriteet, aga on _nice-to-have_:
+    3. Järgnevad tüübid pole prioriteet, aga on _nice-to-have_: [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/34) 
       1. Valikvastustega küsimus, kus vastusevariandid on pildid
       2. Küsimus mille vastuseks esitatakse pilt
       3. Küsimus mille vastuseks esitatakse helilindistus
-  2. Administraatoril peab olema võimalik lisada uuringusse nö "custom event"-e - tegevused, mille aega mõõdetakse (näiteks magamine, jooksmine)
-4. Administraatoril peab olema võimalik anda teis(te)le administraatori(de)le ligipääs oma uuringule
-5. Administraatoril peab olema võimalik laadida uuringu tulemused alla CSV failina
-6. Administraatoril peab olema võimalik lisada piiratud ligipääsuga uuringu(te)sse osalejaid e-maili aadressi abil
-7. Rakendus peab lubama teha päringu mis tagastab aktiivsete uuringute nimekirja
-8. Rakendus peab lubama teha päringu kindla uuringu kohta, tagastades uuringu küsimused ja "custom event"-id
+  2. Administraatoril peab olema võimalik lisada uuringusse nö "custom event"-e - tegevused, mille aega mõõdetakse (näiteks magamine, jooksmine) [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/17) 
+4. Administraatoril peab olema võimalik oma uuringuid muuta [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/22) 
+5. Administraatoril peab olema võimalik oma uuringuid kustutada [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/23) 
+6. Administraatoril peab olema võimalik anda teis(te)le administraatori(de)le ligipääs oma uuringule [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/26) 
+7. Administraatoril peab olema võimalik laadida uuringu tulemused alla CSV failina [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/27) 
+8. Administraatoril peab olema võimalik lisada piiratud ligipääsuga uuringu(te)sse osalejaid e-maili aadressi abil [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/28) 
+9. Rakendus peab lubama teha päringu mis tagastab aktiivsete avalike uuringute nimekirja [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/30) 
+10. Rakendus peab lubama teha päringu kindla uuringu kohta, tagastades uuringu küsimused ja "custom event"-id [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/31) 
