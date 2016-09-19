@@ -24,7 +24,6 @@
 
 **Veebirakendus:**
 * Raamistik: CodeIgniter + Bootstrap
-* Testserver, CI: _//TODO_
 * Andmebaas: MySQL
 
 **Androidi rakendus:**
