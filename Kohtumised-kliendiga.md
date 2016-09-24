@@ -24,3 +24,19 @@ Kohtumisel käsitlesime järgmiseid teemasid:
 * Näitasime esimesi veebirakenduse ja androidi rakenduse mockup'e.
 * Minimaalseks Androidi versiooniks peaks jääma 4.0.3 (IceCreamSandwich).
 * Samuti tulid jutuks ideed, mida rakenduses veel olla võiks
+
+
+***
+
+**23.09.16** - 25 minutit
+
+Kohtumisel käsitlesime järgmiseid teemasid:
+* Näitasime back-endi mockup-e
+* Näitasime selleks ajaks valminud Androidi rakenduse mockup-e
+* Vaikimisi keel Androidi rakenduses - peaks olema sama mis kasutaja valitud keel seadmes
+* Uuringute otsimisel peaks saama filtreerida uuringuid keele järgi - seega vaja lisada uuringu loomisel ka keele valik
+* Piiksuvaba periood (uuringus osaleja poolt valitud) peaks olema üldine seade (st ei ole vaja iga uuringu jaoks eraldi seadistada)
+* Kui piiksude arv ei mahu kasutaja määratud piiksuvabasse perioodi, siis teha nii palju piikse kui võimalik, hiljem oleks _nice-to-have_ kui rakendus saadaks siis vastamata jäänud piiksude kohta, et ei olnud võimalik piiksu esitada
+* Uuringu muutmisel peaks olema võimalik muuta ainult sätteid, küsimuste ja sündmuste puhul saab ainult teksti muuta (st ei saa muuta küsimuse tüüpi, lisada/kustutada küsimusi ja sündmusi)
+* Teisele administraatorile saab uuringule ligipääsu anda **ainult** uuringu looja
+* Oleks _nice-to-have_ kui saaks uuringutest koopia teha ja neid koopiaid muuta, näiteks selleks et teha sama uuring erinevas keeles
