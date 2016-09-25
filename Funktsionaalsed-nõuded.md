@@ -74,16 +74,16 @@ Tegemist on kahe rakendusega:
 ## Back-end (Veebirakendus)
 
 1. Administraatoril peab olema võimalik rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-1-veebirakendusse-rakendusse-sisselogimine) / [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/12) 
-2. Ülemkontol (Super-administraatoril) peab olema võimalik luua uusi kontosid [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/24) 
+2. Ülemkontol (Super-administraatoril) peab olema võimalik luua uusi kontosid [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(veebirakenduse)-use-case'id#use-case-uc-b-2-uue-adminstraatori-konto-loomine) / [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/24) 
 3. Administraatoril peab olema võimalik luua uut uuringut [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-3-uue-uuringu-loomine)  / [Issue1](https://github.com/everKalle/ExperienceSamplingApplication/issues/14) / [Issue2](https://github.com/everKalle/ExperienceSamplingApplication/issues/18) 
-  1. Administraatoril peab olema võimalik lisada uuringusse järgmist tüüpi küsimusi: [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/16) 
+  1. Administraatoril peab olema võimalik lisada uuringusse järgmist tüüpi küsimusi: [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(veebirakenduse)-use-case'id#use-case-uc-b-4-uuringusse-k%C3%BCsimuse-lisamine) / [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/16) 
     1. Valikvastusega küsimused:
     2. Vabateksti küsimused
     3. Järgnevad tüübid pole prioriteet, aga on _nice-to-have_: [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/34) 
       1. Valikvastustega küsimus, kus vastusevariandid on pildid
       2. Küsimus mille vastuseks esitatakse pilt
       3. Küsimus mille vastuseks esitatakse helilindistus
-  2. Administraatoril peab olema võimalik lisada uuringusse nö "custom event"-e - tegevused, mille aega mõõdetakse (näiteks magamine, jooksmine) [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/17) 
+  2. Administraatoril peab olema võimalik lisada uuringusse nö "custom event"-e - tegevused, mille aega mõõdetakse (näiteks magamine, jooksmine) [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(veebirakenduse)-use-case'id#use-case-uc-b-5-uuringusse-s%C3%BCndmuse-lisamine) / [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/17) 
 4. Administraatoril peab olema võimalik oma uuringuid muuta [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/22) 
 5. Administraatoril peab olema võimalik oma uuringuid kustutada [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/23) 
 6. Administraatoril peab olema võimalik anda teis(te)le administraatori(de)le ligipääs oma uuringule [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/26) 
