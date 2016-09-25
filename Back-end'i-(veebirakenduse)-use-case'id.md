@@ -102,10 +102,11 @@ _//TODO: alternatiivstsenaariumid_
 ==> 7. Administraator määrab minimaalse aja kahe “piiksu” vahel.  
 ==> 8. Administraator määrab ajavahemiku, millal “piiksud” võivad toimuda.  
 ==> 9. Administraator määrab (a) vastamise edasilükkamise aja minutites või (b) keelab vastamise edasilükkamise.  
-==> 10. Administraator lisab uuringusse vähemalt ühe küsimuse.  
-==> 11. [VALIKULINE] Administraator lisab uuringusse ühe või rohkem “custom event”-i.   
-==> 12. Administraator vajutab nupul “Salvesta uuring”.  
-==> 13. Süsteem (a) kontrollib kas kohustuslikud väljad on täidetud ja (b) kas uuringus on vähemalt üks küsimus ning (c) salvestab uuringu andmed andmebaasi.   
+==> 10. Administraator määrab uuringu keele.  
+==> 11. Administraator lisab uuringusse vähemalt ühe küsimuse.  
+==> 12. [VALIKULINE] Administraator lisab uuringusse ühe või rohkem “custom event”-i.   
+==> 13. Administraator vajutab nupul “Salvesta uuring”.  
+==> 14. Süsteem (a) kontrollib kas kohustuslikud väljad on täidetud ja (b) kas uuringus on vähemalt üks küsimus ning (c) salvestab uuringu andmed andmebaasi.   
 
 ## **Sündmused alternatiivstsenaariumite puhul**    
 
@@ -141,14 +142,14 @@ _//TODO: alternatiivstsenaariumid_
 ==> 3. Administraator määrab vastamise edasilükkamise aja või keelab vastamise edasilükkamise.      
     4. Jätkub eduka stsenaariumi punktist 9. 
 
-### **12a. Mõni kohustuslikest väljadest on täitmata**       
-==> 1. Administraator jätab sammudel 3-8 mõne välja täitmata.    
+### **13a. Mõni kohustuslikest väljadest on täitmata**       
+==> 1. Administraator jätab sammudel 3-10 mõne välja täitmata.    
 <== 2. Süsteem annab administraatorile teada millised väljad on tühjad.    
 ==> 3. Administraator täidab nõutud väljad.      
-    4. Jätkub eduka stsenaariumi punktist 12.  
+    4. Jätkub eduka stsenaariumi punktist 13.  
 
-### **12b. Uuringusse pole lisatud ühtegi küsimust**       
-==> 1. Administraator ei lisa sammul 9 ühtegi küsimust.    
+### **13b. Uuringusse pole lisatud ühtegi küsimust**       
+==> 1. Administraator ei lisa sammul 11 ühtegi küsimust.    
 <== 2. Süsteem annab administraatorile teada, et uuringus puuduvad küsimused.    
 ==> 3. Administraator lisab uuringusse vähemalt ühe küsimuse.      
-    4. Jätkub eduka stsenaariumi punktist 12. 
+    4. Jätkub eduka stsenaariumi punktist 13. 
