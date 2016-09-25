@@ -245,3 +245,52 @@
 <== 2. Süsteem annab administraatorile teada, et küsimuse sisu puudub.    
 ==> 3. Administraator sisestab küsimuse sisu.     
     4. Jätkub eduka stsenaariumi punktist 8.    
+
+***
+
+# Use Case UC-B-5: Uuringusse sündmuse lisamine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Back-endi funktsionaalne nõue 3.iI.   
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Administraator.      
+ 
+### **Tegevuse eesmärk:**   
+1. Lisada uuringusse sündmus.      
+
+### **Osalevad süsteemid**  
+-        
+
+### **Eeltingimused:**    
+1. Administraator on süsteemi sisse logitud.       
+2. Administraator on alustanud uuringu loomist (st. paikneb uuringu loomise lehel).     
+
+### **Järeltingimused:**    
+1. Sündmus on uuringusse edukalt lisatud.     
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Administraator vajutab nupul "Lisa uus sündmus".      
+<== 2. Süsteem loob uue küsimuse vormi.          
+==> 3. Administraator sündmuse nime.      
+==> 4. Administraator määrab sündmuse kontrollaja.      
+==> 5. Administraator lisab (a) uue sündmuse ([UC-B-5](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end%27i-%28veebirakenduse%29-use-case%27id/_edit#use-case-uc-b-5-uuringusse-s%C3%BCndmuse-lisamine)) või (b) jätkab uuringu loomist ([UC-B-3](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-3-uue-uuringu-loomine)).    
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+### **1a. Lisatud sündmust ei ole administraatoril vaja**       
+==> 1. Administraator lisab küsimuse, aga seda pole uuringu seisukohast vaja.    
+==> 2. Administraator vajutab küsimuse juures nupul "Kustuta sündmus".    
+<== 3. Süsteem palub kinnitada sündmus kustutamise    
+==> 4. Administraator (a) kinnitab kustutamise või (b) katkestab kustutamise.     
+<== 5a. Kui administraator kinnitas kustutamise, siis süsteem eemaldab sündmuse uuringust.     
+<== 5b. Kui administraator tühistas kustutamise, siis küsimus süsteem ei eemalda sündmust uuringust
+    6. Jätkub eduka stsenaariumi punktist 2.    
+
+### **5a. Mõni kohustuslikest väljadest on täitmata**       
+==> 1. Administraator jätab sammudel 3 või 4 mõne välja täitmata.    
+<== 2. Süsteem annab administraatorile teada millised väljad on tühjad.    
+==> 3. Administraator täidab nõutud väljad.      
+    4. Jätkub eduka stsenaariumi punktist 5.  
