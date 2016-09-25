@@ -132,7 +132,7 @@
 ==> 9. Administraator määrab (a) vastamise edasilükkamise aja minutites või (b) keelab vastamise edasilükkamise.  
 ==> 10. Administraator määrab uuringu keele.  
 ==> 11. Administraator lisab uuringusse vähemalt ühe küsimuse ([UC-B-4](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end%27i-%28veebirakenduse%29-use-case%27id/_edit#use-case-uc-b-4-uuringusse-k%C3%BCsimuse-lisamine)).  
-==> 12. [VALIKULINE] Administraator lisab uuringusse ühe või rohkem “custom event”-i.   
+==> 12. [VALIKULINE] Administraator lisab uuringusse ühe või rohkem “custom event”-i ([UC-B-5](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(veebirakenduse)-use-case'id#use-case-uc-b-5-uuringusse-s%C3%BCndmuse-lisamine)).     
 ==> 13. Administraator vajutab nupul “Salvesta uuring”.  
 ==> 14. Süsteem (a) kontrollib kas kohustuslikud väljad on täidetud ja (b) kas uuringus on vähemalt üks küsimus ning (c) salvestab uuringu andmed andmebaasi.   
 
