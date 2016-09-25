@@ -13,3 +13,5 @@ Tere tulemast Kogemuse väljavõtte meetodi rakenduse wikisse.
 [Mittefunktsionaalsed nõuded](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Mittefunktsionaalsed-n%C3%B5uded)
 
 [Back-Endi mockupid](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view)
+
+[Androidi mockupid](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid)
