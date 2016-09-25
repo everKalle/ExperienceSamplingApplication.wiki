@@ -44,7 +44,8 @@
 1. Back-endi funktsionaalne nõue 2   
 
 ### **Tegevust sooritav(ad) isik(ud):**    
-1. Administraator      
+1. Ülem-administraator     
+2. Uus administraator 
  
 ### **Tegevuse eesmärk:**   
 1. Luua uus administraatori konto      
@@ -56,16 +57,43 @@
 1. Süsteemi on sisse logitud ülemkontoga      
 
 ### **Järeltingimused:**    
-_//TODO: järeltingimused_ 
-    
+1. Uus administraatori konto on loodud     
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-_//TODO: sündmused_
+==> 1. Ülem-administraator valib navigatsiooniribalt “Lisa uus konto”.     
+<== 2. Süsteem avab uue konto loomise lehe.     
+==> 3. Ülem-administraator sisestab uue administraatori nime.     
+==> 4. Ülem-administraator sisestab uue administraatori e-maili aadressi.     
+==> 5. Ülem-administraator vajutab nupul “Loo uus konto”.   
+<== 6. Süsteem (a) kontrollib, kas sellise e-maili aadressiga konto juba eksisteerib ja kui ei eksisteeri siis (b) salvestab konto andmebaasi ning (c) saadab vastavale e-maili aadressile kirja lingiga, kus kasutaja saab seada oma parooli    
+==> 7. Uus administraator klikib e-mailis oleval lingil    
+<== 8. Süsteem avab parooli seadmise lehe    
+==> 9. Uus administraator sisestab endale sobiva parooli ja selle korduse    
+==> 10. Uus administraator vajutab nupul "Sea parool"    
+<== 11. Süsteem (a) kontrollib, kas parool ja selle kordus klapivad ning (b) salvestab parooli hash-i andmebaasi    
 
 ## **Sündmused alternatiivstsenaariumite puhul**    
 
-_//TODO: alternatiivstsenaariumid_  
+### **3a. Ülem-administraator proovib navigeerida teisele lehele enne uue konto loomist**       
+==> 1. Ülem-administraator täidab vähemalt ühe väljadest sammudel 3 ja 4.    
+==> 2. Ülem-administraator üritab konto loomise lehelt teisele lehele navigeerida.    
+<== 3. Süsteem (a) annab ülem-administraatorile teada, et tal on salvestamata muudatusi ning (b) küsib ülem-administraatorilt äranavigeerimise kohta kinnitust.     
+==> 4. Ülem-dministraator valib sobiva variandi.     
+<== 5a. Kui ülem-administraator valib konto loomise lehele jäämise jätkub uuringu loomine punktikst, kus see jäi pooleli.     
+<== 5b. Kui ülem-administraator valib konto loomise lehelt äranavigeerimise, siis süsteem (a) katkestab konto loomise ja (b) ei salvesta uuringu andmeid andmebaasi.     
+
+### **5a. Sisestatud e-maili aadressiga konto eksisteerib**       
+==> 1. Ülem-administraator sisestab e-maili aadressi väljale aadressi, millega juba eksisteerib konto.    
+<== 2. Süsteem annab ülem-administraatorile teada, et sellise aadressiga konto juba eksisteerib.    
+==> 3. Ülem-administraator (a) katkestab konto loomise või (b) sisestab teise e-maili aadressi.      
+    4. Kui ülem-administraator sisestas uue e-maili aadressi, siis jätkub tegevus eduka stsenaariumi punktist 6, vastasel juhul toimub alternatiivstsenaarium 3a. 
+
+### **10a. Parool ja selle kordus ei klapi**       
+==> 1. Uus Administraator sisestab parooli ja selle korduse erinevalt.    
+<== 2. Süsteem annab uuele administraatorile teada, et parool ja selle kordus ei klapi.    
+==> 3. Uus administraator sisestab sama parooli ja korduse.      
+    4. Jätkub eduka stsenaariumi punktist 11
 
 ***
 
