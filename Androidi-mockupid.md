@@ -1,1 +1,1 @@
-![new questionnaire notification](http://imgur.com/a/c9REf)
+![new questionnaire notification](http://i.imgur.com/BWkj2wa.png)
