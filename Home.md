@@ -15,3 +15,8 @@ Tere tulemast Kogemuse väljavõtte meetodi rakenduse wikisse.
 [Back-Endi mockupid](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view)
 
 [Androidi mockupid](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid)
+
+***
+
+Back-endi build-i staatus:    
+![build](https://api.travis-ci.org/everKalle/ExperienceSamplingApplication.svg?branch=master)
