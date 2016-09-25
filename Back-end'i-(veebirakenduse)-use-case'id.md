@@ -79,7 +79,7 @@
 ==> 1. Ülem-administraator täidab vähemalt ühe väljadest sammudel 3 ja 4.    
 ==> 2. Ülem-administraator üritab konto loomise lehelt teisele lehele navigeerida.    
 <== 3. Süsteem (a) annab ülem-administraatorile teada, et tal on salvestamata muudatusi ning (b) küsib ülem-administraatorilt äranavigeerimise kohta kinnitust.     
-==> 4. Ülem-dministraator valib sobiva variandi.     
+==> 4. Ülem-administraator valib sobiva variandi.     
 <== 5a. Kui ülem-administraator valib konto loomise lehele jäämise jätkub uuringu loomine punktikst, kus see jäi pooleli.     
 <== 5b. Kui ülem-administraator valib konto loomise lehelt äranavigeerimise, siis süsteem (a) katkestab konto loomise ja (b) ei salvesta uuringu andmeid andmebaasi.     
 
@@ -131,7 +131,7 @@
 ==> 8. Administraator määrab ajavahemiku, millal “piiksud” võivad toimuda.  
 ==> 9. Administraator määrab (a) vastamise edasilükkamise aja minutites või (b) keelab vastamise edasilükkamise.  
 ==> 10. Administraator määrab uuringu keele.  
-==> 11. Administraator lisab uuringusse vähemalt ühe küsimuse.  
+==> 11. Administraator lisab uuringusse vähemalt ühe küsimuse ([UC-B-4](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end%27i-%28veebirakenduse%29-use-case%27id/_edit#use-case-uc-b-4-uuringusse-k%C3%BCsimuse-lisamine)).  
 ==> 12. [VALIKULINE] Administraator lisab uuringusse ühe või rohkem “custom event”-i.   
 ==> 13. Administraator vajutab nupul “Salvesta uuring”.  
 ==> 14. Süsteem (a) kontrollib kas kohustuslikud väljad on täidetud ja (b) kas uuringus on vähemalt üks küsimus ning (c) salvestab uuringu andmed andmebaasi.   
@@ -181,3 +181,67 @@
 <== 2. Süsteem annab administraatorile teada, et uuringus puuduvad küsimused.    
 ==> 3. Administraator lisab uuringusse vähemalt ühe küsimuse.      
     4. Jätkub eduka stsenaariumi punktist 13. 
+
+***
+
+# Use Case UC-B-4: Uuringusse küsimuse lisamine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Back-endi funktsionaalne nõue 3.i.   
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Administraator.      
+ 
+### **Tegevuse eesmärk:**   
+1. Lisada uuringusse küsimus.      
+
+### **Osalevad süsteemid**  
+-        
+
+### **Eeltingimused:**    
+1. Administraator on süsteemi sisse logitud.       
+2. Administraator on alustanud uuringu loomist (st. paikneb uuringu loomise lehel).     
+
+### **Järeltingimused:**    
+1. Küsimus on uuringusse edukalt lisatud.     
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Administraator vajutab nupul "Lisa uus küsimus".      
+<== 2. Süsteem loob uue küsimuse vormi.      
+==> 3. Administraator valib küsimusetüübiks (a) vabatekst või (b) valikvastustega.     
+==> 4. Administraator sisestab küsimuse sisu.     
+==> 5. [Valikvastustega küsimus] Administraator täidab kohustuslikud kaks vastusevarianti.  
+==> 6. [VALIKULINE] [Valikvastustega küsimus] Administraator lisab veel ühe või rohkem vastusevariante vajutades nupul "Lisa uus vastusevariant".    
+==> 7. [Valikvastustega küsimus] Administraator määrab kas vastuseks on võimalik valida üks või mitu valikuvarianti.    
+==> 8. Administraator lisab (a) uue küsimuse ([UC-B-4](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end%27i-%28veebirakenduse%29-use-case%27id/_edit#use-case-uc-b-4-uuringusse-k%C3%BCsimuse-lisamine)) või (b) jätkab uuringu loomist ([UC-B-3](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-3-uue-uuringu-loomine)).    
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+### **1a. Lisatud küsimust ei ole administraatoril vaja**       
+==> 1. Administraator lisab küsimuse, aga seda pole uuringu seisukohast vaja.    
+==> 2. Administraator vajutab küsimuse juures nupul "Kustuta küsimus".    
+<== 3. Süsteem palub kinnitada küsimuse kustutamise    
+==> 4. Administraator (a) kinnitab kustutamise või (b) katkestab kustutamise.     
+<== 5a. Kui administraator kinnitas kustutamise, siis süsteem eemaldab küsimuse uuringust.     
+<== 5b. Kui administraator tühistas kustutamise, siis küsimus süsteem ei eemalda küsimust uuringust
+    6. Jätkub eduka stsenaariumi punktist 2.    
+
+### **5a. Valikvastustega küsimuse mõni vastusevariant on tühi**       
+==> 1. Administraator jätab valikvastustega küsimuse puhul mõne vastusevariandi tühjaks.    
+<== 2. Süsteem annab administraatorile teada, et mõni vastusevariantidest on tühi.    
+==> 3. Administraator (a) sisestab vastusevariantide sisu või (b) eemaldab tühjad varianid.     
+    4. Jätkub eduka stsenaariumi punktist 6.    
+
+### **6a. Lisatud vastusevarianti ei ole vaja**       
+==> 1. Administraator lisab valikvastustega küsimuse juurde variandi mida pole vaja.    
+==> 2. Administraator vajutab variandi juures nupul "X".    
+<== 3. Süsteem eemaldab variandi küsimuse juurest.    
+    4. Jätkub eduka stsenaariumi punktist 7.    
+
+### **8a. Küsimuse sisu pole määratud**       
+==> 1. Administraator ei sisesta küsimuse sisu.    
+<== 2. Süsteem annab administraatorile teada, et küsimuse sisu puudub.    
+==> 3. Administraator sisestab küsimuse sisu.     
+    4. Jätkub eduka stsenaariumi punktist 8.    
