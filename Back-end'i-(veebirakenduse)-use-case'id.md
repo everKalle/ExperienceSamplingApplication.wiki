@@ -131,8 +131,8 @@
 ==> 8. Administraator määrab ajavahemiku, millal “piiksud” võivad toimuda.  
 ==> 9. Administraator määrab (a) vastamise edasilükkamise aja minutites või (b) keelab vastamise edasilükkamise.  
 ==> 10. Administraator määrab uuringu keele.  
-==> 11. Administraator lisab uuringusse vähemalt ühe küsimuse ([UC-B-4](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end%27i-%28veebirakenduse%29-use-case%27id/_edit#use-case-uc-b-4-uuringusse-k%C3%BCsimuse-lisamine)).  
-==> 12. [VALIKULINE] Administraator lisab uuringusse ühe või rohkem “custom event”-i ([UC-B-5](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(veebirakenduse)-use-case'id#use-case-uc-b-5-uuringusse-s%C3%BCndmuse-lisamine)).     
+==> 11. Administraator lisab uuringusse vähemalt ühe küsimuse ([UC-B-4](#use-case-uc-b-4-uuringusse-k%C3%BCsimuse-lisamine)).  
+==> 12. [VALIKULINE] Administraator lisab uuringusse ühe või rohkem “custom event”-i ([UC-B-5](#use-case-uc-b-5-uuringusse-s%C3%BCndmuse-lisamine)).     
 ==> 13. Administraator vajutab nupul “Salvesta uuring”.  
 ==> 14. Süsteem (a) kontrollib kas kohustuslikud väljad on täidetud ja (b) kas uuringus on vähemalt üks küsimus ning (c) salvestab uuringu andmed andmebaasi.   
 
@@ -215,7 +215,7 @@
 ==> 5. [Valikvastustega küsimus] Administraator täidab kohustuslikud kaks vastusevarianti.  
 ==> 6. [VALIKULINE] [Valikvastustega küsimus] Administraator lisab veel ühe või rohkem vastusevariante vajutades nupul "Lisa uus vastusevariant".    
 ==> 7. [Valikvastustega küsimus] Administraator määrab kas vastuseks on võimalik valida üks või mitu valikuvarianti.    
-==> 8. Administraator lisab (a) uue küsimuse ([UC-B-4](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end%27i-%28veebirakenduse%29-use-case%27id/_edit#use-case-uc-b-4-uuringusse-k%C3%BCsimuse-lisamine)) või (b) jätkab uuringu loomist ([UC-B-3](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-3-uue-uuringu-loomine)).    
+==> 8. Administraator lisab (a) uue küsimuse ([UC-B-4](#use-case-uc-b-4-uuringusse-k%C3%BCsimuse-lisamine)) või (b) jätkab uuringu loomist ([UC-B-3](#use-case-uc-b-3-uue-uuringu-loomine)).    
 
 ## **Sündmused alternatiivstsenaariumite puhul**    
 
@@ -276,14 +276,14 @@
 <== 2. Süsteem loob uue küsimuse vormi.          
 ==> 3. Administraator sündmuse nime.      
 ==> 4. Administraator määrab sündmuse kontrollaja.      
-==> 5. Administraator lisab (a) uue sündmuse ([UC-B-5](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end%27i-%28veebirakenduse%29-use-case%27id/_edit#use-case-uc-b-5-uuringusse-s%C3%BCndmuse-lisamine)) või (b) jätkab uuringu loomist ([UC-B-3](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(Veebirakenduse)-Use-Case'id#use-case-uc-b-3-uue-uuringu-loomine)).    
+==> 5. Administraator lisab (a) uue sündmuse ([UC-B-5](#use-case-uc-b-5-uuringusse-s%C3%BCndmuse-lisamine)) või (b) jätkab uuringu loomist ([UC-B-3](#use-case-uc-b-3-uue-uuringu-loomine)).    
 
 ## **Sündmused alternatiivstsenaariumite puhul**    
 
 ### **1a. Lisatud sündmust ei ole administraatoril vaja**       
 ==> 1. Administraator lisab küsimuse, aga seda pole uuringu seisukohast vaja.    
 ==> 2. Administraator vajutab küsimuse juures nupul "Kustuta sündmus".    
-<== 3. Süsteem palub kinnitada sündmus kustutamise    
+<== 3. Süsteem palub kinnitada sündmuse kustutamise    
 ==> 4. Administraator (a) kinnitab kustutamise või (b) katkestab kustutamise.     
 <== 5a. Kui administraator kinnitas kustutamise, siis süsteem eemaldab sündmuse uuringust.     
 <== 5b. Kui administraator tühistas kustutamise, siis küsimus süsteem ei eemalda sündmust uuringust
@@ -294,3 +294,64 @@
 <== 2. Süsteem annab administraatorile teada millised väljad on tühjad.    
 ==> 3. Administraator täidab nõutud väljad.      
     4. Jätkub eduka stsenaariumi punktist 5.  
+
+
+***
+
+# Use Case UC-B-6: Uuringu muutmine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Back-endi funktsionaalne nõue 4.   
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Administraator.      
+ 
+### **Tegevuse eesmärk:**   
+1. Muuta eelnevalt loodud uuringut.      
+
+### **Osalevad süsteemid**  
+-        
+
+### **Eeltingimused:**    
+1. Administraator on süsteemi sisse logitud.       
+2. Administraator on loonud vähemalt ühe uuringu.     
+
+### **Järeltingimused:**    
+1. Uuring on edukalt muudetud.     
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Administraator vajutab uuringute lisist uuringule, mida ta soovib muuta.      
+<== 2. Süsteem avab antud uuringu detailse vaate.          
+==> 3. Administraator vajutab nupul muuda.      
+<== 4. Süsteem avab uuringu muutmise vormi.     
+==> 5. Administraator muudab väärtusi, mis olid määratud uuringu loomisel (#use-case-uc-b-3-uue-uuringu-loomine)) sammudel 3-10.      
+==> 6. [VALIKULINE] Administraator muudab küsimuste sisu.      
+==> 7. [VALIKULINE] Administraator muudab valikvastuste sisu.      
+==> 8. [VALIKULINE] Administraator muudab sündmuste nimed.      
+==> 9. [VALIKULINE] Administraator muudab südmuste kontrollaega.      
+==> 10. Administraator vajutab nupul "Salvesta muudatused".      
+<== 11. Süsteem (a) kontrollib kas kohustuslikud väljad on täidetud ja (b) uuendab uuringu andmeid andmebaasis.      
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+### **5a. Administraator proovib navigeerida teisele lehele enne muudatuste salvestamist**       
+==> 1. Administraator muudab vähemalt ühe välja väärtust.    
+==> 2. Administraator üritab uuringu muutmise lehelt teisele lehele navigeerida.    
+<== 3. Süsteem (a) annab administraatorile teada, et tal on salvestamata muudatusi ning (b) küsib administraatorilt äranavigeerimise kohta kinnitust.     
+==> 4. Administraator valib sobiva variandi.     
+<== 5a. Kui administraator valib uuringu muutmise lehele jäämise jätkub uuringu muutmine punktikst, kus see jäi pooleli.     
+<== 5b. Kui administraator valib uuringu muutmise lehelt äranavigeerimise, siis süsteem (a) katkestab uuringu muutmise ja (b) ei salvesta muudetud andmeid andmebaasi.   
+
+### **6a. Uus küsimuse/valikvastuse/sündmuse sisu on tühi**       
+==> 1. Administraator määrab uueks küsimuseks/valikvastuseks/sündmuseks tühisõne.    
+<== 2. Süsteem annab administraatorile teada, milline väli on muudetud tühjaks.    
+==> 3. Administraator sisestab vastavasse välja õige sisu.     
+    4. Jätkub eduka stsenaariumi punktist 10.     
+
+### Lisaks kehtivad järgmised alternatiivstsenaariumid uuringu loomise juurest:
+[Uuringu lõppkuupäev on varasem kui uuringu alguskuupäev](#5a-uuringu-l%C3%B5ppkuup%C3%A4ev-on-varasem-kui-uuringu-alguskuup%C3%A4ev)       
+[Uuringu algus- ja/või lõppkuupäev on varasem kui kuupäev uuringu loomise hetkel](#5b-uuringu-algus--jav%C3%B5i-l%C3%B5ppkuup%C3%A4ev-on-varasem-kui-kuup%C3%A4ev-uuringu-loomise-hetkel)       
+[Määratud "piiksude" arv ei mahu lubatud ajavahemiku sisse ära (arvestades minimaalset aega "piiksude" vahel)](#6a-m%C3%A4%C3%A4ratud-piiksude-arv-ei-mahu-lubatud-ajavahemiku-sisse-%C3%A4ra-arvestades-minimaalset-aega-piiksude-vahel)       
+[Uuringu edasilükkamine on lubatud, aga edasilükkamise aeg pole määratud.](#9a-uuringu-edasil%C3%BCkkamine-on-lubatud-aga-edasil%C3%BCkkamise-aeg-pole-m%C3%A4%C3%A4ratud)       
