@@ -355,3 +355,42 @@
 [Uuringu algus- ja/või lõppkuupäev on varasem kui kuupäev uuringu loomise hetkel](#5b-uuringu-algus--jav%C3%B5i-l%C3%B5ppkuup%C3%A4ev-on-varasem-kui-kuup%C3%A4ev-uuringu-loomise-hetkel)       
 [Määratud "piiksude" arv ei mahu lubatud ajavahemiku sisse ära (arvestades minimaalset aega "piiksude" vahel)](#6a-m%C3%A4%C3%A4ratud-piiksude-arv-ei-mahu-lubatud-ajavahemiku-sisse-%C3%A4ra-arvestades-minimaalset-aega-piiksude-vahel)       
 [Uuringu edasilükkamine on lubatud, aga edasilükkamise aeg pole määratud.](#9a-uuringu-edasil%C3%BCkkamine-on-lubatud-aga-edasil%C3%BCkkamise-aeg-pole-m%C3%A4%C3%A4ratud)       
+
+
+***
+
+# Use Case UC-B-7: Uuringu kustutamine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Back-endi funktsionaalne nõue 5.   
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Administraator.      
+ 
+### **Tegevuse eesmärk:**   
+1. Kustutada eelnevalt loodud uuring.      
+
+### **Osalevad süsteemid**  
+-        
+
+### **Eeltingimused:**    
+1. Administraator on süsteemi sisse logitud.       
+2. Administraator on loonud vähemalt ühe uuringu.     
+
+### **Järeltingimused:**    
+1. Uuring on edukalt kustutatud.     
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Administraator vajutab uuringute lisist uuringule, mida ta soovib muuta.      
+<== 2. Süsteem avab antud uuringu detailse vaate.          
+==> 3. Administraator vajutab nupul kustuta.      
+<== 3. Süsteem palub kinnitada küsimuse kustutamise    
+==> 4. Administraator (a) kinnitab kustutamise või (b) katkestab kustutamise.     
+<== 5a. Kui administraator kinnitas kustutamise, siis süsteem (a) kustutab uuringu ning sellega seotud küsimuste ja sündmuste andmed andmebaasist ning (b) suunab administraatori uuringute listi juurde.     
+<== 5b. Kui administraator tühistas kustutamise, siis küsimus süsteem ei eemalda uuringu ning sellega seotud küsimuste ja sündmuste andmeid andmebaasist.
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+Puuduvad
