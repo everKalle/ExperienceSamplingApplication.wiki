@@ -276,7 +276,7 @@
 <== 2. Süsteem loob uue küsimuse vormi.          
 ==> 3. Administraator sündmuse nime.      
 ==> 4. Administraator määrab sündmuse kontrollaja.      
-==> 5. Administraator lisab (a) uue sündmuse ([UC-B-5](#use-case-uc-b-5-uuringusse-s%C3%BCndmuse-lisamine)) või (b) jätkab uuringu loomist ([UC-B-3](#use-case-uc-b-3-uue-uuringu-loomine)).    
+==> 5. Administraator lisab (a) uue sündmuse ([UC-B-5](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(veebirakenduse)-use-case'id#use-case-uc-b-5-uuringusse-s%C3%BCndmuse-lisamine)) või (b) jätkab uuringu loomist ([UC-B-3](#use-case-uc-b-3-uue-uuringu-loomine)).    
 
 ## **Sündmused alternatiivstsenaariumite puhul**    
 
