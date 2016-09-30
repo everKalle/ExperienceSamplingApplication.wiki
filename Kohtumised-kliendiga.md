@@ -40,3 +40,16 @@ Kohtumisel käsitlesime järgmiseid teemasid:
 * Uuringu muutmisel peaks olema võimalik muuta ainult sätteid, küsimuste ja sündmuste puhul saab ainult teksti muuta (st ei saa muuta küsimuse tüüpi, lisada/kustutada küsimusi ja sündmusi)
 * Teisele administraatorile saab uuringule ligipääsu anda **ainult** uuringu looja
 * Oleks _nice-to-have_ kui saaks uuringutest koopia teha ja neid koopiaid muuta, näiteks selleks et teha sama uuring erinevas keeles
+
+
+
+***
+
+**30.09.16** - 15 minutit
+
+Kohtumisel käsitlesime järgmiseid teemasid:
+* Näitasime valminud back-endi ja Androidi rakenduse funktsionaalsusi
+* Uuringus osalemise perioodi peaks saama määrata ka päevades (praegu määratud nädalates)
+* Kui kasutaja keeldub mingil korral küsimustikule vastamisest, siis peaks selle korra kohta vastuste asemel märgitud, et kasutaja keeldus vastamisest
+* Iga kord kui esitataksse küsimustik, peab rakendus esitama samad küsimused - st. ei võeta alamhulka vms.
+* Kui kasutaja lükkab vastamise edasi, siis peaks kogu selle edasilükkamise perioodi jooksul olema võimalik kasutajal alustada küsimustikule vastamist. (st. kasutaja ei pea ootama edasilükkamise aja lõppu, millal antakse kasutajale uus märguanne).
