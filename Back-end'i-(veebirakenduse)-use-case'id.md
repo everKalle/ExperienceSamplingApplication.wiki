@@ -394,3 +394,113 @@
 ## **Sündmused alternatiivstsenaariumite puhul**    
 
 Puuduvad
+
+
+
+***
+
+# Use Case UC-B-8: Teisele administraatorile oma uuringule ligipääsu andmine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Back-endi funktsionaalne nõue 6.   
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Administraator.      
+ 
+### **Tegevuse eesmärk:**   
+1. Anda teisele administraatorile oma uuringule ligipääs.      
+
+### **Osalevad süsteemid**  
+-        
+
+### **Eeltingimused:**    
+1. Administraator on süsteemi sisse logitud.       
+2. Administraator on loonud vähemalt ühe uuringu.     
+
+### **Järeltingimused:**    
+1. Teisel administraatoril on ligipääs esimese uuringule.     
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+_//TODO_
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+_//TODO_
+
+
+***
+
+# Use Case UC-B-9: Uuringu tulemuste alla laadimine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Back-endi funktsionaalne nõue 7.   
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Administraator.      
+ 
+### **Tegevuse eesmärk:**   
+1. Laadida alla uuringu tulemused.      
+
+### **Osalevad süsteemid**  
+-        
+
+### **Eeltingimused:**    
+1. Administraator on süsteemi sisse logitud.       
+2. Administraator on loonud vähemalt ühe uuringu.     
+3. Uuring on alanud. (St tegevuse teostamise kuupäev on hilisem kui uuringu alguskuupäev)
+
+### **Järeltingimused:**    
+1. Uuring tulemused on edukalt CSV-faili kujul alla laaditud.     
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Administraator vajutab uuringute lisist uuringule, mille tulemusi ta soovib alla laadida.      
+<== 2. Süsteem avab antud uuringu detailse vaate.          
+==> 3. Administraator vajutab nupul "Lae tulemused alla CSV-failina".      
+<== 3. Süsteem (a) teeb päringu andmebaasile antud uuringu tulemuste kohta, (b) loob andmete põhjal CSV-faili ning (c) annab administraatorile ligipääsu antud failile.    
+==> 4. Administraator salvestab faili.
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+### **3a. Uuringul pole ühtegi vastust**       
+<== 1. Süsteem teavitab administraatorit, et antud uuringule pole laekunud vastuseid.    
+    2. Tegevus katkestatakse.    
+
+
+***
+
+# Use Case UC-B-10: Piiratud ligipääsuga uuringusse osalejate lisamine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Back-endi funktsionaalne nõue 8.   
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Administraator.      
+ 
+### **Tegevuse eesmärk:**   
+1. Lisada e-maili aadressi põhjal piiratud ligipääsuga uuringusse osaleja.      
+
+### **Osalevad süsteemid**  
+-        
+
+### **Eeltingimused:**    
+1. Administraator on süsteemi sisse logitud.       
+2. Administraator on loonud vähemalt ühe uuringu.     
+3. Uuring on piiratud ligipääsuga.
+
+### **Järeltingimused:**    
+1. Osaleja on uuringusse lisatud.     
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Administraator vajutab uuringute lisist uuringule, mille tulemusi ta soovib alla laadida.      
+<== 2. Süsteem avab antud uuringu detailse vaate.          
+==> _//TODO_
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+ _//TODO_ 
