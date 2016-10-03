@@ -16,7 +16,7 @@
 ### **Eeltingimused:**    
 1. Süsteemi andmebaasis on vähemalt üks kasutajakonto.    
 2. Administraator pole süsteemi sisse logitud.
-3. Administraator asub sisselogimise lehel.        
+3. Administraator asub sisselogimise lehel. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Login leht]        
 
 ### **Järeltingimused:**    
 1. Administraator on edukalt tuvastatud ning süsteemi sisse logitud. 
@@ -62,7 +62,7 @@
 ## **Sündmused eduka stsenaariumi puhul**    
 
 ==> 1. Ülem-administraator valib navigatsiooniribalt “Lisa uus konto”.     
-<== 2. Süsteem avab uue konto loomise lehe.     
+<== 2. Süsteem avab uue konto loomise lehe. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Konto lisamine]       
 ==> 3. Ülem-administraator sisestab uue administraatori nime.     
 ==> 4. Ülem-administraator sisestab uue administraatori e-maili aadressi.     
 ==> 5. Ülem-administraator vajutab nupul “Loo uus konto”.   
@@ -122,7 +122,7 @@
 ## **Sündmused eduka stsenaariumi puhul**    
 
 ==> 1. Administraator valib navigatsiooniribalt “Uus uuring”.     
-<== 2. Süsteem avab uuringu loomise lehe.     
+<== 2. Süsteem avab uuringu loomise lehe. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringu loomine #1 - Uuringu seaded]       
 ==> 3. Administraator sisestab uuringu nime.     
 ==> 4. Administraator määrab, kas uuring on avatud või suletud.    
 ==> 5. Administraator määrab (a) uuringu algus-ja lõppkuupäeva.  
@@ -208,7 +208,7 @@
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-==> 1. Administraator vajutab nupul "Lisa uus küsimus".      
+==> 1. Administraator vajutab nupul "Lisa uus küsimus". [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringu loomine #2 - Küsimused]      
 <== 2. Süsteem loob uue küsimuse vormi.      
 ==> 3. Administraator valib küsimusetüübiks (a) vabatekst või (b) valikvastustega.     
 ==> 4. Administraator sisestab küsimuse sisu.     
@@ -221,10 +221,10 @@
 
 ### **1a. Lisatud küsimust ei ole administraatoril vaja**       
 ==> 1. Administraator lisab küsimuse, aga seda pole uuringu seisukohast vaja.    
-==> 2. Administraator vajutab küsimuse juures nupul "Kustuta küsimus".    
+==> 2. Administraator vajutab nupul "Eemalda viimane küsimus".    
 <== 3. Süsteem palub kinnitada küsimuse kustutamise    
 ==> 4. Administraator (a) kinnitab kustutamise või (b) katkestab kustutamise.     
-<== 5a. Kui administraator kinnitas kustutamise, siis süsteem eemaldab küsimuse uuringust.     
+<== 5a. Kui administraator kinnitas kustutamise, siis süsteem eemaldab viimase küsimuse uuringust.     
 <== 5b. Kui administraator tühistas kustutamise, siis küsimus süsteem ei eemalda küsimust uuringust
     6. Jätkub eduka stsenaariumi punktist 2.    
 
@@ -236,8 +236,8 @@
 
 ### **6a. Lisatud vastusevarianti ei ole vaja**       
 ==> 1. Administraator lisab valikvastustega küsimuse juurde variandi mida pole vaja.    
-==> 2. Administraator vajutab variandi juures nupul "X".    
-<== 3. Süsteem eemaldab variandi küsimuse juurest.    
+==> 2. Administraator vajutab küsimuse juures nupul "Eemalda viimane vastusevariant".    
+<== 3. Süsteem eemaldab viimase variandi küsimuse juurest.    
     4. Jätkub eduka stsenaariumi punktist 7.    
 
 ### **8a. Küsimuse sisu pole määratud**       
@@ -272,7 +272,7 @@
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-==> 1. Administraator vajutab nupul "Lisa uus sündmus".      
+==> 1. Administraator vajutab nupul "Lisa uus sündmus". [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringu loomine #3 - Sündmused]      
 <== 2. Süsteem loob uue küsimuse vormi.          
 ==> 3. Administraator sündmuse nime.      
 ==> 4. Administraator määrab sündmuse kontrollaja.      
@@ -322,10 +322,10 @@
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-==> 1. Administraator vajutab uuringute lisist uuringule, mida ta soovib muuta.      
-<== 2. Süsteem avab antud uuringu detailse vaate.          
+==> 1. Administraator vajutab uuringute lisist uuringule, mida ta soovib muuta. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringute list]      
+<== 2. Süsteem avab antud uuringu detailse vaate. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringu haldus]          
 ==> 3. Administraator vajutab nupul muuda.      
-<== 4. Süsteem avab uuringu muutmise vormi.     
+<== 4. Süsteem avab uuringu muutmise vormi. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringu muutmine]     
 ==> 5. Administraator muudab väärtusi, mis olid määratud uuringu loomisel (#use-case-uc-b-3-uue-uuringu-loomine)) sammudel 3-10.      
 ==> 6. [VALIKULINE] Administraator muudab küsimuste sisu.      
 ==> 7. [VALIKULINE] Administraator muudab valikvastuste sisu.      
@@ -383,10 +383,10 @@
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-==> 1. Administraator vajutab uuringute lisist uuringule, mida ta soovib muuta.      
-<== 2. Süsteem avab antud uuringu detailse vaate.          
+==> 1. Administraator vajutab uuringute lisist uuringule, mida ta soovib muuta. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringute list]      
+<== 2. Süsteem avab antud uuringu detailse vaate. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringu haldus]          
 ==> 3. Administraator vajutab nupul kustuta.      
-<== 3. Süsteem palub kinnitada küsimuse kustutamise    
+<== 3. Süsteem palub kinnitada küsimuse kustutamise.  [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringu kustutamine]    
 ==> 4. Administraator (a) kinnitab kustutamise või (b) katkestab kustutamise.     
 <== 5a. Kui administraator kinnitas kustutamise, siis süsteem (a) kustutab uuringu ning sellega seotud küsimuste ja sündmuste andmed andmebaasist ning (b) suunab administraatori uuringute listi juurde.     
 <== 5b. Kui administraator tühistas kustutamise, siis küsimus süsteem ei eemalda uuringu ning sellega seotud küsimuste ja sündmuste andmeid andmebaasist.
@@ -457,8 +457,8 @@ _//TODO_
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-==> 1. Administraator vajutab uuringute lisist uuringule, mille tulemusi ta soovib alla laadida.      
-<== 2. Süsteem avab antud uuringu detailse vaate.          
+==> 1. Administraator vajutab uuringute lisist uuringule, mille tulemusi ta soovib alla laadida. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringute list või Jagatud uuringud]      
+<== 2. Süsteem avab antud uuringu detailse vaate. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringu haldus või Uuringu haldus - Kasutajaga jagatud uuring]        
 ==> 3. Administraator vajutab nupul "Lae tulemused alla CSV-failina".      
 <== 3. Süsteem (a) teeb päringu andmebaasile antud uuringu tulemuste kohta, (b) loob andmete põhjal CSV-faili ning (c) annab administraatorile ligipääsu antud failile.    
 ==> 4. Administraator salvestab faili.
@@ -497,8 +497,8 @@ _//TODO_
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-==> 1. Administraator vajutab uuringute lisist uuringule, mille tulemusi ta soovib alla laadida.      
-<== 2. Süsteem avab antud uuringu detailse vaate.          
+==> 1. Administraator vajutab uuringute lisist uuringule, millesse ta soovib osalejat lisada. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringute list]     
+<== 2. Süsteem avab antud uuringu detailse vaate. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringu haldus]         
 ==> _//TODO_
 
 ## **Sündmused alternatiivstsenaariumite puhul**    
