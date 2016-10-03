@@ -504,3 +504,73 @@ _//TODO_
 ## **Sündmused alternatiivstsenaariumite puhul**    
 
  _//TODO_ 
+
+
+
+***
+
+# Use Case UC-B-11: Aktiivsete avalike uuringute nimekirja tagastamine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Back-endi funktsionaalne nõue 9.   
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Androidi rakendus.      
+ 
+### **Tegevuse eesmärk:**   
+1. Saada aktiivsete avalike uuringute nimekiri.      
+
+### **Osalevad süsteemid**  
+-        
+
+### **Eeltingimused:**    
+1. -
+
+### **Järeltingimused:**    
+1. Aktiivsete avalike uuringute nimekiri on tagastastatud JSON kujul.     
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Androidi rakendus teeb back-endi päringu aktiivsete avalike uuringute kohta.      
+<== 2. Süsteem (a) teeb päringu andembaasi aktiivsete avalike uuringute kohta, (b) töötleb andmed JSON kujule ning (c) tagastab JSON kujul andmed.          
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+### **2a. Andmebaasis pole ühtegi avalikku aktiivset uuringut**  
+<== 1. Süsteem tagastab tühja JSON faili
+
+
+
+***
+
+# Use Case UC-B-12: Kindla uuringu andmete tagastamine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Back-endi funktsionaalne nõue 10.   
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Androidi rakendus.      
+ 
+### **Tegevuse eesmärk:**   
+1. Saada kindla uuringu andmed, küsimused ja sündmused.      
+
+### **Osalevad süsteemid**  
+-        
+
+### **Eeltingimused:**    
+1. Androidi rakendus on teinud eelnevalt päringu aktiivsete uuringute kohta (UC-B-11)[#use-case-uc-b-11-aktiivsete-avalike-uuringute-nimekirja-tagastamine]
+
+### **Järeltingimused:**    
+1. Uuringu andmed, küsimused ja sündmused on tagastatud JSON kujul.     
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Androidi rakendus teeb back-endi päringu kindla uuringu kohta.      
+<== 2. Süsteem (a) teeb päringu andembaasi uuringu andmete, küsimuste ja sündmuste kohta, (b) töötleb andmed JSON kujule ning (c) tagastab JSON kujul andmed.          
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+### **2a. Vastavat uuringut ei eksisteeri**  
+<== 1. Süsteem tagastab tühja JSON faili
