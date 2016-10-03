@@ -325,7 +325,7 @@
 ==> 1. Administraator vajutab uuringute lisist uuringule, mida ta soovib muuta. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringute list]      
 <== 2. Süsteem avab antud uuringu detailse vaate. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringu haldus]          
 ==> 3. Administraator vajutab nupul muuda.      
-<== 4. Süsteem avab uuringu muutmise vormi. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringu muutmine]     
+<== 4. Süsteem avab uuringu muutmise vormi, mis on eeltäidetud uuringu andmetega. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringu muutmine]     
 ==> 5. Administraator muudab väärtusi, mis olid määratud uuringu loomisel (#use-case-uc-b-3-uue-uuringu-loomine)) sammudel 3-10.      
 ==> 6. [VALIKULINE] Administraator muudab küsimuste sisu.      
 ==> 7. [VALIKULINE] Administraator muudab valikvastuste sisu.      
