@@ -560,7 +560,7 @@ _//TODO_
 -        
 
 ### **Eeltingimused:**    
-1. Androidi rakendus on teinud eelnevalt päringu aktiivsete uuringute kohta (UC-B-11)[#use-case-uc-b-11-aktiivsete-avalike-uuringute-nimekirja-tagastamine]
+1. Androidi rakendus on teinud eelnevalt päringu aktiivsete uuringute kohta ([UC-B-11](#use-case-uc-b-11-aktiivsete-avalike-uuringute-nimekirja-tagastamine))
 
 ### **Järeltingimused:**    
 1. Uuringu andmed, küsimused ja sündmused on tagastatud JSON kujul.     
