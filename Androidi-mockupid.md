@@ -17,3 +17,6 @@ Aktiivsete uuringute vaade:
 Aktiivsest uuringust lahkumine:
 
 ![active studies 2](http://i.imgur.com/HGYp8GB.jpg)
+
+Peamenüü:
+![main menu](http://i.imgur.com/cGQQv9H.png)
