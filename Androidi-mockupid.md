@@ -20,4 +20,4 @@ Aktiivsest uuringust lahkumine:
 
 Peamenüü:
 
-![main menu](http://i.imgur.com/cGQQv9H.png)
+![main menu](http://i.imgur.com/jMtEoDo.png)
