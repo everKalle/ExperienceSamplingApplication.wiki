@@ -417,17 +417,43 @@ Puuduvad
 ### **Eeltingimused:**    
 1. Administraator on süsteemi sisse logitud.       
 2. Administraator on loonud vähemalt ühe uuringu.     
+3. Süsteemis on peale antud administraatori konto veel vähemalt üks konto.
 
 ### **Järeltingimused:**    
 1. Teisel administraatoril on ligipääs esimese uuringule.     
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-_//TODO_
+==> 1. Administraator vajutab uuringute lisist uuringule, mille tulemusi ta soovib alla laadida. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringute list või Jagatud uuringud]      
+<== 2. Süsteem avab antud uuringu detailse vaate. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringu haldus või Uuringu haldus - Kasutajaga jagatud uuring]        
+==> 3. Administraator sisestab alamosas "Uuringule ligipääs" otsikuvälja teise administraatori nime.        
+<== 4. Sisestamise ajal kuvab süsteem otsingvälja all rippmenüüna otsinguga kattuvad nimed.      
+==> 5. Administraator (a) kirjutab käsitsi nime lõpuni või (b) vajutab tulemuste rippmenüüs sobivale nimele.      
+==> 6. Administraator vajutab nupul "Lisa"        
+<== 7. Süsteem (a) leiab nime järgi andmebaasist konto identifikaatori ning (b) lisab selle põhjal uuringute ligipääsutabelisse kirje, mis annab antud kontole ligipääsu uuringule.     
 
 ## **Sündmused alternatiivstsenaariumite puhul**    
 
-_//TODO_
+### **3a. Valitud kontol on juba ligipääs uuringule**       
+<== 1. Rippmenüüsse ei teki antud kasutaja kohta vastet.       
+<== 2. Nupul "Lisa" vajutamisel teavitab süsteem administraatorit, et vastaval kontol on ligipääs uuringule.      
+==> 3. Administraator (a) sisestab uue nime või (b) katkestab tegevuse.      
+<== 4a. Kui administraator sisestab uue nime, jätkub tegevus eduka stsenaariumi punktist 4.     
+<== 4b. Kui administraator katkestab tegevuse, siis süsteem ei lisa ligipääsutabelisse ühtegi uut kirjet.      
+
+### **3b. Otsingule ei vasta ühtegi kontot**       
+<== 1. Rippmenüüsse ei teki ühtegi vastet.       
+<== 2. Nupul "Lisa" vajutamisel teavitab süsteem administraatorit, et vastava nimega kontot ei leitud.      
+==> 3. Administraator (a) sisestab sobiva nime või (b) katkestab tegevuse.      
+<== 4a. Kui administraator sisestab uue nime, jätkub tegevus eduka stsenaariumi punktist 4.     
+<== 4b. Kui administraator katkestab tegevuse, siis süsteem ei lisa ligipääsutabelisse ühtegi uut kirjet.      
+
+### **7a. Administraator andis ligipääsu valele kontole**       
+==> 1. Administraator annab ligipääsu kontole, millele ei taheta antud uuingule ligipääsu anda.       
+==> 2. Administraator vajutab ligipääsunimekirjas vastava konto nime kõrval asuval nupul "Eemalda".      
+==> 3. Administraator (a) kinnitab eemaldamise või (b) katkestab eemaldamise.     
+<== 4a. Kui administraator kinnitas eemaldamise, siis süsteem kustutab andmebaasis ligipääsutabelist vastava konto ja uuringuga seonduva kirje.     
+<== 4b. Kui administraator tühistas kustutamise, siis küsimus süsteem ei kustuta ligipääsutabelist vastavat kirjet.
 
 
 ***
@@ -497,13 +523,37 @@ _//TODO_
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-==> 1. Administraator vajutab uuringute lisist uuringule, millesse ta soovib osalejat lisada. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringute list]     
-<== 2. Süsteem avab antud uuringu detailse vaate. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringu haldus]         
-==> _//TODO_
+==> 1. Administraator vajutab uuringute lisist uuringule, mille tulemusi ta soovib alla laadida. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringute list või Jagatud uuringud]      
+<== 2. Süsteem avab antud uuringu detailse vaate. [[Mockup](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view) -> Pages -> Uuringu haldus või Uuringu haldus - Kasutajaga jagatud uuring]        
+==> 3. Administraator sisestab alamosas "Uuringus osalejad" otsikuvälja lisatava osaleja e-maili aadressi.        
+<== 4. Sisestamise ajal kuvab süsteem otsingvälja all rippmenüüna otsinguga kattuvad e-maili aadressid.      
+==> 5. Administraator (a) kirjutab käsitsi aadressi lõpuni või (b) vajutab tulemuste rippmenüüs sobivale aadressile.      
+==> 6. Administraator vajutab nupul "Lisa"        
+<== 7. Süsteem (a) leiab e-maili aadressi järgi andmebaasist konto identifikaatori ning (b) lisab selle põhjal uuringtes osalejate tabelisse kirje.     
 
 ## **Sündmused alternatiivstsenaariumite puhul**    
 
- _//TODO_ 
+### **3a. Valitud konto on juba uuringus osaleja**       
+<== 1. Rippmenüüsse ei teki antud kasutaja kohta vastet.       
+<== 2. Nupul "Lisa" vajutamisel teavitab süsteem administraatorit, et vastava e-maili aadressiga isik juba osaleb uuringus.      
+==> 3. Administraator (a) sisestab uue e-maili aadressi või (b) katkestab tegevuse.      
+<== 4a. Kui administraator sisestab uue e-maili aadressi , jätkub tegevus eduka stsenaariumi punktist 4.     
+<== 4b. Kui administraator katkestab tegevuse, siis süsteem ei lisa uuringtes osalejate tabelisse ühtegi uut kirjet.      
+
+### **3b. Otsingule ei vasta ühtegi kontot**       
+<== 1. Rippmenüüsse ei teki ühtegi vastet.       
+<== 2. Nupul "Lisa" vajutamisel teavitab süsteem administraatorit, et vastava e-maili aadressiga kontot ei leitud.      
+==> 3. Administraator (a) sisestab sobiva e-maili aadressi või (b) katkestab tegevuse.      
+<== 4a. Kui administraator sisestab uue e-maili aadressi, jätkub tegevus eduka stsenaariumi punktist 4.     
+<== 4b. Kui administraator katkestab tegevuse, siis süsteem ei lisa uuringtes osalejate tabelisse ühtegi uut kirjet.      
+
+### **7a. Administraator lisas uuringusse vale osaleja**       
+==> 1. Administraator lisab uuringusse osaleja, kes tegelikult ei peaks uuringus osalema.       
+==> 2. Administraator vajutab osalejate nimekirjas vastava konto e-maili aadressi kõrval asuval nupul "Eemalda".      
+==> 3. Administraator (a) kinnitab eemaldamise või (b) katkestab eemaldamise.     
+<== 4a. Kui administraator kinnitas eemaldamise, siis süsteem kustutab andmebaasis uuringutes osalejate tabelist vastava konto ja uuringuga seonduva kirje.     
+<== 4b. Kui administraator tühistas kustutamise, siis küsimus süsteem ei kustuta uuringutes osalejate tabelist vastavat kirjet.
+
 
 
 
