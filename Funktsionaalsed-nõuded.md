@@ -36,7 +36,7 @@ Tegemist on kahe rakendusega:
   2. Kasutaja peab saama liituda sobiva(te) uuringu(te)ga
 3. Kasutaja peab saama uuringutest lahkuda [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/35)
 4. Kasutaja peab saama näha kõiki oma aktiivseid uuringuid [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/29)
-5. Kasutaja peab saama uue küsimuste sessiooni alguses märguande [Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#uue-k%C3%BCsimustiku-teade)
+5. Kasutaja peab saama uue küsimuste sessiooni alguses märguande
   1. Märku andmine peab toimuma alarmiga
   2. Kasutaja peab saama valida "ok" ja "refuse" vahel. Lisaks võib olla ka valik "postpone"
     1. Valides "ok" nõustub kasutaja küsimustele vastama ning küsimuste küsimine peab pihta hakkama [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/19)
