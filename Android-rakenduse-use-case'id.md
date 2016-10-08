@@ -61,7 +61,7 @@
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-==> 1. Kasutaja valib rakenduse peamenüüst valiku "Join studies" [Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#peamen%C3%BC%C3%BC)         
+==> 1. Kasutaja valib rakenduse peamenüüst valiku "Join studies" ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#peamen%C3%BC%C3%BC)).         
 <== 2. Rakendus avab uuringute otsingu vaate.            
 ==> 3. Kasutaja sisestab otsingusse märksõna ja/või valib sobiva algus- ja/või lõppkuupäeva          
 ==> 4. Kasutaja vajutab nupul "Search"            
@@ -105,7 +105,7 @@
 ### **Eeltingimused:**    
 1. Kasutaja on rakendusse sisse loginud.    
 2. Kasutaja osaleb vähemalt ühes uuringus.     
-3. Kasutaja paikneb aktiivsete uuringute vaates ([UC-A-4](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case%27id/_edit#use-case-uc-a-4-aktiivsete-uuringute-vaatamine)).
+3. Kasutaja paikneb aktiivsete uuringute vaates ([UC-A-4](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-4-aktiivsete-uuringute-vaatamine)).
 
 ### **Järeltingimused:**    
 1. Kasutaja on uuringust edukalt lahkunud.    
@@ -187,7 +187,7 @@ Puuduvad
 <== 1. Süsteem tuvastab, et uus küsimuste sessioon peaks hetkel algama      
 <== 2. Süsteem (a) lisab teadete ribasse teate küsimuste sessiooni alguse kohta ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#uue-k%C3%BCsimustiku-teade)) ning (b) kui kasutaja on seadistustest seda lubanud, siis ka helisignaali ja/või vibratsiooniga.          
 ==> 3. Kasutaja valib teate juures (a) OK, (b) Refuse või (c) Postpone       
-<== 4a. Kui kasutaja valib OK, siis rakendus alustab küsimuste sessiooni ([UC-A-6](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case%27id/_edit#use-case-uc-a-6-k%C3%BCsimuste-sessioon-k%C3%BCsimustele-vastamine)).         
+<== 4a. Kui kasutaja valib OK, siis rakendus alustab küsimuste sessiooni ([UC-A-6](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-6-k%C3%BCsimuste-sessioon-k%C3%BCsimustele-vastamine)).         
 <== 4b. Kui kasutaja valib Refuse, siis rakendus ei alusta küsimuste sessiooni ning tegevus katkestub.       
 <== 4c. Kui kasutaja valib Postpone, siis rakendus alustab alustab küsimuste sessiooni N minuti pärast, kus N on määratud uuringu koostamisel. 
 
@@ -198,7 +198,7 @@ Puuduvad
 
 ### **3a. Kasutaja lükkab vastamise edasi, aga soovib vastamist alustada enne kui edasilükkamise aeg täis on**       
 ==> 1. Kasutaja avab edasilükkamise perioodi jooksul rakenduse.      
-<== 2. Süsteem alustab küsimuste sessiooni ([UC-A-6](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case%27id/_edit#use-case-uc-a-6-k%C3%BCsimuste-sessioon-k%C3%BCsimustele-vastamine)).         
+<== 2. Süsteem alustab küsimuste sessiooni ([UC-A-6](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-6-k%C3%BCsimuste-sessioon-k%C3%BCsimustele-vastamine)).         
 
 ***
 
