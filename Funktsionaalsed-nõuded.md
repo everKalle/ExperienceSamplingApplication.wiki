@@ -28,23 +28,23 @@ Tegemist on kahe rakendusega:
 
 ## Androidi rakendus
 1. Kasutaja peab saama rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-Rakenduse-Use-Case'id#use-case-uc-a-1-androidi-rakendusse-sisselogimine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/39)
-2. Kasutaja peab saama uuringutega liituda (mitmega) [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/42)
+2. Kasutaja peab saama uuringutega liituda (mitmega)  [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-2-uuringuga-liitumine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/42)
   1. Kasutaja peab saama filtreerida uuringuid:
     1. Märksõna abil
     2. Kuupäevade abil
       1. Kasutajal peab olema võimalik valida filtreerimiseks nii uuringu alguse kuupäev, lõpukuupäev kui ka ajavahemik (nt 01.01.2017 - 05.01.2017)
   2. Kasutaja peab saama liituda sobiva(te) uuringu(te)ga
-3. Kasutaja peab saama uuringutest lahkuda [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/35)
-4. Kasutaja peab saama näha kõiki oma aktiivseid uuringuid [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/29)
-5. Kasutaja peab saama uue küsimuste sessiooni alguses märguande
+3. Kasutaja peab saama uuringutest lahkuda  [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-3-uuringust-lahkumine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/35)
+4. Kasutaja peab saama näha kõiki oma aktiivseid uuringuid  [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-4-aktiivsete-uuringute-vaatamine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/29)
+5. Kasutaja peab saama uue küsimuste sessiooni alguses märguande  [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-5-k%C3%BCsimuste-sessiooni-algus)
   1. Märku andmine peab toimuma alarmiga
   2. Kasutaja peab saama valida "ok" ja "refuse" vahel. Lisaks võib olla ka valik "postpone"
-    1. Valides "ok" nõustub kasutaja küsimustele vastama ning küsimuste küsimine peab pihta hakkama [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/19)
+    1. Valides "ok" nõustub kasutaja küsimustele vastama ning küsimuste küsimine peab pihta hakkama  [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-6-k%C3%BCsimuste-sessioon-k%C3%BCsimustele-vastamine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/19)
     2. Valides "refuse" keeldub kasutaja küsimustele vastamast ning rakendus ei tohi küsimusi kasutajale esitada [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/25)
     3. Valides "postpone" lükkab kasutaja küsimustele vastamise N minutit edasi ning küsimuste küsimine peab algama N minuti pärast [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/20)
       1. Küsimuste edasilükkamise aeg peab sõltuma sellest, kuidas uuring on üles seatud
     4. Samuti peab kasutaja teadete ribasse ("Notification bar") ilmuma teade uue küsimustiku olemasolu kohta [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/15)
-6. Kasutaja peab saama küsimustele vastata:
+6. Kasutaja peab saama küsimustele vastata:  [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-6-k%C3%BCsimuste-sessioon-k%C3%BCsimustele-vastamine)
   1. Vabatekstiga [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/43)
   2. Valikvastustega [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/44)
 7. Kasutajale peab olema võimalik esitada küsimusi kas suvalistel momentidel päeva jooksul või kindlaksmääratud aegadel
