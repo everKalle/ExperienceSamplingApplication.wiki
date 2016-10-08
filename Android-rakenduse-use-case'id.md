@@ -34,3 +34,242 @@
 <== 1. Süsteem (a) tuvastab et antud e-maili aadressi ja parooliga kontot ei eksisteeri ning (b) annab sellest kasutajale teada.    
 ==> 2. Kasutaja sisestab õige õige e-maili aadressi ja parooli.     
     3. Jätkub eduka stsenaariumi punktist 3.     
+
+***
+
+# Use Case UC-A-2: Uuringuga liitumine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Androidi rakenduse funktsionaalne nõue 2.  
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Isik, kes soovib mõnest uuringust osa võtta.      
+ 
+### **Tegevuse eesmärk:**   
+1. Liituda avaliku uuringuga.      
+
+### **Osalevad süsteemid:**     
+1. Androidil baseeruv nutitelefon.         
+
+### **Eeltingimused:**    
+1. Kasutaja on rakendusse sisse loginud.    
+
+### **Järeltingimused:**    
+1. Kasutaja on uuringuga edukalt liitunud.    
+    
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Kasutaja valib rakenduse peamenüüst valiku "Join studies" [Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#peamen%C3%BC%C3%BC)         
+<== 2. Rakendus avab uuringute otsingu vaate.            
+==> 3. Kasutaja sisestab otsingusse märksõna ja/või valib sobiva algus- ja/või lõppkuupäeva          
+==> 4. Kasutaja vajutab nupul "Search"            
+<== 5. Rakendus (a) teeb back-endi päringu aktiivsete avalike uuringute kohta (seotud use case: [UC-B-11](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(veebirakenduse)-use-case'id#use-case-uc-b-11-aktiivsete-avalike-uuringute-nimekirja-tagastamine)), (b) filtreerib sealt vastavalt otsingutingimustele sobivad uuringud, (d) jätab ära uuringud, milles kasutaja juba osaleb ning (d) kuvab nendest nimekirja ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#otsingutulemuste-kuvamine)).         
+==> 6. Kasutaja vajutab uuringul, millega ta soovib liituda.      
+<== 7. Rakendus palub kinnitada uuringuga liitumise.
+==> 8. Kasutaja (a) kinnitab liitumise või (b) katkestab liitumise.       
+<== 9a. Kui kasutaja kinnitas liitumise siis rakendus (a) teeb päringu back-endi vastava uuringu andmete kohta (seotud use case: [UC-B-12](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(veebirakenduse)-use-case'id#use-case-uc-b-12-kindla-uuringu-andmete-tagastamine)), (b) salvestab andmed seadme mällu ning (c) lisab uuringu kasutaja aktiivsete uuringute listi.        
+<== 9b. Kui kasutaja tühistab liitumise, siis rakendus jääb otsingutulemuste vaatesse.     
+
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+### **4a. Otsingutingimustele vastavat uuringut ei eksisteeri**       
+<== 1. Süsteem teavitab kasutajat, et otsingutulemustele vastavaid uuringuid ei leitud.    
+==> 2. Kasutaja muudab otsingutingimusi.     
+    3. Jätkub eduka stsenaariumi punktist 4.          
+
+### **4a. Võrguühendus puudub**       
+<== 1. Süsteem teavitab kasutajat, et otsingut ei ole võimalik teostada ilma võrguühenduseta.    
+==> 2. Kasutaja lubab seadmes võrguühenduse.       
+    3. Jätkub eduka stsenaariumi punktist 4.          
+
+***
+
+# Use Case UC-A-3: Uuringust lahkumine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Androidi rakenduse funktsionaalne nõue 3.  
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Isik, kes soovib uuringust lahkuda.      
+ 
+### **Tegevuse eesmärk:**   
+1. Lahkuda uuringust, milles kasutaja osaleb.      
+
+### **Osalevad süsteemid:**     
+1. Androidil baseeruv nutitelefon.         
+
+### **Eeltingimused:**    
+1. Kasutaja on rakendusse sisse loginud.    
+2. Kasutaja osaleb vähemalt ühes uuringus.     
+3. Kasutaja paikneb aktiivsete uuringute vaates ([UC-A-4](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case%27id/_edit#use-case-uc-a-4-aktiivsete-uuringute-vaatamine)).
+
+### **Järeltingimused:**    
+1. Kasutaja on uuringust edukalt lahkunud.    
+    
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Kasutaja vajutab uuringu juures nupul "Quit" ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#aktiivsete-uuringute-vaade)).
+<== 2. Rakendus palub kinnitada uuringust lahkumise.      
+==> 3. Kasutaja (a) kinnitab lahkumise või (b) katkestab lahkumise.      
+<== 4a. Kui kasutaja kinnitas lahkumise, siis rakendus (a) eemaldab uuringuga seonduvad andmed seadme mälust (väljaarvatud vastused, mida pole veel back-endi saadetud), (b) eemaldab uuringu kasutaja aktiivsete uuringute nimekirjast ning (c) ei alusta enam selle uuringuga seonduvaid küsimuste sessioone.       
+==> 4b. Kui kasutaja katkestas lahkumise, siis rakendus (a) jätab uuringuga seonduvad andmed seadme mällu ning (b) jätkab küsimuste sessioonide alustamist.       
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+Puuduvad    
+
+***
+
+# Use Case UC-A-4: Aktiivsete uuringute vaatamine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Androidi rakenduse funktsionaalne nõue 4.  
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Isik, kes osaleb uuringu(te)s.      
+ 
+### **Tegevuse eesmärk:**   
+1. Näha nimekirja uuringutest, milles kasutaj osaleb.      
+
+### **Osalevad süsteemid:**     
+1. Androidil baseeruv nutitelefon.         
+
+### **Eeltingimused:**    
+1. Kasutaja on rakendusse sisse loginud.    
+
+### **Järeltingimused:**    
+1. Kasutaja näeb nimekrija uuringutest, milles ta osaleb.    
+    
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Kasutaja valib rakenduse peamenüüst valiku "My studies" ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#peamen%C3%BC%C3%BC)).      
+<== 2. Süsteem (a) avab uuringute nimekirja vaate ning (b) kuvab seal kõik aktiivsed uuringud, milles kasutaja osaleb. ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#aktiivsete-uuringute-vaade)).
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+### **2a. Kasutaja ei osale hetkel uuringu(te)s**       
+<== 1. Süsteem kuvab aktiivsete uuringute nimekirja asemel teksti, mis teavitab kasutajat, et aktiivsed uuringud puuduvad.     
+
+***
+
+# Use Case UC-A-5: Küsimuste sessiooni algus      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Androidi rakenduse funktsionaalne nõue 5.  
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Isik, kes osaleb uuringu(te)s.      
+ 
+### **Tegevuse eesmärk:**   
+1. Saada märguanne küsimuste sessiooni algusest.      
+
+### **Osalevad süsteemid:**     
+1. Androidil baseeruv nutitelefon.         
+
+### **Eeltingimused:**    
+1. Kasutaja on rakendusse sisse loginud.    
+2. Kasutaja osaleb vähemalt ühes uuringus.    
+
+### **Järeltingimused:**    
+1. Kasutaja saab märguande küsimuste sessiooni algusest.    
+    
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+<== 1. Süsteem tuvastab, et uus küsimuste sessioon peaks hetkel algama      
+<== 2. Süsteem (a) lisab teadete ribasse teate küsimuste sessiooni alguse kohta ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#uue-k%C3%BCsimustiku-teade)) ning (b) kui kasutaja on seadistustest seda lubanud, siis ka helisignaali ja/või vibratsiooniga.          
+==> 3. Kasutaja valib teate juures (a) OK, (b) Refuse või (c) Postpone       
+<== 4a. Kui kasutaja valib OK, siis rakendus alustab küsimuste sessiooni ([UC-A-6](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case%27id/_edit#use-case-uc-a-6-k%C3%BCsimuste-sessioon-k%C3%BCsimustele-vastamine)).         
+<== 4b. Kui kasutaja valib Refuse, siis rakendus ei alusta küsimuste sessiooni ning tegevus katkestub.       
+<== 4c. Kui kasutaja valib Postpone, siis rakendus alustab alustab küsimuste sessiooni N minuti pärast, kus N on määratud uuringu koostamisel. 
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+### **2a. Kasutaja ignoreerib märguannet**       
+<== 1. Süsteem kuvab teadet kuni 1 minut, pärast seda käsitletakse olukorda nagu kasutaja oleks valinud Refuse ning küsimuste sessiooni alustamine katkestatakse.     
+
+### **3a. Kasutaja lükkab vastamise edasi, aga soovib vastamist alustada enne kui edasilükkamise aeg täis on**       
+==> 1. Kasutaja avab edasilükkamise perioodi jooksul rakenduse.      
+<== 2. Süsteem alustab küsimuste sessiooni ([UC-A-6](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case%27id/_edit#use-case-uc-a-6-k%C3%BCsimuste-sessioon-k%C3%BCsimustele-vastamine)).         
+
+***
+
+# Use Case UC-A-6: Küsimuste sessioon (küsimustele vastamine)      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Androidi rakenduse funktsionaalne nõue 6.  
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Isik, kes osaleb uuringu(te)s.      
+ 
+### **Tegevuse eesmärk:**   
+1. Vastata uuringus olevatele küsimustele.      
+
+### **Osalevad süsteemid:**     
+1. Androidil baseeruv nutitelefon.         
+
+### **Eeltingimused:**    
+1. Kasutaja on rakendusse sisse loginud.    
+2. Kasutaja osaleb vähemalt ühes uuringus.    
+3. Kasutaja on saanud märguande küsimuste sessiooni algusest ning valinud OK.    
+
+### **Järeltingimused:**    
+1. Kasutaja on vastanud küsimustele ning vastused on salvestatud.    
+    
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+<== 1. Rakendus kuvab küsimuse ning vastavalt küsimuse tüübile kas (a) tekstikasti (vabatekstiga küsimuse puhul) või (b) valikvastused (valikvastustega küsimuse puhul)       
+==> 2a. [Vabatekst] Osaleja sisestab tekstikasti vastuse küsimusele       
+==> 2b. [Valikvastustega] Osaleja valib valikvastuste seast küsimusele ühe või vähemalt ühe vastuse sõltuvalt uuringu seadetest.      
+==> 3. Kasutaja vajutab nupul "Save and continue"      
+<== 4a. Kui uuringus on veel küsimusi, siis rakendus kuvab järgmise küsimuse (st. korduvad sammud 1-3 uue küsimusega)      
+<== 4b. Kui tegu on uuringu viimase küsimusega, siis rakendus (a) salvestab vastused, (b) võrguühenduse olemasolul edastab need back-endi ning (c) teavitab kasutajat küsimuste sessiooni lõpust.      
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+Puuduvad _//TODO: confirm_      
+
+***
+
+# Use Case UC-A-7: Rakenduse pidev töötamine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Androidi rakenduse funktsionaalne nõue 8.  
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Androidi rakendus.      
+2. Isik, kes osaleb uuringu(te)s.      
+ 
+### **Tegevuse eesmärk:**   
+1. Automaatselt käivitada rakendus peale seadme taaskäivitust.      
+
+### **Osalevad süsteemid:**     
+1. Androidil baseeruv nutitelefon.         
+
+### **Eeltingimused:**    
+1. Kasutaja on rakendusse sisse loginud.    
+2. Kasutaja osaleb vähemalt ühes uuringus.    
+
+### **Järeltingimused:**    
+1. Rakendus käivitub automaatselt peale seadme sisselülitust.    
+    
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+<== 1. Kasutaja taaskäivitab oma Android seadme.     
+==> 2. _//TODO: siin on service? täiendada_
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+Puuduvad _//TODO: confirm_      
