@@ -1,23 +1,23 @@
-Uue küsimustiku teade:
+### Uue küsimustiku teade:
 
 ![new questionnaire notification](http://i.imgur.com/BWkj2wa.png)
 
-Sündmuse teade:
+### Sündmuse teade:
 
 ![event notification](http://i.imgur.com/FZ3fKnu.png)
 
-Otsingutulemuste kuvamine:
+### Otsingutulemuste kuvamine:
 
 ![search results](http://i.imgur.com/To5r6ER.png)
 
-Aktiivsete uuringute vaade:
+### Aktiivsete uuringute vaade:
 
 ![active studies 1](http://i.imgur.com/LhnuHld.jpg)
 
-Aktiivsest uuringust lahkumine:
+### Aktiivsest uuringust lahkumine:
 
 ![active studies 2](http://i.imgur.com/HGYp8GB.jpg)
 
-Peamenüü:
+### Peamenüü:
 
 ![main menu](http://i.imgur.com/jMtEoDo.png)
