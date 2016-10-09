@@ -656,10 +656,13 @@ Puuduvad
 
 ==> 1. Androidi rakendus teeb back-endi POST päringu, mis sisaldab küsimustiku vastuseid ning uuringu identifikaatorit.      
 <== 2. Süsteem (a) võtab andmed vastu, (b) salvestab vastused andmebaasi ning (c) saadab tagasi kinnituse, et andmed on salvestatud.          
+==> 3. Kui androidi rakendus on saanud back-endist positiivse vastuse, siis kustutatab seadme mälust saadetud andmed.
 
 ## **Sündmused alternatiivstsenaariumite puhul**    
 
-Puuduvad
+### **2a. Andmed saabuvad vigasel kujul**  
+<== 1. Süsteem (a) tuvastab, et andmed pole täielikud ning (c) saadab vastuseks, et andmete vastuvõtt ebaõnnestus.
+==> 2. Peale negatiivse vastuse saamist Androidi rakendus ei kustuta vastuseid seadme mälust, ning proovib andmed uuesti edastada.
 
 
 
@@ -689,8 +692,11 @@ Puuduvad
 ## **Sündmused eduka stsenaariumi puhul**    
 
 ==> 1. Androidi rakendus teeb back-endi POST päringu, mis sisaldab sündmuse tulemusi ning uuringu identifikaatorit.      
-<== 2. Süsteem (a) võtab andmed vastu, (b) salvestab vastused andmebaasi ning (c) saadab tagasi kinnituse, et andmed on salvestatud.          
+<== 2. Süsteem (a) võtab andmed vastu, (b) salvestab vastused andmebaasi ning (c) saadab tagasi kinnituse, et andmed on salvestatud.        
+==> 3. Kui androidi rakendus on saanud back-endist positiivse vastuse, siis kustutatab seadme mälust saadetud andmed.  
 
 ## **Sündmused alternatiivstsenaariumite puhul**    
 
-Puuduvad
+### **2a. Andmed saabuvad vigasel kujul**  
+<== 1. Süsteem (a) tuvastab, et andmed pole täielikud ning (c) saadab vastuseks, et andmete vastuvõtt ebaõnnestus.
+==> 2. Peale negatiivse vastuse saamist Androidi rakendus ei kustuta vastuseid seadme mälust, ning proovib andmed uuesti edastada.
