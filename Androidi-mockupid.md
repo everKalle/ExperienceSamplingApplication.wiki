@@ -26,8 +26,10 @@
 ![searching](http://i.imgur.com/kXeAt72.png)
 
 ### Vabateksti küsimus:
-![freetext](
+![freetext](http://i.imgur.com/2cpbcwv.png)
 
 ### Mitme vastusega küsimus:
+![multiplechoice](http://i.imgur.com/EnVrNws.png)
 
 ### Raadionuppudega küsimus:
+![radiobuttomns](http://i.imgur.com/Rd3UUAb.png)
