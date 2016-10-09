@@ -21,3 +21,13 @@
 ### Peamenüü:
 
 ![main menu](http://i.imgur.com/jMtEoDo.png)
+
+### Otsimine:
+![searching](http://i.imgur.com/kXeAt72.png)
+
+### Vabateksti küsimus:
+![freetext](
+
+### Mitme vastusega küsimus:
+
+### Raadionuppudega küsimus:
