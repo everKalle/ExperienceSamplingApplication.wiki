@@ -22,7 +22,7 @@
 
 ![Main menu](http://i.imgur.com/jMtEoDo.png)
 
-### Otsimine:
+### Otsimine (meil tuleb ainult keywordi järgi otsimine):
 ![Searching](http://i.imgur.com/kXeAt72.png)
 
 ### Vabateksti küsimus:
