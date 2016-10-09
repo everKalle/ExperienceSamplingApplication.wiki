@@ -66,19 +66,19 @@
   1. Uuringute listi päring
   2. Uuringu sisu päring
   3. Uuringu vastuste edastus serverisse
+  4. Eventide andmete edastus serverisse
+  5. Offline muudatuste syncimine
 2. Android
-  1. Sisselogimine
+  1. Sisselogimine ja registreerimine otse Androidi rakendusest
   2. Seaded
-    1. Keele valik
+    1. Keele valiku seade
   3. Uuringute otsimine
-    1. Filtreerimine erinevate parameetrite abil
-    2. Otsingutulemuste järjestamine
+    1. Uuringu otsimine uuringu nime järgi
   4. "Event"-ide käsitlemine
     1. "Event"-i valimine
     2. Ajakulu salvestamine
-    3. GPS-koordinaatide salvestamine
-    4. "Event"-i teadete ribasse ilmumine
-    5. "Event"-i peatamine
+    3. "Event"-i teadete ribasse ilmumine
+    4. "Event"-i peatamine
 3. Back-end
   1. Uuringu muutmine/kustutamine
   2. Uute administratiivkontode loomine
@@ -90,6 +90,6 @@
 
 1. Valideerimine ja verifitseerimine
 2. Android
-  1. Võimalikud "Nice-to-have" funktsionaalsused
+  1. Võimalikud "Nice-to-have" funktsionaalsused - GPS koordinaatide salvestamine Eventide puhul
 3. Back-end
   1. "Nice-to-have" funktsionaalsused - küsimuste tüübid
