@@ -624,3 +624,73 @@ Puuduvad
 
 ### **2a. Vastavat uuringut ei eksisteeri**  
 <== 1. Süsteem tagastab tühja JSON faili
+
+
+
+
+
+***
+
+# Use Case UC-B-13: Küsimustike vastuste vastuvõtt      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Back-endi funktsionaalne nõue 11.   
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Androidi rakendus.      
+ 
+### **Tegevuse eesmärk:**   
+1. Võtta vastu ja salvestada küsimustiku vastused.      
+
+### **Osalevad süsteemid**  
+-        
+
+### **Eeltingimused:**    
+1. Androidi rakenduses on küsimustike vastuseid, mida pole back-endi saadetud
+
+### **Järeltingimused:**    
+1. Küsimustiku vastused on salvestatud andmebaasi.     
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Androidi rakendus teeb back-endi POST päringu, mis sisaldab küsimustiku vastuseid ning uuringu identifikaatorit.      
+<== 2. Süsteem (a) võtab andmed vastu, (b) salvestab vastused andmebaasi ning (c) saadab tagasi kinnituse, et andmed on salvestatud.          
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+Puuduvad
+
+
+
+***
+
+# Use Case UC-B-14: Sündmuste tulemuste vastuvõtt      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Back-endi funktsionaalne nõue 10.   
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Androidi rakendus.      
+ 
+### **Tegevuse eesmärk:**   
+1. Võtta vastu ja salvestada sündmuse tulemused.      
+
+### **Osalevad süsteemid**  
+-        
+
+### **Eeltingimused:**    
+1. Androidi rakenduses on sündmuste tulemusi, mida pole back-endi saadetud
+
+### **Järeltingimused:**    
+1. Sündmuse tulemused on salvestatud andmebaasi.     
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Androidi rakendus teeb back-endi POST päringu, mis sisaldab sündmuse tulemusi ning uuringu identifikaatorit.      
+<== 2. Süsteem (a) võtab andmed vastu, (b) salvestab vastused andmebaasi ning (c) saadab tagasi kinnituse, et andmed on salvestatud.          
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+Puuduvad
