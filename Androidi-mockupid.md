@@ -48,3 +48,7 @@
 
 ### Ühe sätte detailsem vaade:
 ![Detailed settings view](http://i.imgur.com/FDmIO1M.png)
+
+### Sündmuse valimine (kaks varianti - hiljem täpsustub, kumb käiku läheb):
+![Start event 1](http://i.imgur.com/ArKR26a.png)
+![Start event 2](http://i.imgur.com/lt7dghZ.png)
