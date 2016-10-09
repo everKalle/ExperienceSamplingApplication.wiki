@@ -22,7 +22,7 @@
 
 ![Main menu](http://i.imgur.com/jMtEoDo.png)
 
-### Otsimine (meil tuleb ainult keywordi järgi otsimine):
+### Otsimine (meil tuleb ainult uuringu nime järgi otsimine, kuid umbes selline layout):
 ![Searching](http://i.imgur.com/kXeAt72.png)
 
 ### Vabateksti küsimus:
