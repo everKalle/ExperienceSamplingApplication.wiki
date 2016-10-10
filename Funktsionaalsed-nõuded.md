@@ -44,14 +44,15 @@ Tegemist on kahe rakendusega:
 6. Kasutaja peab saama küsimustele vastata:  [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-6-k%C3%BCsimuste-sessioon-k%C3%BCsimustele-vastamine)
   1. Vabatekstiga [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/43)
   2. Valikvastustega [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/44)
-7. Kasutajale peab olema võimalik esitada küsimusi kas suvalistel momentidel päeva jooksul või kindlaksmääratud aegadel
+7. Kasutaja peab saama liikuda vastamisel eelnevate ja järgmiste küsimuste vahel nuppudega "Back" ja "Next"
+8. Kasutajale peab olema võimalik esitada küsimusi kas suvalistel momentidel päeva jooksul või kindlaksmääratud aegadel
   1. See peab sõltuma sellest, kuidas uuring on üles seatud
-8. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale seadme väljalülitamise järgset sisselülitamist [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/38)
-9. Rakendus sulgub, kui kasutaja soovib viimase aktiivse uuringu lõpetada või kui viimane aktiivne uuring saab läbi
-10. Ajutiselt peab rakendus andmed salvestama telefoni mällu [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/11)
+9. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale seadme väljalülitamise järgset sisselülitamist [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/38)
+10. Rakendus sulgub, kui kasutaja soovib viimase aktiivse uuringu lõpetada või kui viimane aktiivne uuring saab läbi
+11. Ajutiselt peab rakendus andmed salvestama telefoni mällu [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/11)
   1. Andmed tuleb saata kas kord päevas või otsekohe peale andmete kogumist veebiserverile
     1. Andmed tuleks saata serverile turvaliselt (näiteks enkrüpteeritud kujul)
-11. Kasutaja jaoks peab rakenduses olema "event" ikoon [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/41)
+12. Kasutaja jaoks peab rakenduses olema "event" ikoon [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/41)
   1. Sellele ikoonile vajutades peab kasutaja saama valida "event" tüübi (näiteks jooksmine, jalutamine, ujumine jne) sõltuvalt sellest, kuidas uuring on üles seatud
     1. Peale "event"-i tüübi määramist peab kasutaja vajutama "Start"
       1. Nupule "Start" vajutamise aeg tuleb salvestada
@@ -59,13 +60,13 @@ Tegemist on kahe rakendusega:
       1. Kirje juures peab olema ka nupp "Stop", millega saab "event"-i peatada
       2. "event"-i peatamisel tuleb "event"-i lõpuaeg salvestada
       3. Samuti peab uuringu ülesseadja saama seadistada kontroll alarmi, kui "event" on kestnud rohkem kui X aega (näiteks kasutaja on jooksnud juba 7 tundi, aga pole ikka veel seda "event"-i lõpetanud)
-12. Kasutaja peab saama seadistada nn "piiksuvaba" perioodi, mille jooksul kasutajale ei saadeta teadete ribasse teateid ega käivitata ühtegi alarmi [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/36)
-13. Kasutajal peab olema võimalik konfigureerida küsimustiku algust tähistavat alarmi [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/37)
+13. Kasutaja peab saama seadistada nn "piiksuvaba" perioodi, mille jooksul kasutajale ei saadeta teadete ribasse teateid ega käivitata ühtegi alarmi [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/36)
+14. Kasutajal peab olema võimalik konfigureerida küsimustiku algust tähistavat alarmi [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/37)
   1. Kasutaja peab saama muuta alarmi helitugevust (ka hääletuks)
   2. Kasutajal peab olema võimalus valida endale sobiv alarm
     1. Lisaks helilistele alarmidele peab olema võimalik valida ka vibratsioon
-14. Kasutajal peab olema võimalik valida teine keel (näiteks eesti, inglise, saksa) [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/40)
-15. Kasutaja nõustumisel peab rakendus kasutaja GPS-koordinaate salvestama
+15. Kasutajal peab olema võimalik valida teine keel (näiteks eesti, inglise, saksa) [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/40)
+16. Kasutaja nõustumisel peab rakendus kasutaja GPS-koordinaate salvestama
 
 
 ## Back-end (Veebirakendus)
