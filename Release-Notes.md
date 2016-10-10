@@ -6,7 +6,7 @@
 * Teadete saatmine ning uuringu küsimustele vastamine ("ok", "postpone" ja "refuse")
 * Piiksuvaba perioodi seadistamine
 * Alarmi tüübi ja heli muutmine
-* lokaalne andmebaas
+* lokaalne andmebaas (telefoni mällu salvestamine)
 * Rakenduse pidev töötamine (ka peale seadme taaskäivitamist)
 
 **Known bugs**
