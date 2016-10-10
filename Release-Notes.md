@@ -3,11 +3,15 @@
 ## Android rakendus:
 
 **Implementeeritud:**
-* idk
-* ...
+* Teadete saatmine ning uuringu küsimustele vastamine ("ok", "postpone" ja "refuse")
+* Piiksuvaba perioodi seadistamine
+* Alarmi tüübi ja heli muutmine
+* lokaalne andmebaas
+* Rakenduse pidev töötamine (ka peale seadme taaskäivitamist)
 
 **Known bugs**
-* still idk
+* Võimalik luua kattuvate aegadega piiksuvabasid perioode
+* Võimalik seadistada selline piiksuvaba periood, et küsimusi ei saagi saata
 
 
 ## Back-end:
