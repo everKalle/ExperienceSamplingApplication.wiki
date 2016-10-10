@@ -8,6 +8,10 @@ Tere tulemast Kogemuse väljavõtte meetodi rakenduse wikisse.
 
 ***
 
+[Release Notes](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Release-Notes)
+
+***
+
 [Funktsionaalsed nõuded](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Funktsionaalsed-n%C3%B5uded)
 
 [Mittefunktsionaalsed nõuded](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Mittefunktsionaalsed-n%C3%B5uded)
