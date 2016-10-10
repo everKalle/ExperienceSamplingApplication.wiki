@@ -5,7 +5,7 @@
 1. Kasutajakonto loomine ei tohi võtta kauem kui 3 minutit
 2. Esmakordsel kasutajal ei tohiks esimese uuringuga liitumine võtta rohkem kui 1 minut eeldustel, et ta teab, millistest uuringutest on huvitatud ning uuringud on saadaval
 3. Mitte rohkem, kui üks kasutaja kümnest (olenemata sellest, kas on algaja või mitte) ei tohiks hätta jääda alarmide seadistamisega (helitugevus, alarmi tüüp)
-4. Igast põhivaatest peab igasse teise põhivaatesse jõudma 2 puudutusega 
+4. Igast põhivaatest peab igasse teise põhivaatesse (aktiivsed uuringud, uuringutega liitumine, sündmused ja seaded) jõudma 2 puudutusega 
 5. Peale sisse logimist peab iga sätte muutmiseni jõudma maksimaalselt 3 puudutusega
 6. Sellest, et kasutaja jaoks huvi pakkuvaid uuringuid ei ole, peab kasutaja teada saama vähemalt 2 minuti jooksul peale uuringute otsimise alustamist
 7. Peale seda kui kasutaja vajutab nupule, nõustumaks küsimustikule vastama, peaks kasutaja ette vastav küsimustik ilmuma vähemalt 5 sekundiga.
@@ -14,7 +14,7 @@
 
 5. Rakendus peab suutma vastata vähemalt 100-le uuringute listi ja uuringute sisu päringule sekundis
 6. Rakendus peab suutma vastu võtta vähemalt 100 uuringu vastust sekundis
-7. Üksiku küsimuse seadistamine ei tohi võtta kauem kui 2 minutit
+7. Üksiku küsimuse (sõltumata küsimuse tüübist) seadistamine ei tohi võtta kauem kui 2 minutit
 8. "Custom event"-i seadistamine ei tohi võtta kauem kui 1 minut.
 
 # Projekti läbiviimiseks kasutatavad tehnoloogiad:
