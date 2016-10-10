@@ -59,12 +59,12 @@ Tegemist on kahe rakendusega:
       1. Kirje juures peab olema ka nupp "Stop", millega saab "event"-i peatada
       2. "event"-i peatamisel tuleb "event"-i lõpuaeg salvestada
       3. Samuti peab uuringu ülesseadja saama seadistada kontroll alarmi, kui "event" on kestnud rohkem kui X aega (näiteks kasutaja on jooksnud juba 7 tundi, aga pole ikka veel seda "event"-i lõpetanud)
-12. Kasutaja peab saama seadistada nn "piiksuvaba" perioodi, mille jooksul kasutajale ei saadeta teadete ribasse teateid ega käivitata ühtegi alarmi [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/36)
-13. Kasutajal peab olema võimalik konfigureerida küsimustiku algust tähistavat alarmi [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/37)
+12. Kasutaja peab saama seadistada nn "piiksuvaba" perioodi, mille jooksul kasutajale ei saadeta teadete ribasse teateid ega käivitata ühtegi alarmi [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-8-piiksuvaba-perioodi-seadistamine / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/36)
+13. Kasutajal peab olema võimalik konfigureerida küsimustiku algust tähistavat alarmi [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-9-k%C3%BCsimustiku-algust-t%C3%A4histava-alarmi-muutmine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/37)
   1. Kasutaja peab saama muuta alarmi helitugevust (ka hääletuks)
   2. Kasutajal peab olema võimalus valida endale sobiv alarm
     1. Lisaks helilistele alarmidele peab olema võimalik valida ka vibratsioon
-14. Kasutajal peab olema võimalik valida teine keel (näiteks eesti, inglise, saksa) [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/40)
+14. Kasutajal peab olema võimalik valida teine keel (näiteks eesti, inglise, saksa) [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-10-keele-valik) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/40)
 15. Kasutaja nõustumisel peab rakendus kasutaja GPS-koordinaate salvestama
 
 
