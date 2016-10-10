@@ -113,7 +113,7 @@
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-==> 1. Kasutaja vajutab uuringu juures nupul "Quit" ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#aktiivsete-uuringute-vaade)).
+==> 1. Kasutaja vajutab uuringu juures nupul "Quit" ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#aktiivsete-uuringute-vaade)).        
 <== 2. Rakendus palub kinnitada uuringust lahkumise.      
 ==> 3. Kasutaja (a) kinnitab lahkumise või (b) katkestab lahkumise.      
 <== 4a. Kui kasutaja kinnitas lahkumise, siis rakendus (a) eemaldab uuringuga seonduvad andmed seadme mälust (väljaarvatud vastused, mida pole veel back-endi saadetud), (b) eemaldab uuringu kasutaja aktiivsete uuringute nimekirjast ning (c) ei alusta enam selle uuringuga seonduvaid küsimuste sessioone.       
@@ -267,9 +267,155 @@ Puuduvad _//TODO: confirm_
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-<== 1. Kasutaja taaskäivitab oma Android seadme.     
-==> 2. _//TODO: siin on service? täiendada_
+_//TODO_
 
 ## **Sündmused alternatiivstsenaariumite puhul**    
 
-Puuduvad _//TODO: confirm_      
+Puuduvad _//TODO: confirm_   
+
+***
+
+# Use Case UC-A-8: "Piiksuvaba" perioodi seadistamine     
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Androidi rakenduse funktsionaalne nõue 12.  
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Uuringus osaleja või isik, kes soovib mõnest uuringust osa võtta.      
+ 
+### **Tegevuse eesmärk:**   
+1. Seadistada periood, mille jooksul ei esitata uuringus osalemise korral küsimustike.      
+
+### **Osalevad süsteemid:**     
+1. Androidil baseeruv nutitelefon.         
+
+### **Eeltingimused:**    
+1. Kasutaja on rakendusse sisse loginud.            
+
+### **Järeltingimused:**    
+1. Piiksuvaba periood on edukalt seatud.         
+    
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Kasutaja valib rakenduse ülemiselt ribalt piiksuvaba perioodi seadistamise ikooni (kell, [Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#peamen%C3%BC%C3%BC)).         
+<== 2. Rakendus avab piiksuvaba perioodi seadistuse akna. ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#piiksuvabade-perioodide-aken))           
+==> 3. Kasutaja vajutab nupul "Add new".           
+<== 4. Rakendus avab uue piiksuvaba perioodi lisamise vaate ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#uue-piiksuvaba-perioodi-lisamine-olemasoleva-muutmine)).            
+==> 5. Kasutaja määrab perioodi algus- ja lõppkellaaja.            
+==> 6. Kasutaja vajutab nupul "Set".           
+<== 7. Rakendus salvestab uue perioodi.          
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+### **3a. Kasutaja ei soovinud uut perioodi lisada**       
+
+==> 1. Kasutaja vajutab nupul "Add new", aga tegelikult ei soovinud uut perioodi lisada.       
+==> 2. Kasutaja vajutab nupul "Cancel".       
+<== 3. Rakendus (a) ei salvesta uut perioodi ning (b) sulgeb uue perioodi lisamise vaate.         
+
+### **5a. Lõppkellaaeg eelneb alguskellaajale**       
+
+==> 1. Kasutaja sisestab perioodi lõppkellajaks aja, mis eelneb alguskellaajale.       
+<== 2. Rakendus annab kasutajale teada, et tegu on vigase perioodiga.       
+==> 3. Kasutaja sisestab lõppkellaaja, mis järgneb alguskellaajale.        
+    4. Tegevus jätkub eduka stsenaariumi punktist 6.         
+
+### **7a. Lisatud piiksuvaba perioodi pole kasutajal enam vaja.**       
+
+==> 1. Kasutaja on lisanud piiksuvaba perioodi, mida tal enam vaja pole.       
+==> 2. Kasutaja vajutab perioodi kõrval nupule "Disable".       
+<== 3. Rakendus küsib kasutajalt kinnitust perioodi eemaldamise kohta ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#piiksuvaba-perioodi-kustutamine)).        
+==> 4. Kasutaja (a) kinnitab perioodi eemaldamise või (b) katkestab eemaldamise.         
+<== 5a. Kui kasutaja kinnitab eemaldamise, siis rakendus eemaldab piiksuvaba perioodi.         
+<== 5b. Kui kasutaja katkestab eemaldamise, siis rakendus ei eemalda piiksuvaba perioodi.         
+
+### **7a. Lisatud piiksuvaba perioodi on seadistatud valesti.**       
+
+==> 1. Kasutaja on lisanud piiksuvaba perioodi tema jaoks ebasobivate kellaaegadega.       
+==> 2. Kasutaja vajutab perioodi kõrval nupule "Edit".       
+<== 3. Rakendus avab vaate perioodi muutmiseks (Identne loomise vaatega).        
+==> 4. Kasutaja määrab uue algus- ja/või lõppkellaaja.        
+==> 5. Kasutaja vajutab nupul "Set".             
+<== 6. Rakendus salvestab uue algus- ja lõppkellaaja.            
+
+
+***
+
+# Use Case UC-A-9: Küsimustiku algust tähistava alarmi muutmine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Androidi rakenduse funktsionaalne nõue 13.  
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Uuringus osaleja või isik, kes soovib mõnest uuringust osa võtta.      
+ 
+### **Tegevuse eesmärk:**   
+1. Muuta küsimuste sessiooni algust tähistavat alarmi.      
+
+### **Osalevad süsteemid:**     
+1. Androidil baseeruv nutitelefon.         
+
+### **Eeltingimused:**    
+1. Kasutaja on rakendusse sisse loginud.            
+
+### **Järeltingimused:**    
+1. Küsimuste sessiooni algust tähistav alarm on muudetud.         
+    
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Kasutaja valib rakenduse peamenüüst valiku "Settings" ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#peamen%C3%BC%C3%BC)).         
+<== 2. Rakendus avab rakenduse seadete vaate. ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#s%C3%A4tted))
+==> 3. Kasutaja valib nimekirjast "Alarm type".           
+<== 4. Rakendus avab alarmi tüübi valiku akna ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#%C3%9Che-s%C3%A4tte-detailsem-vaade)).
+==> 5. Kasutaja valib alarmiks kas helisignaali või vibratsiooni.            
+<== 6. Rakendus salvestab alarmi tüübi vastavalt kasutaja valikule.        
+==> 7. Kasutaja valib nimekirjast "Alarm tone".        
+<== 8. Rakendus avab valitavate helisignaalide nimekirja.          
+==> 9. Kasutaja valib nimekirjast sobiva helisignaali.          
+<== 10. Rakendus salvestab sessiooni algust tähistava helisignaali vastavalt kasutaja valikule.        
+
+## **Sündmused alternatiivstsenaariumite puhul**      
+
+Puuduvad     
+
+***
+
+# Use Case UC-A-10: Keele valik      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Androidi rakenduse funktsionaalne nõue 14.  
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Uuringus osaleja või isik, kes soovib mõnest uuringust osa võtta.      
+ 
+### **Tegevuse eesmärk:**   
+1. Muuta rakenduse keelt.      
+
+### **Osalevad süsteemid:**     
+1. Androidil baseeruv nutitelefon.         
+
+### **Eeltingimused:**    
+1. Kasutaja on rakendusse sisse loginud.            
+
+### **Järeltingimused:**    
+1. Rakenduse keel on vahetatud.         
+    
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+==> 1. Kasutaja valib rakenduse peamenüüst valiku "Settings" ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#peamen%C3%BC%C3%BC)).         
+<== 2. Rakendus avab rakenduse seadete vaate. ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#s%C3%A4tted))
+==> 3. Kasutaja valib nimekirjast valiku "Language".           
+<== 4. Rakendus avab keele valiku nimekirja.
+==> 5. Kasutaja valib nimekirjast sobiva keele.            
+<== 6. Rakendus (a) muudab keele vastavalt kasutaja valikule, (b) salvestab keele valiku ning (c) sulgeb keele valiku nimekirja.
+
+## **Sündmused alternatiivstsenaariumite puhul**      
+
+Puuduvad       
+   
