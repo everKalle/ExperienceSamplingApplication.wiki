@@ -11,7 +11,7 @@
 
 **Known bugs**
 * Võimalik luua kattuvate aegadega piiksuvabasid perioode
-* Võimalik seadistada selline piiksuvaba periood, et küsimusi ei saagi saata
+* Võimalik seadistada selline piiksuvaba periood, et küsimusi ei saagi saata. [issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/76)
 * Küsimustiku postpone ei pruugi korralikult töötada, telefoni peal ei töötanud, emulaatoris töötas - peame täpsustavalt uurima milles probleem.
 
 
