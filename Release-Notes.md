@@ -12,6 +12,8 @@
 **Known bugs**
 * Võimalik luua kattuvate aegadega piiksuvabasid perioode
 * Võimalik seadistada selline piiksuvaba periood, et küsimusi ei saagi saata
+* Küsimustiku postpone ei pruugi korralikult töötada, telefoni peal ei töötanud, emulaatoris töötas - peame täpsustavalt uurima milles probleem.
+* Küsimustikule vastamine salvestab vastused korralikult, kuid rakendus ise crashib peale seda, kaotades kõik järgmised "piiksud" ehk notificationeid rohkem ei saadeta.
 
 
 ## Back-end:
