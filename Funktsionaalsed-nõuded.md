@@ -29,10 +29,7 @@ Tegemist on kahe rakendusega:
 ## Androidi rakendus
 1. Kasutaja peab saama rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-Rakenduse-Use-Case'id#use-case-uc-a-1-androidi-rakendusse-sisselogimine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/39)
 2. Kasutaja peab saama uuringutega liituda (mitmega)  [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-2-uuringuga-liitumine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/42)
-  1. Kasutaja peab saama filtreerida uuringuid:
-    1. Märksõna abil
-    2. Kuupäevade abil
-      1. Kasutajal peab olema võimalik valida filtreerimiseks nii uuringu alguse kuupäev, lõpukuupäev kui ka ajavahemik (nt 01.01.2017 - 05.01.2017)
+  1. Kasutaja peab saama otsida uuringuid märksõna (nime mingi osa või terve nime) abil
   2. Kasutaja peab saama liituda sobiva(te) uuringu(te)ga
 3. Kasutaja peab saama uuringutest lahkuda  [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-3-uuringust-lahkumine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/35)
 4. Kasutaja peab saama näha kõiki oma aktiivseid uuringuid  [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-4-aktiivsete-uuringute-vaatamine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/29)
