@@ -10,7 +10,7 @@
 * Rakenduse pidev töötamine (ka peale seadme taaskäivitamist)
 
 **Known bugs**
-* Võimalik luua kattuvate aegadega piiksuvabasid perioode
+* Võimalik luua kattuvate aegadega piiksuvabasid perioode [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/77)
 * Võimalik seadistada selline piiksuvaba periood, et küsimusi ei saagi saata. [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/76)
 * Küsimustiku postpone ei pruugi korralikult töötada, telefoni peal ei töötanud, emulaatoris töötas - peame täpsustavalt uurima milles probleem. [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/75)
 * Jutumärgid kasutaja sisendis FreeText küsimuse puhul, võivad probleeme tekitada. [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/66)
