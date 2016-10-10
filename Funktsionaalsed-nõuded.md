@@ -34,7 +34,7 @@ Tegemist on kahe rakendusega:
 3. Kasutaja peab saama uuringutest lahkuda  [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-3-uuringust-lahkumine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/35)
 4. Kasutaja peab saama näha kõiki oma aktiivseid uuringuid  [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-4-aktiivsete-uuringute-vaatamine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/29)
 5. Kasutaja peab saama uue küsimuste sessiooni alguses märguande  [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-5-k%C3%BCsimuste-sessiooni-algus)
-  1. Märku andmine peab toimuma alarmiga
+  1. Märku andmine peab toimuma alarmiga 
   2. Kasutaja peab saama valida "ok" ja "refuse" vahel. Lisaks võib olla ka valik "postpone"
     1. Valides "ok" nõustub kasutaja küsimustele vastama ning küsimuste küsimine peab pihta hakkama  [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-6-k%C3%BCsimuste-sessioon-k%C3%BCsimustele-vastamine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/19)
     2. Valides "refuse" keeldub kasutaja küsimustele vastamast ning rakendus ei tohi küsimusi kasutajale esitada [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/25)
@@ -59,7 +59,7 @@ Tegemist on kahe rakendusega:
       1. Kirje juures peab olema ka nupp "Stop", millega saab "event"-i peatada
       2. "event"-i peatamisel tuleb "event"-i lõpuaeg salvestada
       3. Samuti peab uuringu ülesseadja saama seadistada kontroll alarmi, kui "event" on kestnud rohkem kui X aega (näiteks kasutaja on jooksnud juba 7 tundi, aga pole ikka veel seda "event"-i lõpetanud)
-12. Kasutaja peab saama seadistada nn "piiksuvaba" perioodi, mille jooksul kasutajat ei tüüdata [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/36)
+12. Kasutaja peab saama seadistada nn "piiksuvaba" perioodi, mille jooksul kasutajale ei saadeta teadete ribasse teateid ega käivitata ühtegi alarmi [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/36)
 13. Kasutajal peab olema võimalik konfigureerida küsimustiku algust tähistavat alarmi [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/37)
   1. Kasutaja peab saama muuta alarmi helitugevust (ka hääletuks)
   2. Kasutajal peab olema võimalus valida endale sobiv alarm
