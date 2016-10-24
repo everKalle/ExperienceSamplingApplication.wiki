@@ -22,5 +22,9 @@ Tere tulemast Kogemuse väljavõtte meetodi rakenduse wikisse.
 
 ***
 
+[Päringud](https://github.com/everKalle/ExperienceSamplingApplication/wiki/P%C3%A4ringud-back-endi)
+
+***
+
 Back-endi build-i staatus:    
 ![build](https://api.travis-ci.org/everKalle/ExperienceSamplingApplication.svg?branch=master)
