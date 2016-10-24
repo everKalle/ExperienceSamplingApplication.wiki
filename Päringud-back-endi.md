@@ -1,0 +1,121 @@
+# Uuringud
+
+## Avalike uuringute list
+
+**Aadress**
+`https://experiencesampling.herokuapp.com/index.php/study/get_public_studies`
+
+**Sisend**
+* _Puudub_
+
+**Väljund**
+* Avalike uuringute andmed json kujul. Näide:
+![json_näide](http://i.imgur.com/Lt4l1Rx.png)
+
+***
+
+## Ühe osaleja uuringute list
+
+**Aadress**
+`https://experiencesampling.herokuapp.com/index.php/study/get_participant_studies`
+
+**Sisend**
+* `'token'`
+
+**Väljund**
+* `'invalid_token'` - kasutaja tuvastamine ebaõnnestus
+* `'nothing'` - mõni sisendväli on tühi
+* Kasutaja uuringud json kujul:
+![json_näide](http://i.imgur.com/6trf6Vs.png)         
+`NB! võrreldes esimese päringuga, on juures väli 'join_date'`
+
+***
+
+## Osaleja ühineb uuringuga
+
+**Aadress**
+`https://experiencesampling.herokuapp.com/index.php/study/participant_join_study`
+
+**Sisend**
+* `'token'`
+* `'study_id'`
+
+**Väljund**
+* `'success'` - uuringuga ühinemine õnnestus
+* `'invalid_study'` - antud `study_id`-ga uuringut ei eksisteeri
+* `'invalid_token'` - kasutaja tuvastamine ebaõnnestus
+* `'nothing'` - mõni sisendväli on tühi
+
+***
+
+# Tulemuste salvestamine
+
+## Küsimustike vastuste salvestamine
+
+**Aadress**
+`https://experiencesampling.herokuapp.com/index.php/study/store_study_results`
+
+**Sisend**
+* `'token'`
+* `'study_id'`
+* `'answers'` - vastused CSV kujul
+
+**Väljund**
+* `'success'` - andmed on salvestatud back-endi andmebaasi
+* `'invalid_study'` - antud `study_id`-ga uuringut ei eksisteeri
+* `'invalid_token'` - kasutaja tuvastamine ebaõnnestus
+* `'nothing'` - mõni sisendväli on tühi
+
+***
+
+## Sündmuste aegade salvestamine
+
+**Aadress**
+`https://experiencesampling.herokuapp.com/index.php/study/store_event_results`
+
+**Sisend**
+* `'token'`
+* `'event_id'`
+* `'time'` - sündmuse aeg (int)
+
+**Väljund**
+* `'success'` - andmed on salvestatud back-endi andmebaasi
+* `'invalid_time'` - saadud aeg on vigane (eg saadi sõne)
+* `'invalid_study'` - antud `study_id`-ga uuringut ei eksisteeri
+* `'invalid_token'` - kasutaja tuvastamine ebaõnnestus
+* `'nothing'` - mõni sisendväli on tühi
+
+***
+
+# Osalejate kontod
+
+## Osaleja tuvastamine
+
+**Aadress**
+`https://experiencesampling.herokuapp.com/index.php/participant/login`
+
+**Sisend**
+* `'email'`
+* `'password'` - parool hashitud kujul
+
+**Väljund**
+* `token` - kasutaja tuvastamine õnnestus
+* `'invalid'` - email/parool on vale
+* `'nothing'` - mõni sisendväli on tühi
+
+***
+
+## Osaleja konto loomine
+
+**Aadress**
+`https://experiencesampling.herokuapp.com/index.php/participant/register`
+
+
+**Sisend**
+* `'email'`
+* `'password'` - parool hashitud kujul
+
+**Väljund**
+* `'success'` - konto on edukalt loodud ja salvestatud andmebaasi
+* `'exists'` - antud e-maili aadressiga konto juba eksisteerib
+* `'nothing'` - mõni sisendväli on tühi
