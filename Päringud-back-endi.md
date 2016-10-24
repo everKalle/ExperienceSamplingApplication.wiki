@@ -10,7 +10,7 @@
 
 **Väljund**
 * Avalike uuringute andmed json kujul. Näide:
-![json_näide](http://i.imgur.com/Lt4l1Rx.png)
+![json_näide](http://i.imgur.com/m17DTVH.png)
 
 ***
 
@@ -26,7 +26,7 @@
 * `'invalid_token'` - kasutaja tuvastamine ebaõnnestus
 * `'nothing'` - mõni sisendväli on tühi
 * Kasutaja uuringud json kujul:
-![json_näide](http://i.imgur.com/6trf6Vs.png)         
+![json_näide](http://i.imgur.com/E7YzzrB.png)         
 `NB! võrreldes esimese päringuga, on juures väli 'join_date'`
 
 ***
