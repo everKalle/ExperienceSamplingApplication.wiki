@@ -2,7 +2,7 @@
 
 ## Avalike uuringute list
 
-**Aadress**
+**Aadress**      
 `https://experiencesampling.herokuapp.com/index.php/study/get_public_studies`
 
 **Sisend**
@@ -16,7 +16,7 @@
 
 ## Ühe osaleja uuringute list
 
-**Aadress**
+**Aadress**      
 `https://experiencesampling.herokuapp.com/index.php/study/get_participant_studies`
 
 **Sisend**
@@ -33,7 +33,7 @@
 
 ## Osaleja ühineb uuringuga
 
-**Aadress**
+**Aadress**      
 `https://experiencesampling.herokuapp.com/index.php/study/participant_join_study`
 
 **Sisend**
@@ -52,7 +52,7 @@
 
 ## Küsimustike vastuste salvestamine
 
-**Aadress**
+**Aadress**      
 `https://experiencesampling.herokuapp.com/index.php/study/store_study_results`
 
 **Sisend**
@@ -70,7 +70,7 @@
 
 ## Sündmuste aegade salvestamine
 
-**Aadress**
+**Aadress**      
 `https://experiencesampling.herokuapp.com/index.php/study/store_event_results`
 
 **Sisend**
@@ -91,7 +91,7 @@
 
 ## Osaleja tuvastamine
 
-**Aadress**
+**Aadress**      
 `https://experiencesampling.herokuapp.com/index.php/participant/login`
 
 **Sisend**
@@ -107,7 +107,7 @@
 
 ## Osaleja konto loomine
 
-**Aadress**
+**Aadress**      
 `https://experiencesampling.herokuapp.com/index.php/participant/register`
 
 
