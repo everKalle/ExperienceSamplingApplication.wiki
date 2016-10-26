@@ -53,3 +53,13 @@ Kohtumisel käsitlesime järgmiseid teemasid:
 * Kui kasutaja keeldub mingil korral küsimustikule vastamisest, siis peaks selle korra kohta vastuste asemel märgitud, et kasutaja keeldus vastamisest
 * Iga kord kui esitataksse küsimustik, peab rakendus esitama samad küsimused - st. ei võeta alamhulka vms.
 * Kui kasutaja lükkab vastamise edasi, siis peaks kogu selle edasilükkamise perioodi jooksul olema võimalik kasutajal alustada küsimustikule vastamist. (st. kasutaja ei pea ootama edasilükkamise aja lõppu, millal antakse kasutajale uus märguanne).
+
+
+
+***
+
+**21.10.16** - 15 minutit
+
+Kohtumisel käsitlesime järgmiseid teemasid:
+* Näitasime valminud back-endi ja Androidi rakenduse funktsionaalsusi
+* Sündmuse lõpetamist peaks saama teha ka rakenduse seest (st mitte ainult notification-i juurest).
