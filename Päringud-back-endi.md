@@ -5,6 +5,9 @@
 **Aadress**      
 `https://experiencesampling.herokuapp.com/index.php/study/get_public_studies`
 
+**Päringu tüüp**        
+`GET`
+
 **Sisend**
 * _Puudub_
 
@@ -18,6 +21,9 @@
 
 **Aadress**      
 `https://experiencesampling.herokuapp.com/index.php/study/get_participant_studies`
+
+**Päringu tüüp**        
+`POST`
 
 **Sisend**
 * `'token'`
@@ -35,6 +41,29 @@
 
 **Aadress**      
 `https://experiencesampling.herokuapp.com/index.php/study/participant_join_study`
+
+**Päringu tüüp**        
+`POST`
+
+**Sisend**
+* `'token'`
+* `'study_id'`
+
+**Väljund**
+* `'success'` - uuringuga ühinemine õnnestus
+* `'invalid_study'` - antud `study_id`-ga uuringut ei eksisteeri
+* `'invalid_token'` - kasutaja tuvastamine ebaõnnestus
+* `'nothing'` - mõni sisendväli on tühi
+
+***
+
+## Osaleja lahkub uuringust
+
+**Aadress**      
+`https://experiencesampling.herokuapp.com/index.php/study/participant_leave_study`
+
+**Päringu tüüp**        
+`POST`
 
 **Sisend**
 * `'token'`
@@ -55,6 +84,9 @@
 **Aadress**      
 `https://experiencesampling.herokuapp.com/index.php/study/store_study_results`
 
+**Päringu tüüp**        
+`POST`
+
 **Sisend**
 * `'token'`
 * `'study_id'`
@@ -72,6 +104,9 @@
 
 **Aadress**      
 `https://experiencesampling.herokuapp.com/index.php/study/store_event_results`
+
+**Päringu tüüp**        
+`POST`
 
 **Sisend**
 * `'token'`
@@ -94,6 +129,9 @@
 **Aadress**      
 `https://experiencesampling.herokuapp.com/index.php/participant/login`
 
+**Päringu tüüp**        
+`POST`
+
 **Sisend**
 * `'email'`
 * `'password'` - parool hashitud kujul
@@ -109,6 +147,9 @@
 
 **Aadress**      
 `https://experiencesampling.herokuapp.com/index.php/participant/register`
+
+**Päringu tüüp**        
+`POST`
 
 
 **Sisend**
