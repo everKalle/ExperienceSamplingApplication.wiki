@@ -63,3 +63,14 @@ Kohtumisel käsitlesime järgmiseid teemasid:
 Kohtumisel käsitlesime järgmiseid teemasid:
 * Näitasime valminud back-endi ja Androidi rakenduse funktsionaalsusi
 * Sündmuse lõpetamist peaks saama teha ka rakenduse seest (st mitte ainult notification-i juurest).
+
+***
+
+**04.11.16** - 25 minutit
+
+Kohtumisel käsitlesime järgmiseid teemasid:
+* Näitasime valminud back-endi ja Androidi rakenduse funktsionaalsusi
+* Sündmuse puhul ei peaks salvestama kestvust, vaid algus- ja lõppaega
+* Uuringu muutmisel peaks olema võimalik kõike muuta kui uuring pole veel alanud. Vastasel juhul küsimusi/sündmusi lisada ei saa
+* Korraga peaks saama käivitada ühe sündmuse uuringust. (Erinevatest uuringutest võivad aga sündmused korraga toimuda)
+* Hilisem võimalik lisafunktsionaalsus (mitte aine raames): kasutaja saab endale seada eesmärgid kujul "Jooksen nädalas 3 korda" ning rakendus tuletab seda meelde kasutajale.
