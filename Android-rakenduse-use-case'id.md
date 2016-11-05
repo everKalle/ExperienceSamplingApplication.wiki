@@ -228,7 +228,7 @@ Puuduvad
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-<== 1. Rakendus kuvab küsimuse ning vastavalt küsimuse tüübile kas (a) tekstikasti (vabatekstiga küsimuse puhul) või (b) valikvastused (valikvastustega küsimuse puhul)       
+<== 1. Rakendus kuvab küsimuse ning vastavalt küsimuse tüübile kas (a) tekstikasti (vabatekstiga küsimuse puhul) ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#vabateksti-k%C3%BCsimus)) või (b) valikvastused (valikvastustega küsimuse puhul) ([Mockup #1](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#mitme-vastusega-k%C3%BCsimus) / [Mockup #2](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#raadionuppudega-k%C3%BCsimus))        
 ==> 2a. [Vabatekst] Osaleja sisestab tekstikasti vastuse küsimusele       
 ==> 2b. [Valikvastustega] Osaleja valib valikvastuste seast küsimusele ühe või vähemalt ühe vastuse sõltuvalt uuringu seadetest.      
 ==> 3. Kasutaja vajutab nupul "Save and continue"      
@@ -426,4 +426,48 @@ Puuduvad
 ## **Sündmused alternatiivstsenaariumite puhul**      
 
 Puuduvad       
-   
+  
+***
+
+# Use Case UC-A-11: Sündmuse aja mõõtmine      
+
+
+### **Seotud funktsionaalsed nõuded:**     
+1. Androidi rakenduse funktsionaalne nõue 11.  
+
+### **Tegevust sooritav(ad) isik(ud):**    
+1. Uuringus osaleja.      
+ 
+### **Tegevuse eesmärk:**   
+1. Logida rakendusse sisse.      
+
+### **Osalevad süsteemid:**     
+1. Androidil baseeruv nutitelefon.         
+
+### **Eeltingimused:**    
+1. Kasutajal on süsteemis vähemalt üks konto.    
+2. Kasutaja osaleb vähemalt ühes uuringus.        
+3. Vähemalt ühes neis uuringutes on määratud sündmus(ed).
+
+### **Järeltingimused:**    
+1. Sündmuse algus ja lõppaeg on salvestatud    
+    
+
+## **Sündmused eduka stsenaariumi puhul**    
+
+<== 1. Kasutaja vajutab sobiva uuringu juures "Event" nupul ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#aktiivsete-uuringute-vaade)).      
+==> 2. Rakendus avab selle uuringuga seonduvate sündmuste nimekirja ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#s%C3%BCndmuse-valimine-kaks-varianti---hiljem-t%C3%A4psustub-kumb-k%C3%A4iku-l%C3%A4heb)).      
+<== 3. Kasutaja valib sobiva sündmuse.         
+<== 4. Kasutaja vajutab nupul "Start".       
+==> 5. Rakendus (a) salvestab sündmuse algusaja ning (b) lisab teadete ribasse kirje aktiivse sündmuse kohta ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#s%C3%BCndmuse-teade)).       
+<== 6. Peale sündmusele vastava tegevuse lõppu vajutab kasutaja teadete ribal sündmuse juures asuval nupul "Stop".        
+==> 7. Rakendus (a) lõpetab sündmuse, (b) salvestab sündmuse lõpetamise aja ning (c) eemaldab teadete ribalt sündmusele vastava teate.         
+
+
+## **Sündmused alternatiivstsenaariumite puhul**    
+
+### **6a. Sündmuse kontrollaeg saab täis.**       
+<== 1. Süsteem annab kasutajale alarmiga märku, et kontrollaeg on täis.     
+==> 2a. Kui kasutaja on unustanud rakenduses sündmuse lõpetada, siis ta vajutab nupule "Stop" teadete ribal ning tegevus jätkub eduka stsenaariumi punktist 7.      
+==> 2b. Kui kasutajal jookseb sündmus, mille kontrollaeg on väiksem kui kasutaja reaalelulise vastava sündmuse kestus, siis kasutaja ignoreerib alarmi ning vajutab nupul "Stop" alles siis kui tegevus on tegelikult lõppenud. Peale seda jätkub tegevus eduka stsenaariumi punktist 7.
+
