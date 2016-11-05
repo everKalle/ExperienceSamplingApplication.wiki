@@ -111,11 +111,11 @@
 **Sisend**
 * `'token'`
 * `'event_id'`
-* `'time'` - sündmuse aeg (int)
+* `'start_time'` - sündmuse algusaeg      
+* `'end_time'` - sündmuse lõppaeg       
 
 **Väljund**
 * `'success'` - andmed on salvestatud back-endi andmebaasi
-* `'invalid_time'` - saadud aeg on vigane (eg saadi sõne)
 * `'invalid_study'` - antud `study_id`-ga uuringut ei eksisteeri
 * `'invalid_token'` - kasutaja tuvastamine ebaõnnestus
 * `'nothing'` - mõni sisendväli on tühi
