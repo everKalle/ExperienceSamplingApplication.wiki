@@ -184,7 +184,7 @@ Puuduvad
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-<== 1. Süsteem tuvastab, et uus küsimuste sessioon peaks hetkel algama      
+<== 1. Süsteem tuvastab eelmise sessiooni toimumise aja ning uuringu seadistuste põhjal, et uus küsimuste sessioon peaks hetkel algama.      
 <== 2. Süsteem (a) lisab teadete ribasse teate küsimuste sessiooni alguse kohta ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#uue-k%C3%BCsimustiku-teade)) ning (b) kui kasutaja on seadistustest seda lubanud, siis ka helisignaali ja/või vibratsiooniga.          
 ==> 3. Kasutaja valib teate juures (a) OK, (b) Refuse või (c) Postpone       
 <== 4a. Kui kasutaja valib OK, siis rakendus alustab küsimuste sessiooni ([UC-A-6](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-6-k%C3%BCsimuste-sessioon-k%C3%BCsimustele-vastamine)).         
