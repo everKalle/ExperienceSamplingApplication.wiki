@@ -67,7 +67,7 @@
 ==> 4. Kasutaja vajutab nupul "Search"            
 <== 5. Rakendus (a) teeb back-endi päringu aktiivsete avalike uuringute kohta (seotud use case: [UC-B-11](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(veebirakenduse)-use-case'id#use-case-uc-b-11-aktiivsete-avalike-uuringute-nimekirja-tagastamine)), (b) filtreerib sealt vastavalt otsingutingimustele sobivad uuringud, (d) jätab ära uuringud, milles kasutaja juba osaleb ning (d) kuvab nendest nimekirja ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#otsingutulemuste-kuvamine)).         
 ==> 6. Kasutaja vajutab uuringul, millega ta soovib liituda.      
-<== 7. Rakendus palub kinnitada uuringuga liitumise.
+<== 7. Rakendus palub kinnitada uuringuga liitumise.        
 ==> 8. Kasutaja (a) kinnitab liitumise või (b) katkestab liitumise.       
 <== 9a. Kui kasutaja kinnitas liitumise siis rakendus (a) teeb päringu back-endi vastava uuringu andmete kohta (seotud use case: [UC-B-12](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Back-end'i-(veebirakenduse)-use-case'id#use-case-uc-b-12-kindla-uuringu-andmete-tagastamine)), (b) salvestab andmed seadme mällu ning (c) lisab uuringu kasutaja aktiivsete uuringute listi.        
 <== 9b. Kui kasutaja tühistab liitumise, siis rakendus jääb otsingutulemuste vaatesse.     
@@ -376,9 +376,9 @@ Puuduvad
 ## **Sündmused eduka stsenaariumi puhul**    
 
 ==> 1. Kasutaja valib rakenduse peamenüüst valiku "Settings" ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#peamen%C3%BC%C3%BC)).         
-<== 2. Rakendus avab rakenduse seadete vaate. ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#s%C3%A4tted))
+<== 2. Rakendus avab rakenduse seadete vaate. ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#s%C3%A4tted))             
 ==> 3. Kasutaja valib nimekirjast "Alarm type".           
-<== 4. Rakendus avab alarmi tüübi valiku akna ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#%C3%9Che-s%C3%A4tte-detailsem-vaade)).
+<== 4. Rakendus avab alarmi tüübi valiku akna ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#%C3%9Che-s%C3%A4tte-detailsem-vaade)).        
 ==> 5. Kasutaja valib alarmiks kas helisignaali või vibratsiooni.            
 <== 6. Rakendus salvestab alarmi tüübi vastavalt kasutaja valikule.        
 ==> 7. Kasutaja valib nimekirjast "Alarm tone".        
@@ -419,7 +419,7 @@ Puuduvad
 ==> 1. Kasutaja valib rakenduse peamenüüst valiku "Settings" ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#peamen%C3%BC%C3%BC)).         
 <== 2. Rakendus avab rakenduse seadete vaate. ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#s%C3%A4tted))             
 ==> 3. Kasutaja valib nimekirjast valiku "Language".           
-<== 4. Rakendus avab keele valiku nimekirja.
+<== 4. Rakendus avab keele valiku nimekirja.         
 ==> 5. Kasutaja valib nimekirjast sobiva keele.            
 <== 6. Rakendus (a) muudab keele vastavalt kasutaja valikule, (b) salvestab keele valiku ning (c) sulgeb keele valiku nimekirja.
 
