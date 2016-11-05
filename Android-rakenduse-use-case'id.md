@@ -237,7 +237,12 @@ Puuduvad
 
 ## **Sündmused alternatiivstsenaariumite puhul**    
 
-Puuduvad _//TODO: confirm_      
+### **1a. Kasutaja sulgeb rakenduse kasutades seadme "Home" nuppu**       
+==> 1. Kasutaja sulgeb rakenduse kasutades seadme "Home" nuppu.      
+==> 2. Kasutaja soovib jätkata küsimustikule vastamisega.      
+==> 3. Kasutaja avab rakenduse.      
+<== 4. Rakendus jätkab küsimustiku esitamist samast kohast, kus see enne pooleli jäi.      
+5. Tegevus jätkub eduka stsenaariumi punktist 2.       
 
 ***
 
@@ -259,7 +264,6 @@ Puuduvad _//TODO: confirm_
 
 ### **Eeltingimused:**    
 1. Kasutaja on rakendusse sisse loginud.    
-2. Kasutaja osaleb vähemalt ühes uuringus.    
 
 ### **Järeltingimused:**    
 1. Rakendus käivitub automaatselt peale seadme sisselülitust.    
@@ -267,11 +271,15 @@ Puuduvad _//TODO: confirm_
 
 ## **Sündmused eduka stsenaariumi puhul**    
 
-_//TODO_
+==> 1. Kasutaja osaleb hetkel vähemalt ühes uuringus.         
+==> 2. Kasutaja taaskäivitab Android seadme.             
+<== 3. Rakendus käivitub taustal automaatselt.         
 
 ## **Sündmused alternatiivstsenaariumite puhul**    
 
-Puuduvad _//TODO: confirm_   
+### **1a. Kasutaja ei osale hetkel üheskis uuringus.**       
+==> 1. Kasutaja taaskäivitab Android seadme.      
+<== 2. Rakendus ei käivitu automaatselt.      
 
 ***
 
@@ -409,7 +417,7 @@ Puuduvad
 ## **Sündmused eduka stsenaariumi puhul**    
 
 ==> 1. Kasutaja valib rakenduse peamenüüst valiku "Settings" ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#peamen%C3%BC%C3%BC)).         
-<== 2. Rakendus avab rakenduse seadete vaate. ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#s%C3%A4tted))
+<== 2. Rakendus avab rakenduse seadete vaate. ([Mockup](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid#s%C3%A4tted))             
 ==> 3. Kasutaja valib nimekirjast valiku "Language".           
 <== 4. Rakendus avab keele valiku nimekirja.
 ==> 5. Kasutaja valib nimekirjast sobiva keele.            
