@@ -63,18 +63,15 @@
 ### Iteratsioon 3
 
 1. Suhtlus Androidi rakenduse ja Back-endi vahel
-  1. Uuringute listi päring
-  2. Uuringu sisu päring
-  3. Uuringu vastuste edastus serverisse
-  4. Eventide andmete edastus serverisse
-  5. Offline muudatuste syncimine
+  1. Kasutaja uuringute listi päring (koos uuringute sisuga)
+  2. Uuringu vastuste edastus serverisse
+  3. Eventide andmete edastus serverisse
+  4. Offline muudatuste syncimine (ainult vastuste ja eventi tulemuste osa)
 2. Android
   1. Sisselogimine ja registreerimine otse Androidi rakendusest
   2. Seaded
-    1. Keele valiku seade
-  3. Uuringute otsimine
-    1. Uuringu otsimine uuringu nime järgi
-  4. "Event"-ide käsitlemine
+    1. Keele valiku seade (keeltest implementeeritud ainult inglise keel)
+  3. "Event"-ide käsitlemine
     1. "Event"-i valimine
     2. Ajakulu salvestamine
     3. "Event"-i teadete ribasse ilmumine
@@ -89,7 +86,14 @@
 ### Iteratsioon 4
 
 1. Valideerimine ja verifitseerimine
-2. Android
-  1. Võimalikud "Nice-to-have" funktsionaalsused - GPS koordinaatide salvestamine Eventide puhul
+2. Android    
+  1. Võimalikud "Nice-to-have" funktsionaalsused
+    1. GPS koordinaatide salvestamine Eventide puhul
+    2. "My Events" vaade.
+    3. Erinevad keeled (võimalus neid võimalikult lihtsalt lisada)
+    4. "Info" nupp "My Studies" vaates, kus oleks näha uuringu tüüpi (public/private) ja uuringu "beepide" algus ja lõppaega.
+    5. Nice-to-have küsimustetüüpide support
+  2. Uuringutega ühinemise funktsionaalsus ("Join Studies" vaade)
+  3. Bugide parandused
 3. Back-end
   1. "Nice-to-have" funktsionaalsused - küsimuste tüübid
