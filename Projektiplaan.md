@@ -93,6 +93,7 @@
     3. Erinevad keeled (võimalus neid lisada)
     4. "Info" nupp "My Studies" vaates, kus oleks näha uuringu tüüpi (public/private) ja uuringu "beepide" algus ja lõppaega.
     5. Nice-to-have küsimustetüüpide support
+    6. Rohkem teavitushelinaid
   2. Uuringutega ühinemise funktsionaalsus ("Join Studies" vaade)
   3. Andmete "syncimise" lõpetamine (Uuringu enda andmete uuendamine rakenduses)
   4. Bugide parandused
