@@ -27,3 +27,30 @@
 **Known bugs**
 * Võimalik luua uuring, mille algus- ja või lõppkuupäev on varasem uuringu loomise kuupäevast [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/71)
 * Uuringu detailses vaates näidatakse kestvust kasutaja jaoks valedes ühikutes [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/72)
+
+***
+
+# 3. Iteratsioon
+
+## Android rakendus:
+
+**Implementeeritud:**
+* _//TODO_
+
+**Known bugs**
+* _//TODO_
+
+
+## Back-end:
+
+**Implementeeritud:**
+* Uuringute muutmine
+* Uuringute kustutamine
+* Teisele administraatorile uuringule ligipääsu andmine
+* Privaatsesse uuringusse osalejate lisamine
+* Uuringu tulemuste CSV-failina alla laadimine
+* Sündmuste tulemuste CSV-failina alla laadimine
+* [Päringud](https://github.com/everKalle/ExperienceSamplingApplication/wiki/P%C3%A4ringud-back-endi)
+
+**Known bugs**
+* 
