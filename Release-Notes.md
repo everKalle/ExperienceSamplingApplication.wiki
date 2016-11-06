@@ -52,5 +52,7 @@
 * Sündmuste tulemuste CSV-failina alla laadimine
 * [Päringud](https://github.com/everKalle/ExperienceSamplingApplication/wiki/P%C3%A4ringud-back-endi)
 
-**Known bugs**
-* 
+**Known bugs**      
+Osade eksisteerivate uuringute juures näeb minimaalne aeg piiksude vahel vigane välja:
+![](http://i.imgur.com/qMJEBxz.png)
+Siin ei ole tegelikult tegu veaga, kuna aeg on käsitsi muudetud oluliselt väiksemaks (testimise lihtsustamiseks) kui tegelikult uuringu loomisel võimalik.
