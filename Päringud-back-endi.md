@@ -116,7 +116,7 @@
 
 **Väljund**
 * `'success'` - andmed on salvestatud back-endi andmebaasi
-* `'invalid_study'` - antud `study_id`-ga uuringut ei eksisteeri
+* `'invalid_event'` - antud `event_id`-ga sündmust ei eksisteeri
 * `'invalid_token'` - kasutaja tuvastamine ebaõnnestus
 * `'nothing'` - mõni sisendväli on tühi
 
