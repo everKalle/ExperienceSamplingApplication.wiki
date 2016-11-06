@@ -94,6 +94,7 @@
     4. "Info" nupp "My Studies" vaates, kus oleks näha uuringu tüüpi (public/private) ja uuringu "beepide" algus ja lõppaega.
     5. Nice-to-have küsimustetüüpide support
   2. Uuringutega ühinemise funktsionaalsus ("Join Studies" vaade)
-  3. Bugide parandused
+  3. Andmete "syncimise" lõpetamine (Uuringu enda andmete uuendamine rakenduses)
+  4. Bugide parandused
 3. Back-end
   1. "Nice-to-have" funktsionaalsused - küsimuste tüübid
