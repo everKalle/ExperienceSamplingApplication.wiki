@@ -19,6 +19,3 @@
 * Peale seda tuleks navigeerida ennast ...\ExperienceSamplingApplication\ExperienceSamplingApp\ kausta ning avada tekstiredaatoriga local.properties (local) nimeline fail ja asendada ära "sdk.dir=" väärtus sellega kausta asukohaga, kuhu eelnevalt lahti pakkisid või installeerisid allatõmmatud Android SDK. Näiteks: sdk.dir=C\:\\MinuKaust\\android-sdk-windows NB! kaustade eraldusformaat peab olema selline nagu failis juba olemasoleval seal.
 * Peale seda tuleks käsureal liikuda jällegi ...\ExperienceSamplingApplication\ExperienceSamplingApp\ kausta, ning käivitada käsk "gradlew build" või "gradlew assemble". Mõlemad ilma jutumärkideta.
 * Oodata, kuni käsk täidetakse, ning seejärel liikuda kausta ...\ExperienceSamplingApplication\ExperienceSamplingApp\app\build\outputs\apk, kus leidub fail app-debug.apk. See fail tuleb kanda omale telefoni sisemällu, ning telefonis navigeerida antud faili juurde ja käivitada see.
-
-
-# Back-end
