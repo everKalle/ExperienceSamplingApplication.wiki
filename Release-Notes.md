@@ -41,10 +41,10 @@
 * Eventide käsitlemine (kõik peale My Events vaate)
 
 **Known bugs**
-* Uuringu andmeid peale seda, kui kasutaja on sisse loginud, enam ei uuendata
-* Helitegevuse muutmise aken ei pruugi osades telefonides ekraanile ära mahtuda
-* Kui kasutaja välja logib offlines, olles vahepeal offlines ka sündmusi jooksutanud või küsimustele vastanud, kustutatakse kasutaja syncimata tulemused ära
-* Mõnel seadmel võib heli mitte mängida, kui media volume maas 
+* Uuringu andmeid peale seda, kui kasutaja on sisse loginud, enam ei uuendata [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/65)
+* Helitegevuse muutmise aken ei pruugi osades telefonides ekraanile ära mahtuda [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/96)
+* Kui kasutaja välja logib offlines, olles vahepeal offlines ka sündmusi jooksutanud või küsimustele vastanud, kustutatakse kasutaja syncimata tulemused ära [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/97)
+* Mõnel seadmel võib heli mitte mängida, kui media volume maas [Issue](https://github.com/everKalle/ExperienceSamplingApplication/issues/98)
 
 ## Back-end:
 
