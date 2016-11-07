@@ -7,7 +7,7 @@
 * File -> New -> Import Project...
 * Navigeerida projekti kausta juurde ning avada see ning valida ExperienceSamplingApp
 * Vajutada "OK"
-* Jooksutada 
+* Valida Gradle > ExperienceSamplingApp > build > build 
 
 **Ilma Android Studiota**
 * Kõigepeal tuleks tõmmata Android SDK, juhul kui masinas ei ole. Selle saab [siit](https://developer.android.com/studio/index.html#downloads). Valida näiteks "android-sdk_rxx.x.x-windows.zip"
