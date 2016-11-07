@@ -7,7 +7,7 @@
 * File -> New -> Import Project...
 * Navigeerida projekti kausta juurde ning avada see ning valida ExperienceSamplingApp
 * Vajutada "OK"
-* Valida Gradle > ExperienceSamplingApp > build > build 
+* Valida Gradle > ExperienceSamplingApp > Tasks > build > build 
 * Oodata, kuni käsk täidetakse, ning seejärel liikuda kausta ...\ExperienceSamplingApplication\ExperienceSamplingApp\app\build\outputs\apk, kus leidub fail app-debug.apk. See fail tuleb kanda omale telefoni sisemällu, ning telefonis navigeerida antud faili juurde ja käivitada see.
 
 **Ilma Android Studiota**
