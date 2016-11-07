@@ -43,7 +43,7 @@
 **Known bugs**
 * Uuringu andmeid peale seda, kui kasutaja on sisse loginud, enam ei uuendata
 * Helitegevuse muutmise aken ei pruugi osades telefonides ekraanile ära mahtuda
-* Kui kasutaja välja logib offlines, olles vahepeal offlines ka sündmusi jooksutanud või küsimustele vastanud, kustutatakse kasutaja syncimata andmed ära
+* Kui kasutaja välja logib offlines, olles vahepeal offlines ka sündmusi jooksutanud või küsimustele vastanud, kustutatakse kasutaja syncimata tulemused ära
 
 ## Back-end:
 
