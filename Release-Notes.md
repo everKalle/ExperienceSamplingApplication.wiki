@@ -38,7 +38,7 @@
 * Rakenduse back-endiga ühendamine
 * Andmete sync (syncitakse hetkel ainult uuringu küsimuste vastuseid ja sündmuste tulemusi)
 * Helitugevuse muutmine
-* Eventide käsitlemine
+* Eventide käsitlemine (kõik peale My Events vaate)
 
 **Known bugs**
 * Uuringu andmeid peale seda, kui kasutaja on sisse loginud, enam ei uuendata
