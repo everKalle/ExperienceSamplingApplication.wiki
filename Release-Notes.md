@@ -35,11 +35,15 @@
 ## Android rakendus:
 
 **Implementeeritud:**
-* _//TODO_
+* Rakenduse back-endiga ühendamine
+* Andmete sync (syncitakse hetkel ainult uuringu küsimuste vastuseid ja sündmuste tulemusi)
+* Helitugevuse muutmine
+* Eventide käsitlemine
 
 **Known bugs**
-* _//TODO_
-
+* Uuringu andmeid peale seda, kui kasutaja on sisse loginud, enam ei uuendata
+* Helitegevuse muutmise aken ei pruugi osades telefonides ekraanile ära mahtuda
+* Kui kasutaja välja logib offlines, olles vahepeal offlines ka sündmusi jooksutanud või küsimustele vastanud, kustutatakse kasutaja syncimata andmed ära
 
 ## Back-end:
 
