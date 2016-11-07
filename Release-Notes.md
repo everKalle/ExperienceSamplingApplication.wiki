@@ -44,6 +44,7 @@
 * Uuringu andmeid peale seda, kui kasutaja on sisse loginud, enam ei uuendata
 * Helitegevuse muutmise aken ei pruugi osades telefonides ekraanile ära mahtuda
 * Kui kasutaja välja logib offlines, olles vahepeal offlines ka sündmusi jooksutanud või küsimustele vastanud, kustutatakse kasutaja syncimata tulemused ära
+* Mõnel seadmel võib heli mitte mängida, kui media volume maas 
 
 ## Back-end:
 
