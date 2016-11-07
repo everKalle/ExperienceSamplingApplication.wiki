@@ -8,7 +8,7 @@
 * Navigeerida projekti kausta juurde ning avada see ning valida ExperienceSamplingApp
 * Vajutada "OK"
 * Valida Gradle > ExperienceSamplingApp > build > build 
-* .apk luuakse kausta ..\ExperienceSamplingApplication\ExperienceSamplingApp\app\build\outputs\apk\
+* Oodata, kuni käsk täidetakse, ning seejärel liikuda kausta ...\ExperienceSamplingApplication\ExperienceSamplingApp\app\build\outputs\apk, kus leidub fail app-debug.apk. See fail tuleb kanda omale telefoni sisemällu, ning telefonis navigeerida antud faili juurde ja käivitada see.
 
 **Ilma Android Studiota**
 * Kõigepeal tuleks tõmmata Android SDK, juhul kui masinas ei ole. Selle saab [siit](https://developer.android.com/studio/index.html#downloads). Valida näiteks "android-sdk_rxx.x.x-windows.zip"
