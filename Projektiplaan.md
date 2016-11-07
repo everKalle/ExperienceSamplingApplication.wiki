@@ -78,10 +78,9 @@
     4. "Event"-i peatamine
 3. Back-end
   1. Uuringu muutmine/kustutamine
-  2. Uute administratiivkontode loomine
-  3. Uuringute ligipääsu jagamine
-  4. Uuringu tulemuste allalaadimine
-  5. Piiratud ligipääsuga uuringutesse osalejate lisamine
+  2. Uuringute ligipääsu jagamine
+  3. Uuringu tulemuste allalaadimine
+  4. Piiratud ligipääsuga uuringutesse osalejate lisamine
 
 ### Iteratsioon 4
 
@@ -99,3 +98,5 @@
   4. Bugide parandused
 3. Back-end
   1. "Nice-to-have" funktsionaalsused - küsimuste tüübid
+  2. Uute administratiivkontode loomine
+  3. Administratiivkonto parooli muutmine
