@@ -12,7 +12,7 @@
 **Ilma Android Studiota**
 * Kõigepeal tuleks tõmmata Android SDK, juhul kui masinas ei ole. Selle saab [siit](https://developer.android.com/studio/index.html#downloads). Valida näiteks "android-sdk_rxx.x.x-windows.zip"
 * Allatõmmatud .zip fail tuleks extractida, soovitavalt hästi ligipääsetavasse kausta.
-* Seejärel tuleks lahtipakitud kaust, ning avada "SDK Manager"
+* Seejärel tuleks lahtipakitud kaust lahti võtta ning avada "SDK Manager"
 * SDK Managerist tuleks installida mõni sobiv Androidi versioon. Soovitavalt näiteks Android 6.0 (API 23), kuid sobivad kõik 15-st hilisemad API versioonid. Et installida tuleb tabelis teha vastav linnuke checkboxi, soovitud Androidi versiooni ette. NB! Et aega ja kõvasti kettaruumi kokku hoida, võib tabelis vastava Android versiooni juurest rippmenüü lahti teha ja valida installeerimiseks ainult "SDK Platform". Seejärel tuleb vajutada "Install N packages". Allalaadimine ja installimine võib võtta omajagu aega.
 * Lisaks tuleb veenduda, et arvutis on installeeritud Java Development Kit (JDK). Seda saab [siit](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html).
 * Kui SDK Manager on vajalikud komponendid alla laadinud, siis tuleb meie Githubi repost kloonida meie projekti lähtekood ja panna see hästi kättesaadavasse kohta. Koodi on võimalik kloonida näiteks SourceTree-ga.
