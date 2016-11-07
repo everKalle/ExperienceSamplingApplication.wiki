@@ -95,7 +95,9 @@
   2. Uuringutega ühinemise funktsionaalsus ("Join Studies" vaade)
   3. Andmete "syncimise" lõpetamine (Uuringu enda andmete uuendamine rakenduses)
   4. Bugide parandused
+  5. UI, unit testid
 3. Back-end
   1. Uute administratiivkontode loomine
   2. Administratiivkonto parooli muutmine
-  3. Lisada erinevate keelte toe
+  3. Lisada erinevate keelte tugi
+  4. UI testid
