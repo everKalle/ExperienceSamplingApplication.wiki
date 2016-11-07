@@ -91,12 +91,11 @@
     2. "My Events" vaade.
     3. Erinevad keeled (võimalus neid lisada)
     4. "Info" nupp "My Studies" vaates, kus oleks näha uuringu tüüpi (public/private) ja uuringu "beepide" algus ja lõppaega.
-    5. Nice-to-have küsimustetüüpide support
-    6. Rohkem teavitushelinaid
+    5. Rohkem teavitushelinaid
   2. Uuringutega ühinemise funktsionaalsus ("Join Studies" vaade)
   3. Andmete "syncimise" lõpetamine (Uuringu enda andmete uuendamine rakenduses)
   4. Bugide parandused
 3. Back-end
-  1. "Nice-to-have" funktsionaalsused - küsimuste tüübid
-  2. Uute administratiivkontode loomine
-  3. Administratiivkonto parooli muutmine
+  1. Uute administratiivkontode loomine
+  2. Administratiivkonto parooli muutmine
+  3. Lisada erinevate keelte toe
