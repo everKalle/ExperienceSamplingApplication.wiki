@@ -1,0 +1,167 @@
+<pre><code>CREATE TABLE `event_results` (
+  `participant_id` int(11) NOT NULL,
+  `event_id` int(11) NOT NULL,
+  `start_time` varchar(128) NOT NULL,
+  `end_time` varchar(128) NOT NULL
+);
+
+CREATE TABLE `participants` (
+  `id` int(11) NOT NULL,
+  `email` varchar(64) NOT NULL,
+  `password` varchar(256) NOT NULL,
+  `token` varchar(64) NOT NULL,
+  `logged_in` int(5) NOT NULL
+);
+
+CREATE TABLE `partipant_to_study` (
+  `participant_id` int(11) NOT NULL,
+  `survey_id` int(11) NOT NULL,
+  `join_date` datetime NOT NULL
+);
+
+CREATE TABLE `survey` (
+  `id` int(11) NOT NULL,
+  `study-title` varchar(45) DEFAULT NULL,
+  `author` int(11) NOT NULL,
+  `study-start-date` datetime DEFAULT NULL,
+  `study-end-date` datetime DEFAULT NULL,
+  `study-duration-for-user` int(11) DEFAULT NULL,
+  `study-beeps-per-day` int(11) DEFAULT NULL,
+  `study-min-time-between-beeps` int(11) DEFAULT NULL,
+  `study-postpone-time` int(11) DEFAULT NULL,
+  `study-allow-postpone` tinyint(1) DEFAULT NULL,
+  `study-language` varchar(45) DEFAULT NULL,
+  `study-is-public` tinyint(1) DEFAULT NULL,
+  `study-beep-start-time` time DEFAULT NULL,
+  `study-beep-end-time` time DEFAULT NULL,
+  `study-duration-time` int(11) DEFAULT NULL
+);
+
+CREATE TABLE `survey_answers` (
+  `participant_id` int(11) NOT NULL,
+  `survey_id` int(11) NOT NULL,
+  `answers` text NOT NULL
+);
+
+CREATE TABLE `survey_custom_event` (
+  `id` int(11) NOT NULL,
+  `survey_id` int(11) NOT NULL,
+  `event-title` varchar(45) DEFAULT NULL,
+  `event-control-time` int(11) DEFAULT NULL,
+  `event-control-time-unit` varchar(45) DEFAULT NULL
+);
+
+CREATE TABLE `survey_question` (
+  `id` int(11) NOT NULL,
+  `survey_id` int(11) NOT NULL,
+  `question-title` text,
+  `question-type` varchar(45) DEFAULT NULL,
+  `question-multichoices` longtext,
+  `question-multichoice-single-choice` tinyint(1) DEFAULT NULL
+);
+
+CREATE TABLE `users` (
+  `id` int(11) NOT NULL,
+  `username` varchar(30) NOT NULL,
+  `password` varchar(100) NOT NULL,
+  `acc_activated` tinyint(1) NOT NULL,
+  `superuser` tinyint(1) NOT NULL
+);
+
+INSERT INTO `users` (`id`, `username`, `password`, `acc_activated`, `superuser`) VALUES
+(1, 'Admin', '057d6ab44a20179a4bb213682beff1ddb9e60f4413e03f0e0df4d84b7b057459', 1, 1);
+
+CREATE TABLE `user_survey_access` (
+  `users_id` int(11) NOT NULL,
+  `survey_id` int(11) NOT NULL
+);
+
+CREATE VIEW `view_event_results` AS select `survey_custom_event`.`survey_id` AS `survey_id`,`participants`.`email` AS `email`,`survey_custom_event`.`event-title` AS `event-title`,`event_results`.`start_time` AS `start_time`,`event_results`.`end_time` AS `end_time` from ((`participants` join `survey_custom_event`) join `event_results`) where ((`event_results`.`event_id` = `survey_custom_event`.`id`) and (`event_results`.`participant_id` = `participants`.`id`)) ;
+
+CREATE VIEW `view_participant_surveys` AS select `participants`.`id` AS `p_id`,`partipant_to_study`.`join_date` AS `join_date`,`survey`.`id` AS `id`,`survey`.`study-title` AS `study-title`,`survey`.`study-start-date` AS `study-start-date`,`survey`.`study-end-date` AS `study-end-date`,`survey`.`study-duration-for-user` AS `study-duration-for-user`,`survey`.`study-beeps-per-day` AS `study-beeps-per-day`,`survey`.`study-beep-start-time` AS `study-beep-start-time`,`survey`.`study-beep-end-time` AS `study-beep-end-time`,`survey`.`study-min-time-between-beeps` AS `study-min-time-between-beeps`,`survey`.`study-postpone-time` AS `study-postpone-time`,`survey`.`study-allow-postpone` AS `study-allow-postpone`,`survey`.`study-language` AS `study-language`,`survey`.`study-is-public` AS `study-is-public`,`survey`.`study-duration-time` AS `study-duration-time` from ((`participants` join `partipant_to_study`) join `survey`) where ((`partipant_to_study`.`participant_id` = `participants`.`id`) and (`partipant_to_study`.`survey_id` = `survey`.`id`)) ;
+
+CREATE VIEW `view_survey_answers` AS select `survey_answers`.`survey_id` AS `survey_id`,`participants`.`email` AS `email`,`survey_answers`.`answers` AS `answers` from (`survey_answers` join `participants`) where (`survey_answers`.`participant_id` = `participants`.`id`) ;
+
+CREATE VIEW `view_survey_participant`  AS  select `participants`.`id` AS `participant_id`,`participants`.`email` AS `email`,`survey`.`id` AS `survey_id` from (`participants` join `survey`) where exists(select 1 from `partipant_to_study` where ((`partipant_to_study`.`participant_id` = `participants`.`id`) and (`partipant_to_study`.`survey_id` = `survey`.`id`))) ;
+
+CREATE VIEW `view_survey_shared`  AS  select `users`.`id` AS `users_id`,`survey`.`id` AS `survey_id`,`survey`.`author` AS `author`,`survey`.`study-title` AS `study-title`,`survey`.`study-start-date` AS `study-start-date`,`survey`.`study-end-date` AS `study-end-date`,`survey`.`study-is-public` AS `study-is-public` from (`users` join `survey`) where exists(select 1 from `user_survey_access` where ((`user_survey_access`.`users_id` = `users`.`id`) and (`user_survey_access`.`survey_id` = `survey`.`id`))) ;
+
+CREATE VIEW `view_survey_share_names`  AS  select `survey`.`id` AS `survey_id`,`users`.`id` AS `users_id`,`users`.`username` AS `username` from (`survey` join `users`) where exists(select 1 from `user_survey_access` where ((`user_survey_access`.`users_id` = `users`.`id`) and (`user_survey_access`.`survey_id` = `survey`.`id`))) ;
+
+ALTER TABLE `event_results`
+  ADD KEY `participant_id` (`participant_id`),
+  ADD KEY `event_id` (`event_id`);
+
+ALTER TABLE `participants`
+  ADD PRIMARY KEY (`id`);
+
+ALTER TABLE `partipant_to_study`
+  ADD UNIQUE KEY `participant_id` (`participant_id`,`survey_id`),
+  ADD KEY `survey_id` (`survey_id`);
+
+ALTER TABLE `survey`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `fk_survey_users_idx` (`author`);
+
+ALTER TABLE `survey_answers`
+  ADD KEY `participant_id` (`participant_id`),
+  ADD KEY `survey_id` (`survey_id`);
+
+ALTER TABLE `survey_custom_event`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `fk_survey_custom_event_survey1_idx` (`survey_id`);
+
+ALTER TABLE `survey_question`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `fk_survey_question_survey1_idx` (`survey_id`);
+
+ALTER TABLE `users`
+  ADD PRIMARY KEY (`id`),
+  ADD UNIQUE KEY `username_UNIQUE` (`username`);
+
+ALTER TABLE `user_survey_access`
+  ADD PRIMARY KEY (`users_id`,`survey_id`),
+  ADD KEY `fk_users_has_survey_survey1_idx` (`survey_id`),
+  ADD KEY `fk_users_has_survey_users1_idx` (`users_id`);
+
+ALTER TABLE `participants`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
+ALTER TABLE `survey`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
+ALTER TABLE `survey_custom_event`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
+ALTER TABLE `survey_question`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
+ALTER TABLE `users`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=25;
+
+ALTER TABLE `event_results`
+  ADD CONSTRAINT `event_results_ibfk_1` FOREIGN KEY (`participant_id`) REFERENCES `participants` (`id`),
+  ADD CONSTRAINT `event_results_ibfk_2` FOREIGN KEY (`event_id`) REFERENCES `survey_custom_event` (`id`);
+
+ALTER TABLE `partipant_to_study`
+  ADD CONSTRAINT `partipant_to_study_ibfk_1` FOREIGN KEY (`participant_id`) REFERENCES `participants` (`id`),
+  ADD CONSTRAINT `partipant_to_study_ibfk_2` FOREIGN KEY (`survey_id`) REFERENCES `survey` (`id`);
+
+ALTER TABLE `survey`
+  ADD CONSTRAINT `fk_survey_users` FOREIGN KEY (`author`) REFERENCES `users` (`id`) ON UPDATE CASCADE;
+
+ALTER TABLE `survey_answers`
+  ADD CONSTRAINT `survey_answers_ibfk_1` FOREIGN KEY (`participant_id`) REFERENCES `participants` (`id`),
+  ADD CONSTRAINT `survey_answers_ibfk_2` FOREIGN KEY (`survey_id`) REFERENCES `survey` (`id`);
+
+ALTER TABLE `survey_custom_event`
+  ADD CONSTRAINT `fk_survey_custom_event_survey1` FOREIGN KEY (`survey_id`) REFERENCES `survey` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
+
+ALTER TABLE `survey_question`
+  ADD CONSTRAINT `fk_survey_question_survey1` FOREIGN KEY (`survey_id`) REFERENCES `survey` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
+
+ALTER TABLE `user_survey_access`
+  ADD CONSTRAINT `fk_users_has_survey_survey1` FOREIGN KEY (`survey_id`) REFERENCES `survey` (`id`) ON DELETE NO ACTION ON UPDATE NO ACTION,
+  ADD CONSTRAINT `fk_users_has_survey_users1` FOREIGN KEY (`users_id`) REFERENCES `users` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
+
+</code></pre>
