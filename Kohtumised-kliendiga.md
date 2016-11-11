@@ -74,3 +74,11 @@ Kohtumisel käsitlesime järgmiseid teemasid:
 * Uuringu muutmisel peaks olema võimalik kõike muuta kui uuring pole veel alanud. Vastasel juhul küsimusi/sündmusi lisada ei saa
 * Korraga peaks saama käivitada ühe sündmuse uuringust. (Erinevatest uuringutest võivad aga sündmused korraga toimuda)
 * Hilisem võimalik lisafunktsionaalsus (mitte aine raames): kasutaja saab endale seada eesmärgid kujul "Jooksen nädalas 3 korda" ning rakendus tuletab seda meelde kasutajale.
+
+***
+
+**11.11.16** - 20 minutit
+
+Kohtumisel käsitlesime järgmiseid teemasid:
+* CSV-faili eraldaja võib jääda samaks, aga võiks korra r-ga testida, kas seal loodud csv-faili importimine töötab.
+* Uuringuga taasühinemine võib olla lubatud. Kui uuring on kasutaja jaoks piiratud ajaga, siis peaks uuringu lõpp olema alati sõltuv esialgsest ühinemisajast (st kui uuringu kestvus kasutaja jaoks on 5 päeva, ning kasutaja lahkub uuringust teisel päeval ja pärast seda taasühineb kaks päeva pärast uuringust lahkumist, siis ta osaleb uuringus veel ainult ühe päeva)
