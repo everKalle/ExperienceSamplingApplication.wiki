@@ -8,7 +8,7 @@
 ## Code review
 There was one flaw found in the code:
 * Line 92 in maps.js: `colToggable = colToggable || true` will always set the value of _colToggable_ to **_true_** even if the function `maps.buildLegend` is called with this argument being **_false_**.          
-If I understand correctly your intention is to set the value of _colToggable_ to **_true_** if the function `maps.buildLegend` is called with no arguments. In that case, the more suitable code would be:        
+If I understand correctly your intention is to set the value of _colToggable_ to **_true_** if the function `maps.buildLegend` is called with no arguments. In that case, more suitable code would be:        
 `if( typeof colToggable == 'undefined' ) {
     colToggable = true
 }`  
