@@ -5,3 +5,8 @@
 * If user imports GeoJSON data and then clicks on "Delete areas" and then clicks on "Select areas", it still deletes areas instead of selecting them, when clicking on areas.
 
 * If user imports GeoJSON data and then clicks on "Select areas", selects some area and then clicks "Delete areas", it only manages to delete the selected area, not others (It seems you have to click "Delete areas" twice to delete other areas).
+
+All of these behaviours were observed on the example page, provided by the authors and also on our own test page (which was in fact very similar to the provided example page).
+
+## Code review
+//todo
