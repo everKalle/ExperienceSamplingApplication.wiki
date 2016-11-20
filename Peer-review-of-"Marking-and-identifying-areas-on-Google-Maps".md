@@ -16,7 +16,7 @@ If I understand correctly your intention is to set the value of _colToggable_ to
 ***
 
 ## Installation test
-There was one problem I ran into while following the installation guide guide. On step 3 the guide says to include the function name `initalize` as the callback with the example being:           
+There was one problem I ran into while following the installation guide. On step 3 the guide says to include the function name `initalize` as the callback with the example being:           
 * `<script async defer src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY_GOES_HERE&libraries=geometry&callback=initialize"></script>`          
 
 This exact code did not work and instead I had to use:             
