@@ -1,6 +1,6 @@
 ## Observed bugs and/or odd behaviour
 
-* If user clicks on "Delete areas" and then clicks on "Create new area", the user can successfully create an area, but if he/she clicks on it, it is deleted, as if the the "Delete" mode is still active. This might just be a problem with the example page or maybe this behaviour is intended, but then the page should show an indication to which mode is currently active.
+* If user clicks on "Delete areas" and then clicks on "Create new area", the user can successfully create an area, but if he/she clicks on it, it is deleted, as if the the "Delete" mode is still active. This might just be a problem with the example page or maybe this behaviour is intended, but then the page should show an indication to which mode is currently active, so that there would be less confusion.
 
 * If user imports GeoJSON data and then clicks on "Delete areas" and then clicks on "Select areas", it still deletes areas instead of selecting them, when clicking on areas.
 
