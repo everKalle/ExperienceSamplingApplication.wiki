@@ -26,7 +26,7 @@ Tere tulemast Kogemuse väljavõtte meetodi rakenduse wikisse.
 
 ***
 
-[Projekti "Marking and identifying areas on Google Maps" peer review](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Projekti-%22Marking-and-identifying-areas-on-Google-Maps%22-peer-review)
+[Projekti "Marking and identifying areas on Google Maps" peer review](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Peer-review-of-%22Marking-and-identifying-areas-on-Google-Maps%22)
 
 ***
 
