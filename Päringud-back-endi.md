@@ -160,3 +160,24 @@
 * `'success'` - konto on edukalt loodud ja salvestatud andmebaasi
 * `'exists'` - antud e-maili aadressiga konto juba eksisteerib
 * `'nothing'` - mõni sisendväli on tühi
+
+***
+
+## Osaleja konto parooli muutmine
+
+**Aadress**      
+`https://experiencesampling.herokuapp.com/index.php/participant/change_password`
+
+**Päringu tüüp**        
+`POST`
+
+
+**Sisend**
+* `'token'`
+* `'new_password'` - uus parool hashitud kujul
+* `'old_password'` - vana parool hashitud kujul
+
+**Väljund**
+* `'success'` - parool on andmebaasis edukalt muudetud
+* `'invalid'` - token ja/või vana parool on valed
+* `'nothing'` - mõni sisendväli on tühi
