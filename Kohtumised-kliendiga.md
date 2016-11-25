@@ -82,3 +82,11 @@ Kohtumisel käsitlesime järgmiseid teemasid:
 Kohtumisel käsitlesime järgmiseid teemasid:
 * CSV-faili eraldaja võib jääda samaks, aga võiks korra r-ga testida, kas seal loodud csv-faili importimine töötab.
 * Uuringuga taasühinemine võib olla lubatud. Kui uuring on kasutaja jaoks piiratud ajaga, siis peaks uuringu lõpp olema alati sõltuv esialgsest ühinemisajast (st kui uuringu kestvus kasutaja jaoks on 5 päeva, ning kasutaja lahkub uuringust teisel päeval ja pärast seda taasühineb kaks päeva pärast uuringust lahkumist, siis ta osaleb uuringus veel ainult ühe päeva)
+
+***
+
+**25.11.16** - 15 minutit
+
+Kohtumisel käsitlesime järgmiseid teemasid:
+* Näitasime uusi back-endi ja Androidi rakenduse funktsionaalsusi
+* Uuringute andmete/uute privaatsete uuringute saamise jaoks võiks olla "My Studies" all nupp "Update"/"Refresh" vms
