@@ -12,13 +12,13 @@ dead Code - some files have huge chunks of code that is commented out Ex. MainAc
 > Again a valid point, will be fixed by the 4th iteration
            
 design issue - empty file SyncStudyDataTask.java
-> Was a class yet to be implemented. But the point is fair, the file should have not existed in the reviewed commit as it served no purpose.
+> Was a class yet to be implemented. But the point is fair, the file should have not existed in the reviewed commit as it served no purpose. _//TODO: Android team please confirm, this might not be totally accurate_
 
 # Installation test
 ## Android
 [...] build failed to build the project. I asked the team, got a small fix where i had to add       
 `android { lintOptions { abortOnError false } }` [...]
-> //TODO: Android team, please comment on this, I don't have enough knowledge about said subject.
+> _//TODO: Android team, please comment on this, I don't have enough knowledge about said subject._
 
 ## BackEND
 Guide did not open XAMPP download page when clicking on XAMPP, instead opend the same page i was on.
@@ -34,4 +34,4 @@ Got it to run but had 3 php errors on screen. Not fatal errors so got to use the
 ## Android
 
 Alarm volume tab has no exit button, is my setting saved when I click off the popup or no?(it did save)
-> Valid point. A confirm/OK button should be added to the popup. //TODO: Android team, modify this when said issue is fixed.
+> Valid point. A confirm/OK button should be added to the popup. _//TODO: Android team, modify this when said issue is fixed._
