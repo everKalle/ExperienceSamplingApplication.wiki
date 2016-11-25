@@ -28,7 +28,7 @@ Apache did not start. Fixed it by closeing Skype.
 > While this is not a direct problem with our application, I guess it might be useful to point said conflict out in the build guide.
 
 Got it to run but had 3 php errors on screen. Not fatal errors so got to use the webapp
-> The php errors are a valid concern, though it would be useful if you had provided the error descriptions and/or screenshots of said errors, as currently I have no idea what caused them.
+> The php errors are a valid concern, though it would be useful if you had provided the error descriptions and/or screenshots of said errors, as currently I have no idea what they were or what caused them.
 
 # Acceptance test
 ## Android
