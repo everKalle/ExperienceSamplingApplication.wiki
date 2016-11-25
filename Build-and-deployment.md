@@ -25,7 +25,7 @@
 
 **Lokaalselt**
 
-* Installeerida [XAMPP]() vaikimisi seadetega
+* Installeerida [XAMPP](https://www.apachefriends.org/download.html) vaikimisi seadetega
 * Käivitada XAMPP Control Panelis Apache ja MySQL moodulid
 * Kloonitud projektist liigutada kaust `BackEnd` kausta `xampp\htdocs\`
 * Avada brauseris `localhost/phpmyadmin`
