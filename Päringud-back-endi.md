@@ -54,6 +54,7 @@
 * `'invalid_study'` - antud `study_id`-ga uuringut ei eksisteeri
 * `'invalid_token'` - kasutaja tuvastamine ebaõnnestus
 * `'nothing'` - mõni sisendväli on tühi
+* `'dberror'` - andmebaasi lisamisel tekkis viga - siin üldiselt tähendab, et osaleja juba on osalejate nimekirjas
 
 ***
 
@@ -74,6 +75,7 @@
 * `'invalid_study'` - antud `study_id`-ga uuringut ei eksisteeri
 * `'invalid_token'` - kasutaja tuvastamine ebaõnnestus
 * `'nothing'` - mõni sisendväli on tühi
+* `'dberror'` - andmebaasist eemaldamisel tekkis viga - siin üldiselt tähendab, et osaleja tegelikult ei ole osalejate nimekirjas
 
 ***
 
@@ -97,6 +99,7 @@
 * `'invalid_study'` - antud `study_id`-ga uuringut ei eksisteeri
 * `'invalid_token'` - kasutaja tuvastamine ebaõnnestus
 * `'nothing'` - mõni sisendväli on tühi
+* `'dberror'` - tulemuste salvestamisel andmebaasi tekkis viga
 
 ***
 
@@ -119,6 +122,7 @@
 * `'invalid_event'` - antud `event_id`-ga sündmust ei eksisteeri
 * `'invalid_token'` - kasutaja tuvastamine ebaõnnestus
 * `'nothing'` - mõni sisendväli on tühi
+* `'dberror'` - tulemuste salvestamisel andmebaasi tekkis viga
 
 ***
 
