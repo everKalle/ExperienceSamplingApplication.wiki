@@ -87,10 +87,9 @@
 1. Valideerimine ja verifitseerimine
 2. Android    
   1. Võimalikud "Nice-to-have" funktsionaalsused
-    1. GPS koordinaatide salvestamine Eventide puhul
-    2. "My Events" vaade.
-    3. Erinevad keeled (võimalus neid lisada)
-    4. "Info" nupp "My Studies" vaates, kus oleks näha uuringu tüüpi (public/private) ja uuringu "beepide" algus ja lõppaega.
+    1. "My Events" vaade.
+    2. Erinevad keeled (võimalus neid lisada)
+    3. "Info" nupp "My Studies" vaates, kus oleks näha uuringu tüüpi (public/private) ja uuringu "beepide" algus ja lõppaega.
     5. Rohkem teavitushelinaid
   2. Uuringutega ühinemise funktsionaalsus ("Join Studies" vaade)
   3. Andmete "syncimise" lõpetamine (Uuringu enda andmete uuendamine rakenduses)
