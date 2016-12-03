@@ -90,3 +90,15 @@ Kohtumisel käsitlesime järgmiseid teemasid:
 Kohtumisel käsitlesime järgmiseid teemasid:
 * Näitasime uusi back-endi ja Androidi rakenduse funktsionaalsusi
 * Uuringute andmete/uute privaatsete uuringute saamise jaoks võiks olla "My Studies" all nupp "Update"/"Refresh" vms
+
+***
+
+**03.12.16** - 35 minutit
+
+Kohtumisel käsitlesime järgmiseid teemasid:
+* Näitasime uusi back-endi ja Androidi rakenduse funktsionaalsusi
+* Kasutajad peaks saama uuringutega ühineda juba enne uuringu algust, lihtsalt küsimusi ei esitata enne alguskuupäeva
+* Muuta osalejate lisamise ja adminitega uuringu jagamise osa kohad, uuringu info peaks nende kohal asuma
+* Uuringus osalejate ja adminitega jagamise panelid peaks olema peidetavad
+* Hea oleks kui saaks palju osalejaid korraga lisada (eg komadega eraldatud e-mailid saaks mingisse tekstikasti _paste_-da ja kõik need lisataks osalejateks)
+* Androidi rakendus võiks e-maili aadressi meelde jätta (st et see oleks uuesti sisse logimisel eeltäidetud)
