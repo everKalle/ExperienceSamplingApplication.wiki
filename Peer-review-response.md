@@ -34,4 +34,4 @@ Got it to run but had 3 php errors on screen. Not fatal errors so got to use the
 ## Android
 
 Alarm volume tab has no exit button, is my setting saved when I click off the popup or no?(it did save)
-> Valid point. A confirm/OK button should be added to the popup. _//TODO: Android team, modify this when said issue is fixed._
+> Valid point. An OK and a cancel button will be added to the popup.
