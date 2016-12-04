@@ -47,11 +47,6 @@ Testitav avab piiksu kuuldes teadeteriba ning valib vastava uuringu teates Ok.  
 |      3        |    12 sek     | 
 |      4        |     7 sek     |
 |      5        |     9 sek     |
-Testitav 1     27 sek
-Testitav 2     12 sek
-Testitav 3     12 sek
-Testitav 4     7 sek
-Testitav 5     9 sek
 ## Ilmenud probleemid 
 Ühele testitavale valmistas raskusi teadete riba avamine - proovis puudutusega avada, kuid tuli alla tõmmata.
 Ülejäänud testijate jaoks tundus see olevat lihtne ülesanne ning neil ei tekkinudki probleeme. 
