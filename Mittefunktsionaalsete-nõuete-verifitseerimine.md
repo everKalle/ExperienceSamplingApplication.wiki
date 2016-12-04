@@ -1,15 +1,17 @@
 ### Android
 
-Üldinfo:
+## Üldinfo
 Kokku sooritati 2 testi 5 isiku peal. Testisime ainult usability nõudeid. 3 inimest olid vanuses 30-50 ja ülejäänud 2 olid vanuses 18-30. Kõik testitavad olid nutitelefonide kasutajad, mis on niikuinii antud rakenduse kasutamisel eelduseks.
 Esmalt avasime testitavate jaoks rakenduses help vaate ning lasime neil selle läbi lugeda, et nad oleksid rakenduse olemusega testidega alustades kursis. 
 Seejärel seletasime neile, mida nad tegema peavad. Me ei maininud ajalimiidi olemasolu ega seda, et tuleks võimalikult kiiresti tegutseda. Ajamõõtmiseks kasutasime telefonide stoppereid.
 
 # Sellest, et kasutaja jaoks huvi pakkuvaid uuringuid ei ole, peab kasutaja teada saama vähemalt 2 minuti jooksul peale uuringute otsimise alustamist
 
-Kirjeldus: Palusime testitavatel otsida üles uuring nimega „Jakobi uuring“, mis oli ka tegelikult olemas.
+## Kirjeldus  
+Palusime testitavatel otsida üles uuring nimega „Jakobi uuring“, mis oli ka tegelikult olemas.
 Algne seisund: Testitavatel oli rakendus lahti ning sisse logida polnud enam tarvis (My Studies vaates). Testkontol polnud ühtegi aktiivset uuringut. 
-Edukas stsenaarium: Testitav avab navigatsiooni menüü ning valib sealt Join Studies. Avanevas vaates tuleb sisestada tekstikasti kas terve uuringu nimi või osa sellest, ühtegi  vaikevalikut vaates muuta vaja ei ole.
+## Edukas stsenaarium 
+Testitav avab navigatsiooni menüü ning valib sealt Join Studies. Avanevas vaates tuleb sisestada tekstikasti kas terve uuringu nimi või osa sellest, ühtegi  vaikevalikut vaates muuta vaja ei ole.
 Seejärel ilmuvad uuringu tulemused, kus peab ka sees olema Jakobi uuring.
 Tulemused:
 Testitav 1    37 sek
