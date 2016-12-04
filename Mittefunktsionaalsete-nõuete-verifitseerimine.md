@@ -13,7 +13,14 @@ Algne seisund: Testitavatel oli rakendus lahti ning sisse logida polnud enam tar
 ## Edukas stsenaarium 
 Testitav avab navigatsiooni menüü ning valib sealt Join Studies. Avanevas vaates tuleb sisestada tekstikasti kas terve uuringu nimi või osa sellest, ühtegi  vaikevalikut vaates muuta vaja ei ole.
 Seejärel ilmuvad uuringu tulemused, kus peab ka sees olema Jakobi uuring.
-## Tulemused
+## Tulemused 
+| Testitav      | Aeg           |
+| ------------- |:-------------:|
+|      1        |    37 sek     |
+|      2        |    40 sek     |
+|      3        | 1 min 11 sek  | 
+|      4        | 1 min 18 sek  |
+|      5        |    53 sek     |
 Testitav 1    37 sek
 Testitav 2    40 sek
 Testitav 3   1 min 1 sek
