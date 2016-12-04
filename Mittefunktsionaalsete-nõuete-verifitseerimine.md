@@ -31,16 +31,26 @@ Kahel testitaval võttis küllatki kaua aega navigatsiooni menüü leidmine (20-
 Kõige rohkem aega võttis otsimise vaatega tutvumine, kus on küllaltki palju valikuid ja filtreid. Üldiselt erilisi probleeme ei tekkinud ning testitavad lõpetasid kõvasti kiiremini.
 
 # Kasutajal ei tohi esimesel korral küsimustiku avamine võtta rohkem kui 20 sekundit, arvestades aega küsimustiku notification'i ilmumisest ja eeldades, et kasutajal on soov küsimustikule vastata ning kasutaja on tutvunud rakenduse help vaatega (või siis juba teab, et küsimustiku saab avada teadete alt).
-Kirjeldus: Palusime testitavatel piiksu kuulmise järel lahti võtta uuringu küsimustik.
+
+## Kirjeldus Palusime testitavatel piiksu kuulmise järel lahti võtta uuringu küsimustik. 
 Algne seisund: Rakendus oli juba testkontoga sees ning sellel kontol oli üks aktiivne uuring nimega „1mintime“. Testimise ajal oli rakendus taustal.
-Edukas stsenaarium: Testitav avab piiksu kuuldes teadeteriba ning valib vastava uuringu teates Ok.  Seejärel avaneb küsimustik.
-Tulemused:
+## Edukas stsenaarium
+Testitav avab piiksu kuuldes teadeteriba ning valib vastava uuringu teates Ok.  Seejärel avaneb küsimustik.
+## Tulemused
+| Testitav      | Aeg           |
+| ------------- |:-------------:|
+|      1        |    27 sek     |
+|      2        |    12 sek     |
+|      3        |    12 sek     | 
+|      4        |     7 sek     |
+|      5        |     9 sek     |
 Testitav 1     27 sek
 Testitav 2     12 sek
 Testitav 3     12 sek
 Testitav 4     7 sek
 Testitav 5     9 sek
-Ilmenud probleemid: Ühele testitavale valmistas raskusi teadete riba avamine - proovis puudutusega avada, kuid tuli alla tõmmata.
+## Ilmenud probleemid 
+Ühele testitavale valmistas raskusi teadete riba avamine - proovis puudutusega avada, kuid tuli alla tõmmata.
 Ülejäänud testijate jaoks tundus see olevat lihtne ülesanne ning neil ei tekkinudki probleeme. 
 
 
