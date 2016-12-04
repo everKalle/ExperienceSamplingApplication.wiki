@@ -18,7 +18,7 @@ design issue - empty file SyncStudyDataTask.java
 ## Android
 [...] build failed to build the project. I asked the team, got a small fix where i had to add       
 `android { lintOptions { abortOnError false } }` [...]
-> _//TODO: Android team, please comment on this, I don't have enough knowledge about said subject._
+> It seemed to work for us without these lines, hard to say what may have caused this issue. This step will be added to the build section.
 
 ## BackEND
 Guide did not open XAMPP download page when clicking on XAMPP, instead opend the same page i was on.
