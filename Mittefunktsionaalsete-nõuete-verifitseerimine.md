@@ -1,10 +1,40 @@
 ### Android
 
-Kokku sooritati 2 testi 5 isiku peal. Testisime ainult usability nõudeid. 
-
-
+Üldinfo:
+Kokku sooritati 2 testi 5 isiku peal. Testisime ainult usability nõudeid. 3 inimest olid vanuses 30-50 ja ülejäänud 2 olid vanuses 18-30. Kõik testitavad olid nutitelefonide kasutajad, mis on niikuinii antud rakenduse kasutamisel eelduseks.
+Esmalt avasime testitavate jaoks rakenduses help vaate ning lasime neil selle läbi lugeda, et nad oleksid rakenduse olemusega testidega alustades kursis. 
+Seejärel seletasime neile, mida nad tegema peavad. Me ei maininud ajalimiidi olemasolu ega seda, et tuleks võimalikult kiiresti tegutseda. Ajamõõtmiseks kasutasime telefonide stoppereid.
 
 # Sellest, et kasutaja jaoks huvi pakkuvaid uuringuid ei ole, peab kasutaja teada saama vähemalt 2 minuti jooksul peale uuringute otsimise alustamist
+
+Kirjeldus: Palusime testitavatel otsida üles uuring nimega „Jakobi uuring“, mis oli ka tegelikult olemas.
+Algne seisund: Testitavatel oli rakendus lahti ning sisse logida polnud enam tarvis (My Studies vaates). Testkontol polnud ühtegi aktiivset uuringut. 
+Edukas stsenaarium: Testitav avab navigatsiooni menüü ning valib sealt Join Studies. Avanevas vaates tuleb sisestada tekstikasti kas terve uuringu nimi või osa sellest, ühtegi  vaikevalikut vaates muuta vaja ei ole.
+Seejärel ilmuvad uuringu tulemused, kus peab ka sees olema Jakobi uuring.
+Tulemused:
+Testitav 1    37 sek
+Testitav 2    40 sek
+Testitav 3   1 min 1 sek
+Testitav 4   1 min 18 sek
+Testitav 5   53 sek
+Ilmenenud probleemid:
+Kahel testitaval võttis küllatki kaua aega navigatsiooni menüü leidmine (20-30 sek), teised leidsid selle väga kiiresti (3-5 sek).
+1 testitav kasutas nutitelefoni back nuppu liiga palju, mistõttu sulges testi käigus 2 korda rakenduse.
+Kõige rohkem aega võttis otsimise vaatega tutvumine, kus on küllaltki palju valikuid ja filtreid. Üldiselt erilisi probleeme ei tekkinud ning testitavad lõpetasid kõvasti kiiremini.
+
+# Kasutajal ei tohi esimesel korral küsimustiku avamine võtta rohkem kui 20 sekundit, arvestades aega küsimustiku notification'i ilmumisest ja eeldades, et kasutajal on soov küsimustikule vastata ning kasutaja on tutvunud rakenduse help vaatega (või siis juba teab, et küsimustiku saab avada teadete alt).
+Kirjeldus: Palusime testitavatel piiksu kuulmise järel lahti võtta uuringu küsimustik.
+Algne seisund: Rakendus oli juba testkontoga sees ning sellel kontol oli üks aktiivne uuring nimega „1mintime“. Testimise ajal oli rakendus taustal.
+Edukas stsenaarium: Testitav avab piiksu kuuldes teadeteriba ning valib vastava uuringu teates Ok.  Seejärel avaneb küsimustik.
+Tulemused:
+Testitav 1     27 sek
+Testitav 2     12 sek
+Testitav 3     12 sek
+Testitav 4     7 sek
+Testitav 5     9 sek
+Ilmenud probleemid: Ühele testitavale valmistas raskusi teadete riba avamine - proovis puudutusega avada, kuid tuli alla tõmmata.
+Ülejäänud testijate jaoks tundus see olevat lihtne ülesanne ning neil ei tekkinudki probleeme. 
+
 
 
 ### Backend
