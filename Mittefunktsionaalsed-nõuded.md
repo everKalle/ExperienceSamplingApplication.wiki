@@ -9,6 +9,7 @@
 5. Peale sisse logimist peab iga sätte muutmiseni jõudma maksimaalselt 3 puudutusega
 6. Sellest, et kasutaja jaoks huvi pakkuvaid uuringuid ei ole, peab kasutaja teada saama vähemalt 2 minuti jooksul peale uuringute otsimise alustamist
 7. Peale seda kui kasutaja vajutab nupule, nõustumaks küsimustikule vastama, peaks kasutaja ette vastav küsimustik ilmuma vähemalt 5 sekundiga.
+8. Kasutajal ei tohi küsimustiku avamine võtta rohkem kui X sekundit, arvestades aega küsimustiku notification ilmumisest ja eeldades, et kasutajal on soov küsimustikule vastata.
 
 ## Back-end (Veebirakendus)
 
