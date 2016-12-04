@@ -12,7 +12,7 @@ dead Code - some files have huge chunks of code that is commented out Ex. MainAc
 > Again a valid point, will be fixed by the 4th iteration
            
 design issue - empty file SyncStudyDataTask.java
-> Was a class yet to be implemented. But the point is fair, the file should have not existed in the reviewed commit as it served no purpose. _//TODO: Android team please confirm, this might not be totally accurate_
+> Was a class yet to be implemented. But the point is fair, the file should have not existed in the reviewed commit as it served no purpose. The file will have a purpose by the end of the 4th iteration.
 
 # Installation test
 ## Android
