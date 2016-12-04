@@ -10,7 +10,7 @@ Seejärel seletasime neile, mida nad tegema peavad. Me ei maininud ajalimiidi ol
 
 # Sellest, et kasutaja jaoks huvi pakkuvaid uuringuid ei ole, peab kasutaja teada saama vähemalt 2 minuti jooksul peale uuringute otsimise alustamist
 
-## Kirjeldus  
+## Kirjeldus
 Palusime testitavatel otsida üles uuring nimega „Jakobi uuring“, mis oli ka tegelikult olemas.
 Algne seisund: Testitavatel oli rakendus lahti ning sisse logida polnud enam tarvis (My Studies vaates). Testkontol polnud ühtegi aktiivset uuringut. 
 ## Edukas stsenaarium 
@@ -32,7 +32,8 @@ Kõige rohkem aega võttis otsimise vaatega tutvumine, kus on küllaltki palju v
 
 # Kasutajal ei tohi esimesel korral küsimustiku avamine võtta rohkem kui 20 sekundit, arvestades aega küsimustiku notification'i ilmumisest ja eeldades, et kasutajal on soov küsimustikule vastata ning kasutaja on tutvunud rakenduse help vaatega (või siis juba teab, et küsimustiku saab avada teadete alt).
 
-## Kirjeldus Palusime testitavatel piiksu kuulmise järel lahti võtta uuringu küsimustik. 
+## Kirjeldus 
+Palusime testitavatel piiksu kuulmise järel lahti võtta uuringu küsimustik. 
 Algne seisund: Rakendus oli juba testkontoga sees ning sellel kontol oli üks aktiivne uuring nimega „1mintime“. Testimise ajal oli rakendus taustal.
 ## Edukas stsenaarium
 Testitav avab piiksu kuuldes teadeteriba ning valib vastava uuringu teates Ok.  Seejärel avaneb küsimustik.
