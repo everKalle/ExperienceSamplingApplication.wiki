@@ -1,6 +1,6 @@
 ### Android
 
-Kokku sooritati 2 test 5 isiku peal. Testisime ainult usability nõudeid. 
+Kokku sooritati 2 testi 5 isiku peal. Testisime ainult usability nõudeid. 
 
 
 
