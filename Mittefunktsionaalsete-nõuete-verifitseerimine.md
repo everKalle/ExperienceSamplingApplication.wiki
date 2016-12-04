@@ -12,7 +12,8 @@ Seejärel seletasime neile, mida nad tegema peavad. Me ei maininud ajalimiidi ol
 
 ## Kirjeldus
 Palusime testitavatel otsida üles uuring nimega „Jakobi uuring“, mis oli ka tegelikult olemas.
-Algne seisund: Testitavatel oli rakendus lahti ning sisse logida polnud enam tarvis (My Studies vaates). Testkontol polnud ühtegi aktiivset uuringut. 
+## Algne seisund
+Testitavatel oli rakendus lahti ning sisse logida polnud enam tarvis (My Studies vaates). Testkontol polnud ühtegi aktiivset uuringut. 
 ## Edukas stsenaarium 
 Testitav avab navigatsiooni menüü ning valib sealt Join Studies. Avanevas vaates tuleb sisestada tekstikasti kas terve uuringu nimi või osa sellest, ühtegi  vaikevalikut vaates muuta vaja ei ole.
 Seejärel ilmuvad uuringu tulemused, kus peab ka sees olema Jakobi uuring.
