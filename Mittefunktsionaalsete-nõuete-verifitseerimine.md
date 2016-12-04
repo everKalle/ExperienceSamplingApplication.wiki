@@ -21,14 +21,10 @@ Seejärel ilmuvad uuringu tulemused, kus peab ka sees olema Jakobi uuring.
 |      3        | 1 min 11 sek  | 
 |      4        | 1 min 18 sek  |
 |      5        |    53 sek     |
-Testitav 1    37 sek
-Testitav 2    40 sek
-Testitav 3   1 min 1 sek
-Testitav 4   1 min 18 sek
-Testitav 5   53 sek
-Ilmenenud probleemid:
-Kahel testitaval võttis küllatki kaua aega navigatsiooni menüü leidmine (20-30 sek), teised leidsid selle väga kiiresti (3-5 sek).
-1 testitav kasutas nutitelefoni back nuppu liiga palju, mistõttu sulges testi käigus 2 korda rakenduse.
+
+## Ilmenenud probleemid 
+Kahel testitaval võttis küllatki kaua aega navigatsiooni menüü leidmine (20-30 sek), teised leidsid selle väga kiiresti (3-5 sek). 
+1 testitav kasutas nutitelefoni back nuppu liiga palju, mistõttu sulges testi käigus 2 korda rakenduse. 
 Kõige rohkem aega võttis otsimise vaatega tutvumine, kus on küllaltki palju valikuid ja filtreid. Üldiselt erilisi probleeme ei tekkinud ning testitavad lõpetasid kõvasti kiiremini.
 
 # Kasutajal ei tohi esimesel korral küsimustiku avamine võtta rohkem kui 20 sekundit, arvestades aega küsimustiku notification'i ilmumisest ja eeldades, et kasutajal on soov küsimustikule vastata ning kasutaja on tutvunud rakenduse help vaatega (või siis juba teab, et küsimustiku saab avada teadete alt).
