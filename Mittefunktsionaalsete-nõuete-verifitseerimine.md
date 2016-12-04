@@ -35,7 +35,8 @@ Kõige rohkem aega võttis otsimise vaatega tutvumine, kus on küllaltki palju v
 
 ## Kirjeldus 
 Palusime testitavatel piiksu kuulmise järel lahti võtta uuringu küsimustik. 
-Algne seisund: Rakendus oli juba testkontoga sees ning sellel kontol oli üks aktiivne uuring nimega „1mintime“. Testimise ajal oli rakendus taustal.
+## Algne seisund 
+Rakendus oli juba testkontoga sees ning sellel kontol oli üks aktiivne uuring nimega „1mintime“. Testimise ajal oli rakendus taustal.
 ## Edukas stsenaarium
 Testitav avab piiksu kuuldes teadeteriba ning valib vastava uuringu teates Ok.  Seejärel avaneb küsimustik.
 ## Tulemused
