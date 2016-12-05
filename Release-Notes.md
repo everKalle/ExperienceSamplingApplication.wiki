@@ -82,4 +82,5 @@ Siin ei ole tegelikult tegu veaga, kuna aeg on käsitsi muudetud oluliselt väik
 * Keelte tugi
 
 **Known bugs**      
-* _Puuduvad_
+* Uuringutes osalejate arv ja administraatorite arv, kellega uuring on jagatud, ei uuenda aktiivselt. Vajalik lehe taaslaadimine.       
+![](http://i.imgur.com/RORA1y4.png)
