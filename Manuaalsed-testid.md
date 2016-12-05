@@ -47,23 +47,20 @@ Samuti küsitakse kinnitust:
 Uuring eemaldatakse koos teatega:
 ![Leave3](http://i.imgur.com/oVkXcll.png)
 4. Kasutaja peab saama näha kõiki oma aktiivseid uuringuid
-Pic ülevalt
+![aktiivne](http://i.imgur.com/cfdPbI3.png)
 5. Kasutaja peab saama uue küsimuste sessiooni alguses märguande
 Uue küsimuste sessiooni alguses tuleb kasutajale teadeteribasse teade, kus on valikud „ok“, „refuse“ ja „postpone“
-Pic 5_1
-
+![Marguanne1](http://i.imgur.com/e9zG94L.png)
 Kui kasutaja vajutab „ok“, siis avaneb küsimustik:
-Pic 5_2
-Kui kasutaja vajutab „refuse“, siis kaob teade lihtsalt ära:
-Pic 5_3
-Kui kasutaja valib „Postpone“, siis kaob teade ära, kuid ilmub taas nagu „ok“ puhul „postpone“ aja möödudes
+![Marguanne2](http://i.imgur.com/kvk0Uz7.png)
+Kui kasutaja vajutab „refuse“, siis kaob teade lihtsalt ära.
+Kui kasutaja valib „Postpone“, siis kaob teade ära, kuid ilmub vaade nagu „ok“ puhul „postpone“ aja möödudes.
 6. Kasutaja peab saama küsimustele vastata:
 Kasutaja saab liikuda edasi kasutades next nuppu:
-Pic 6_1
-Küsimusi on mitut tüüpi – nii vabatekstiga kui ka valikvastustega:
-Picid
-Küsimustele vastamise lõpetamiseks tuleb vajutada submit või cancel (kui ei tahagi midagi serverile saata):
-Pic 6_2 
+ eelmine pilt
+Küsimusi on mitut tüüpi – nii vabatekstiga kui ka valikvastustega. Küsimustele vastamise lõpetamiseks tuleb vajutada submit või cancel (kui ei tahagi midagi serverile saata):
+![Kysimustik2]([img]http://i.imgur.com/L7fzTPO.png[/img])
+
 7. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale seadme väljalülitamise järgset sisselülitamist 
 Ka peale taaskäivitamist on rakendus aktiivne, aktiivsete uuringute teated endiselt ilmuvad:
 
