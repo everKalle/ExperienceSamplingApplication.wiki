@@ -50,10 +50,67 @@ Testitav avab piiksu kuuldes teadeteriba ning valib vastava uuringu teates Ok.  
 ## Ilmenud probleemid 
 Ühele testitavale valmistas raskusi teadete riba avamine - proovis puudutusega avada, kuid tuli alla tõmmata.
 Ülejäänud testijate jaoks tundus see olevat lihtne ülesanne ning neil ei tekkinudki probleeme. 
+      
+       
 
-
-
+***
+      
+       
 ### Backend
 
 # Uuringute listi ja -sisu päringutele vastamine
+
+Testitud on kahte päringut:
+* Avalike uuringute listi päring `https://experiencesampling.herokuapp.com/index.php/study/get_public_studies`
+* Ühe kasutaja uuringu päring `https://experiencesampling.herokuapp.com/index.php/study/get_participant_studies`
+
+Järgnevatel piltidel vaadeldakse peamiselt `Throughput` veergu.
+
+##Testid testserveris
+Kuna testserveris kasutatava andmebaasi (ClearDB) plaan on üsna limiteeritud ja ei luba korraga üle kümne ühenduse, siis sai seal teha ainult väga piiratud mahuga teste.       
+       
+###Testimisel kasutatud andmed
+* Avalike uuringute listis oli testide teostamisel 23 avalikku uuringut
+* Testitud kasutaja osales kahes uuringus
+* 5 kasutajat
+* Iga kasutaja teeb 20 päringut
+
+###Avalike uuringute listi päring
 ![Serveris avalikud uuringud](http://i.imgur.com/mhfU7Us.png)
+
+###Ühe kasutaja uuringute listi päring
+![Serveris kasutaja uuringud](http://i.imgur.com/rP7kl97.png)
+
+##Testid lokaalselt     
+       
+###Testid 1: Testimisel kasutatud andmed
+* Avalike uuringute listis oli testide teostamisel 23 avalikku uuringut
+* Testitud kasutaja osales kahes uuringus
+* 50 kasutajat
+* Iga kasutaja teeb 10 päringut
+
+###Avalike uuringute listi päring
+![Lokaalselt avalikud uuringud 50/10](http://i.imgur.com/R9y6wh2.png)
+
+###Ühe kasutaja uuringute listi päring
+![Serveris kasutaja uuringud 50/10](http://i.imgur.com/nLgamGR.png)
+
+###Mõlemad päringud korraga
+![Serveris kasutaja uuringud 50/10](http://i.imgur.com/Vv2ewqE.png)
+
+***
+
+###Testid 2: Testimisel kasutatud andmed
+* Avalike uuringute listis oli testide teostamisel 23 avalikku uuringut
+* Testitud kasutaja osales kahes uuringus
+* 100 kasutajat
+* Iga kasutaja teeb 20 päringut
+
+###Avalike uuringute listi päring
+![Lokaalselt avalikud uuringud 100/20](http://i.imgur.com/3QNaemn.png)
+
+###Ühe kasutaja uuringute listi päring
+![Serveris kasutaja uuringud 100/20](http://i.imgur.com/IBHpfWY.png)
+
+###Mõlemad päringud korraga
+![Serveris kasutaja uuringud 100/20](http://i.imgur.com/gQmR3Y8.png)
