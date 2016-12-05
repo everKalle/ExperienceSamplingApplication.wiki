@@ -61,3 +61,25 @@
 Osade eksisteerivate uuringute juures näeb minimaalne aeg piiksude vahel vigane välja:
 ![](http://i.imgur.com/qMJEBxz.png)
 Siin ei ole tegelikult tegu veaga, kuna aeg on käsitsi muudetud oluliselt väiksemaks (testimise lihtsustamiseks) kui tegelikult uuringu loomisel võimalik.
+
+***
+
+# 4. Iteratsioon
+
+## Android rakendus:
+
+**Implementeeritud:**
+* ???
+
+**Known bugs**
+* ???
+
+## Back-end:
+
+**Implementeeritud:**
+* Uuringute täieliku muutmise võimalus
+* Uute administratiivkontode loomine
+* Keelte tugi
+
+**Known bugs**      
+_Puuduvad_
