@@ -100,6 +100,17 @@ süsteemi teavitusteala, kus on nähtaval selle sündmusenimelien teavitus, mill
 
 ### F10 - Kasutaja peab saama seadistada nn "piiksuvaba" perioodi, mille jooksul kasutajale ei saadeta teadete ribasse teateid ega käivitata ühtegi alarmi
 
+Kasutaja vajutab rakenduse "Action bari" peal paremal üleval piiksuvabade perioodide seadistamise nupule, mille järel avatakse dialoogiaken, kus leidub 
+vastav kasutajaliides, mille abil piiksuvabu perioodi luua ning olemasolevaid muuta saab. Kasutaja vajutab nupule "Add new", misjärel näidatakse 
+kasutajale akent, kus ta saab valida endale sobiva algus ja lõppaja. Sobivad valikud tehtud, vajutab kasutaja nupule "Set", mille järel on näha 
+piiksuvabade perioodide aknas vastavat perioodi. Selle perioodi toimimine on testitud, kasutades uuringut, ning sättides piiksuvaba periood kindlale ajale, 
+samal ajal jälgides ja veendudes, et sellel perioodil tõesti küsimuste teavitusi kasutajale ei näidata.
+
+![beeps1](http://i.imgur.com/r7IrFUl.png)
+![beeps2](http://i.imgur.com/cApmZld.png)
+![beeps3](http://i.imgur.com/u0yjjOw.png)
+![beeps4](http://i.imgur.com/o2NPEmM.png)
+
 ### F11 - Kasutajal peab olema võimalik konfigureerida küsimustiku algust tähistavat alarmi
 
 
