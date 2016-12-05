@@ -16,6 +16,8 @@ Tere tulemast Kogemuse väljavõtte meetodi rakenduse wikisse.
 
 [Mittefunktsionaalsed nõuded](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Mittefunktsionaalsed-n%C3%B5uded)
 
+[Mittefunktsionaalsete nõuete verifitseerimine](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Mittefunktsionaalsete-n%C3%B5uete-verifitseerimine)
+
 [Back-Endi mockupid](https://app.moqups.com/ever.kalle@gmail.com/SvCL1pgwdw/view)
 
 [Androidi mockupid](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Androidi-mockupid)
@@ -27,6 +29,8 @@ Tere tulemast Kogemuse väljavõtte meetodi rakenduse wikisse.
 ***
 
 [Projekti "Marking and identifying areas on Google Maps" peer review](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Peer-review-of-%22Marking-and-identifying-areas-on-Google-Maps%22)
+
+[Peer review response](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Peer-review-response)
 
 ***
 
