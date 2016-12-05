@@ -14,6 +14,8 @@ Tere tulemast Kogemuse väljavõtte meetodi rakenduse wikisse.
 
 [Funktsionaalsed nõuded](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Funktsionaalsed-n%C3%B5uded)
 
+[Manuaalsed testid](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Manuaalsed-testid)
+
 [Mittefunktsionaalsed nõuded](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Mittefunktsionaalsed-n%C3%B5uded)
 
 [Mittefunktsionaalsete nõuete verifitseerimine](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Mittefunktsionaalsete-n%C3%B5uete-verifitseerimine)
