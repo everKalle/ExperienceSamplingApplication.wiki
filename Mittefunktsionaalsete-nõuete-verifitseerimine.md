@@ -54,3 +54,6 @@ Testitav avab piiksu kuuldes teadeteriba ning valib vastava uuringu teates Ok.  
 
 
 ### Backend
+
+# Uuringute listi ja -sisu päringutele vastamine
+![Serveris avalikud uuringud](http://i.imgur.com/mhfU7Us.png)
