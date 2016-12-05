@@ -92,7 +92,7 @@ andmebaasi jälgimisega back-end poolel.
 
 Kasutaja ajab kõigepealt navigatsioonimenüüst "My Studies" vaate, kui juba lahti pole ning vajutab mõnel olemasoleva uuringu juures 
 nupule "Event", mille järel avatakse dialoogiaken, kust kasutaja valib sobiva sündmuse ning vajutab "Start". Seejärel avab kasutaja
-süsteemi teavitusteala, kus on nähtaval selle sündmusenimelien teavitus, mille kõrval on näha jooksmas aega. 
+süsteemi teavitusteala, kus on nähtaval selle sündmusenimeline teavitus, mille kõrval on näha jooksmas aega. 
 
 ![events1](http://i.imgur.com/r7IrFUl.png)
 ![events2](http://i.imgur.com/pp2F1lv.png)
@@ -113,10 +113,13 @@ samal ajal jälgides ja veendudes, et sellel perioodil tõesti küsimuste teavit
 
 ### F11 - Kasutajal peab olema võimalik konfigureerida küsimustiku algust tähistavat alarmi
 
+Kasutaja valib navigatsioonimenüüst "Settings" vaate ning avab mitmeid valikuaknaid. Alustuseks alarmi tüüp, seejärel alarmi toon (helin) ning lõpuks alarmi helitugevus.
 
-
-
-
+![settings1](http://i.imgur.com/OBuoTRq.png)
+![settings2](http://i.imgur.com/73lJz9Y.png)
+![settings3](http://i.imgur.com/5M151Ag.png)
+![settings4](http://i.imgur.com/Cyvi5lh.png)
+![settings5](http://i.imgur.com/33wZ7Bt.png)
 
 # Backend
 
