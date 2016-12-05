@@ -1,6 +1,6 @@
 # Android
 
-1. ### Kasutaja peab saama rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli 
+1.### Kasutaja peab saama rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli 
 Esmalt avaneb kasutajale selline vaade:
 
 ![Login1](http://i.imgur.com/8I3oTed.png)
