@@ -81,7 +81,7 @@ Küsimusi on mitut tüüpi – nii vabatekstiga kui ka valikvastustega. Küsimus
 ![Kysimustik2](http://i.imgur.com/L7fzTPO.png)
 
 ### F7 - Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale seadme väljalülitamise järgset sisselülitamist 
-Ka peale taaskäivitamist on rakendus aktiivne, aktiivsete uuringute teated endiselt ilmuvad.
+Ka peale taaskäivitamist on rakendus aktiivne, aktiivsete uuringute teated ilmuvad endiselt.
 
 ### F8 - Ajutiselt peab rakendus andmed salvestama telefoni mällu ning saatma need kas kord päevas või otsekohe peale andmete kogumist veebiserverile
 
