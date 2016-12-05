@@ -69,10 +69,16 @@ Siin ei ole tegelikult tegu veaga, kuna aeg on käsitsi muudetud oluliselt väik
 ## Android rakendus:
 
 **Implementeeritud:**
-* ???
+* Lõpetatud ja parandatud uuringute andmete uuendamine serverist
+* Implementeeritud My Events vaade
+* Lisatud parem tagasinupu (backbutton) tugi rakendusele
+* Implementeeritud parooli vahetamise funktsionaalsus
+* Implementeeritud uuringuga liitumine otse rakendusest, koos filtreerimise ja sõneotsinguga
+* Mitmeid bugfixe
+
 
 **Known bugs**
-* ???
+* Kui taustal toimunud uuringu andmete uuendamise tõttu on uuringu mõned andmed muutunud ja kui kasutajal on samal ajal My Studies vaade lahti, siis seda vaadet automaatselt uue infoga ei uuendata (vaates sinise nupu kaudu uuringute uuendamisel aga kajastatakse uus info kohe vaates)
 
 ## Back-end:
 
