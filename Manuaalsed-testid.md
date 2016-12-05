@@ -83,9 +83,24 @@ Küsimusi on mitut tüüpi – nii vabatekstiga kui ka valikvastustega. Küsimus
 ### F7 - Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale seadme väljalülitamise järgset sisselülitamist 
 Ka peale taaskäivitamist on rakendus aktiivne, aktiivsete uuringute teated endiselt ilmuvad:
 
+### F8 - Ajutiselt peab rakendus andmed salvestama telefoni mällu ning saatma need kas kord päevas või otsekohe peale andmete kogumist veebiserverile
 
+See nõue on täidetud, kuid visuaalset kinnitust sellele saada on keerulisem. Kehtivus on kontrollitud logi-sõnumitega Androidi poolel ja 
+andmebaasi jälgimisega back-end poolel.
 
+### F9 - Kasutaja peab saama mõõta erinevate uuringtes määratud sündmuste aega
 
+Kasutaja ajab kõigepealt navigatsioonimenüüst "My Studies" vaate, kui juba lahti pole ning vajutab mõnel olemasoleva uuringu juures 
+nupule "Event", mille järel avatakse dialoogiaken, kust kasutaja valib sobiva sündmuse ning vajutab "Start". Seejärel avab kasutaja
+süsteemi teavitusteala, kus on nähtaval selle sündmusenimelien teavitus, mille kõrval on näha jooksmas aega. 
+
+![events1](http://i.imgur.com/r7IrFUl.png)
+![events2](http://i.imgur.com/pp2F1lv.png)
+![events3](http://i.imgur.com/xwzXxJb.png)
+
+### F10 - Kasutaja peab saama seadistada nn "piiksuvaba" perioodi, mille jooksul kasutajale ei saadeta teadete ribasse teateid ega käivitata ühtegi alarmi
+
+### F11 - Kasutajal peab olema võimalik konfigureerida küsimustiku algust tähistavat alarmi
 
 
 
