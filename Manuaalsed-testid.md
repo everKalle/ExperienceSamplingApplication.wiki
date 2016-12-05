@@ -93,3 +93,71 @@ Ka peale taaskäivitamist on rakendus aktiivne, aktiivsete uuringute teated endi
 
 
 # Backend
+
+###1. Administraatoril peab olema võimalik rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli      
+1. Logimise vaade:          
+![](http://i.imgur.com/TBFgCi8.png)
+2. Peale sisse logimist avatakse uuringute listi vaade:          
+![](http://i.imgur.com/bSqrCAZ.png)
+
+###2. Ülemkontol (Super-administraatoril) peab olema võimalik luua uusi kontosid
+1. On võimalik luua konto e-maili aadressi põhjal:       
+![](http://i.imgur.com/Kgzxamp.png)
+![](http://i.imgur.com/rohtjI4.png)
+2. Sisestatud e-mailile saadetakse järgnev kiri:        
+![](http://i.imgur.com/VHJb3AR.png)
+3. Kirjas olevale lingile klikkides avaneb konto aktiveerimine:       
+![](http://i.imgur.com/QXWxjGn.png)
+4. Pärast parooli sisestamist on konto aktiveeritud:       
+![](http://i.imgur.com/48fhu9p.png)
+
+###3. Administraatoril peab olema võimalik luua uut uuringut        
+Uuringu loomine         
+![](http://i.imgur.com/mJrDyCN.png)
+3.1. Administraatoril peab olema võimalik lisada uuringusse küsimusi          
+Küsimuste lisamine:          
+![](http://i.imgur.com/nfjemjJ.png)
+3.2. Administraatoril peab olema võimalik lisada uuringusse sündmusi           
+Sündmuste lisamine           
+![](http://i.imgur.com/PDSpumq.png)              
+Loodud uuring:
+![](http://i.imgur.com/wxVcNEz.png)
+
+###4. Administraatoril peab olema võimalik oma uuringuid muuta 
+1. Uuringu muutmiseks on uuringu vaate lõpus olemas nupud:        
+![](http://i.imgur.com/cmSEyfT.png)
+2. Uuringu muutmise vaade on identne loomise vaatega, välja arvatud "Ainult seaded ja tekst" variandis, kus küsimuste ja sündmuste muutmise vaade on järgnev:        
+![](http://i.imgur.com/HWdo8MY.png)
+3. Uuring enne muutmist:          
+![](http://i.imgur.com/koLKSzK.png)
+4. Uuring pärast muutmist:         
+![](http://i.imgur.com/4mFKLjF.png)
+
+###5. Administraatoril peab olema võimalik oma uuringuid kustutada 
+1. Uuringu kustutamiseks on uuringu vaate lõpus nupp:          
+![](http://i.imgur.com/zipRMDS.png)
+2. Nupul klikkides palutakse uuringu kustutamine kinnitada:           
+![](http://i.imgur.com/yTTJoSS.png)
+
+###6. Administraatoril peab olema võimalik anda teis(te)le administraatori(de)le ligipääs oma uuringule 
+1. Uuringu vaate juures on selle jaoks sektsioon, siinjuures on juba kasutajale "Teine kasutaja" ligipääs antud:          
+![](http://i.imgur.com/xIwaJCJ.png)
+2. Nime kasti kirjutades antakse nimekiri kõigist sisestatud sõnega sobivatest nimedest:           
+![](http://i.imgur.com/Wjrd98i.png)
+
+###7. Administraatoril peab olema võimalik laadida uuringu tulemused alla CSV failina
+1. Uuringu vaate juures on sektsioon, kus saab laadida CSV failina alla küsimustike vastused/sündmuste tulemused:          
+![](http://i.imgur.com/muV2DGO.png)
+2. Küsimuste vastuste CSV-fail avatud Excelis:           
+![](http://i.imgur.com/xuAM7QE.png)
+3. Sündmuste tulemuste CSV-fail avatud Excelis:           
+![](http://i.imgur.com/XewylDm.png)
+
+###8. Administraatoril peab olema võimalik lisada piiratud ligipääsuga uuringu(te)sse osalejaid e-maili aadressi abil 
+1. Uuringu vaate juures on selle jaoks sektsioon, siinjuures on juba "test@gmail.com" osalejaks lisatud:          
+![](http://i.imgur.com/Khh646K.png)
+2. Nime kasti kirjutades antakse nimekiri kõigist sisestatud sõnega sobivatest e-maili aadressidest:           
+![](http://i.imgur.com/JvMgDvX.png)
+
+###9. Rakendus peab võimaldama järgnevaid päringuid: [Päringud back-endi](https://github.com/everKalle/ExperienceSamplingApplication/wiki/P%C3%A4ringud-back-endi)        
+_Testitud läbi Androidi rakenduse testimise_
