@@ -34,16 +34,18 @@ Uuringuga ühinemisel küsitakse ka kinnitust:
 Peale uuringutega ühinemist on uued uuringud kasutaja My Studies vaates:
 
 ![join6](http://i.imgur.com/cfdPbI3.png)
-3. Kasutaja peab saama uuringutest lahkuda
-Uuringust lahkumine käib läbi My Studies vaate:
 
-![Leave1]()
+### F3 - Kasutaja peab saama uuringutest lahkuda
+
+Uuringust lahkumine käib läbi My Studies vaate, kasutades Quit nuppu:
+
+![Leave1](http://i.imgur.com/sFan90P.png)
 
 Samuti küsitakse kinnitust:
-![Leave2]()
+![Leave2](http://i.imgur.com/s95W3Rz.png)
 
 Uuring eemaldatakse koos teatega:
-![Leave3]()
+![Leave3](http://i.imgur.com/oVkXcll.png)
 4. Kasutaja peab saama näha kõiki oma aktiivseid uuringuid
 Pic ülevalt
 5. Kasutaja peab saama uue küsimuste sessiooni alguses märguande
