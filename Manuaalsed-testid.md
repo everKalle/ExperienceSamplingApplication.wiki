@@ -4,32 +4,32 @@
 Esmalt avaneb kasutajale selline vaade:
 ![Login1](http://i.imgur.com/8I3oTed.png)
 Kui kasutaja sisestas aga vigase parooli, siis tuleb selle kohta ka teade:
-Pic2
+![Login2](http://i.imgur.com/a1OU5zK.png)
 Ning vigase emaili sisestamisel saab selliste teate:
-Pic3
+![Login3](http://i.imgur.com/RRpsyFS.png)
 
 2. Kasutaja peab saama uuringutega liituda (mitmega)
 Uuringutega liitumiseks peab kasutaja valima navigatsiooni menüüst Join Studies:
-Pic 2.1
+![join1](http://i.imgur.com/wipKaFe.png)
 Seejärel avaneb vaade, kus saab uuringuid otsida nii nimepidi kui ka filtreid kasutades. Antud näites otsitakse uuringut, mille nimes esineb sõna uuring
-Pic2.2
+![join2](http://i.imgur.com/eTDEBOx.png)
 Peale vajalike andmete sisestamist tuleb kerida vaates alla ning vajutada Search
-Pic 2.3
+![join3](http://i.imgur.com/Od6yzut.png)
 Avaneb otsingutulemuste vaade, mis võimaldab ühineda mitme uuringuga:
-Pic 2.4
+![join4](http://i.imgur.com/QCraQHZ.png)
 Uuringuga ühinemisel küsitakse ka kinnitust:
-Pic 2.5
-	Peale uuringutega ühinemist on uued uuringud kasutaja My Studies vaates:
-	Pic 2.6
+![join5](http://i.imgur.com/U3DJ34w.png)
+Peale uuringutega ühinemist on uued uuringud kasutaja My Studies vaates:
+![join6](http://i.imgur.com/cfdPbI3.png)
 3. Kasutaja peab saama uuringutest lahkuda
 Uuringust lahkumine käib läbi My Studies vaate:
-Pic 3.1
+![Leave1]()
 
 Samuti küsitakse kinnitust:
-Pic 3.2
+![Leave2]()
 
 Uuring eemaldatakse koos teatega:
-Pic 3.3
+![Leave3]()
 4. Kasutaja peab saama näha kõiki oma aktiivseid uuringuid
 Pic ülevalt
 5. Kasutaja peab saama uue küsimuste sessiooni alguses märguande
