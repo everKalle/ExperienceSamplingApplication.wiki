@@ -42,7 +42,7 @@ Tegemist on kahe rakendusega:
 9. Kasutaja peab saama mõõta erinevate uuringtes määratud sündmuste aega [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#s%C3%BCndmused-eduka-stsenaariumi-puhul-10) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/41)
 10. Kasutaja peab saama seadistada nn "piiksuvaba" perioodi, mille jooksul kasutajale ei saadeta teadete ribasse teateid ega käivitata ühtegi alarmi [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-8-piiksuvaba-perioodi-seadistamine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/36)
 11. Kasutajal peab olema võimalik konfigureerida küsimustiku algust tähistavat alarmi [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-9-k%C3%BCsimustiku-algust-t%C3%A4histava-alarmi-muutmine) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/37)
-~~12. Kasutajal peab olema võimalik valida teine keel (näiteks eesti, inglise, saksa) [Use Case](https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-10-keele-valik) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/40)~~
+~~12. Kasutajal peab olema võimalik valida teine keel (näiteks eesti, inglise, saksa) [Use Case]~~(https://github.com/everKalle/ExperienceSamplingApplication/wiki/Android-rakenduse-use-case'id#use-case-uc-a-10-keele-~~valik) / [Issue] (https://github.com/everKalle/ExperienceSamplingApplication/issues/40)~~
 ~~13. Kasutaja nõustumisel peab rakendus kasutaja GPS-koordinaate salvestama~~
 
 
