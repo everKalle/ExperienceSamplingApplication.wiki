@@ -59,7 +59,7 @@ Kui kasutaja valib „Postpone“, siis kaob teade ära, kuid ilmub vaade nagu �
 Kasutaja saab liikuda edasi kasutades next nuppu:
  eelmine pilt
 Küsimusi on mitut tüüpi – nii vabatekstiga kui ka valikvastustega. Küsimustele vastamise lõpetamiseks tuleb vajutada submit või cancel (kui ei tahagi midagi serverile saata):
-![Kysimustik2]([img]http://i.imgur.com/L7fzTPO.png[/img])
+![Kysimustik2](http://i.imgur.com/L7fzTPO.png)
 
 7. Kui kasutaja võtab mingist uuringust osa, siis peab rakendus pidevalt töötama ning taaskäivituma peale seadme väljalülitamise järgset sisselülitamist 
 Ka peale taaskäivitamist on rakendus aktiivne, aktiivsete uuringute teated endiselt ilmuvad:
