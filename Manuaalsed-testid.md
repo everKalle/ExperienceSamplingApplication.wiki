@@ -90,7 +90,7 @@ andmebaasi jälgimisega back-end poolel.
 
 ### F9 - Kasutaja peab saama mõõta erinevate uuringtes määratud sündmuste aega
 
-Kasutaja ajab kõigepealt navigatsioonimenüüst "My Studies" vaate, kui juba lahti pole ning vajutab mõnel olemasoleva uuringu juures 
+Kasutaja avab kõigepealt navigatsioonimenüüst "My Studies" vaate, kui juba lahti pole ning vajutab mõnel olemasoleva uuringu juures 
 nupule "Event", mille järel avatakse dialoogiaken, kust kasutaja valib sobiva sündmuse ning vajutab "Start". Seejärel avab kasutaja
 süsteemi teavitusteala, kus on nähtaval selle sündmusenimeline teavitus, mille kõrval on näha jooksmas aega. 
 
