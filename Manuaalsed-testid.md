@@ -1,6 +1,6 @@
 # Android
 
-1. ### Kasutaja peab saama rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli 
+### F1 - Kasutaja peab saama rakendusse sisse logida kasutades tuvastuseks e-maili aadressi ja parooli 
 Esmalt avaneb kasutajale selline vaade:
 
 ![Login1](http://i.imgur.com/8I3oTed.png)
@@ -13,7 +13,7 @@ Ning vigase emaili sisestamisel saab selliste teate:
 
 ![Login3](http://i.imgur.com/RRpsyFS.png)
 
-2. Kasutaja peab saama uuringutega liituda (mitmega)
+### F2 - Kasutaja peab saama uuringutega liituda (mitmega)
 Uuringutega liitumiseks peab kasutaja valima navigatsiooni menüüst Join Studies:
 
 ![join1](http://i.imgur.com/wipKaFe.png)
