@@ -82,4 +82,4 @@ Siin ei ole tegelikult tegu veaga, kuna aeg on käsitsi muudetud oluliselt väik
 * Keelte tugi
 
 **Known bugs**      
-_Puuduvad_
+* _Puuduvad_
