@@ -4,6 +4,8 @@ Toode valmis nelja iteratsiooni järel. Igal iteratsioonil olime tihedas kontakt
 ## Mida me oleks pidanud teistmoodi tegema
 Me oleks pidanud esimestel kohtumistel kliendiga rohkem detaile välja selgitama, sest siis oleks kulunud vähem aega funktsionaalsuse muutmiseks ning projektisiseste muudatuste tegemiseks. Heroku ja Greenhouse CI kasutamine ei olnud võib-olla kõige parem idee, sest nendega ilmnes väga palju probleeme, mis aeglustas arendusprotsessi.
 
+## Millised otsused oleks tulnud millistel etappidel teha
+
 ## Ilmnenud muudatused
 Ootamatult tuli meie jaoks ühe projektikaaslase lahkumine, mille järel tegeles back-end’i kallal ainult üks tiimi liige ning kõigi liikmete töö muutus veidike mahukamaks 
 
