@@ -2,7 +2,7 @@
 Toode valmis nelja iteratsiooni järel. Igal iteratsioonil olime tihedas kontaktis kliendiga, kelle pidevast tagasisidest lähtudes tegime projektis vajalikke muudatusi (nii nõuetes kui ka juba implementeeritud funktsionaalsuse osas). Igal iteratsioonil lähtusime hindamiskriteeriumitest ning tagasime, et iteratsiooni lõpuks oleks kõik vajalik ja nõutud olemas. Viimase iteratsiooni järel tegime veel kliendi soovil paar väikest muudatust nii androidi kui ka back-end’i poole peal.
 
 ## Mida me oleks pidanud teistmoodi tegema
-Me oleks pidanud esimestel kohtumistel kliendiga rohkem detaile välja selgitama, sest siis oleks kulunud vähem aega funktsionaalsuse muutmiseks ning projektisiseste muudatuste tegemiseks. Heroku ja Greenhouse CI kasutamine ei olnud võib-olla kõige parem idee, sest nendega ilmnes väga palju probleeme, mis aeglustasid arendusprotsessi.
+Me oleks pidanud esimestel kohtumistel kliendiga rohkem detaile välja selgitama, sest siis oleks kulunud vähem aega funktsionaalsuse muutmiseks ning projektisiseste muudatuste tegemiseks. Heroku ja Greenhouse CI kasutamine ei olnud võib-olla kõige parem idee, sest nendega ilmnes väga palju probleeme, mis aeglustas arendusprotsessi.
 
 ## Ilmnenud muudatused
 Ootamatult tuli meie jaoks ühe projektikaaslase lahkumine, mille järel tegeles back-end’i kallal ainult üks tiimi liige ning kõigi liikmete töö muutus veidike mahukamaks 
