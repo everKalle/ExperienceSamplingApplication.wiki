@@ -5,7 +5,7 @@ Toode valmis nelja iteratsiooni järel. Igal iteratsioonil olime tihedas kontakt
 Me oleks pidanud esimestel kohtumistel kliendiga rohkem detaile välja selgitama, sest siis oleks kulunud vähem aega funktsionaalsuse muutmiseks ning projektisiseste muudatuste tegemiseks. Heroku ja Greenhouse CI kasutamine ei olnud võib-olla kõige parem idee, sest nendega ilmnes väga palju probleeme, mis aeglustas arendusprotsessi.
 
 ## Millised otsused oleks tulnud millistel etappidel teha
-//TODO
+Me oleks pidanud androidi poole peal tegema suuremaid disaini otsuseid teisel etapil, sest hiljem tuli halbade valikute tõttu teha koodis päris palju muudatusi teha. Oleks pidanud static väljade asemel asju SQLite andmebaasis hoidma  ja kasutama preference'id.
 
 ## Millega võib rahul olla
 Üldiselt saime enda arvates küllaltki hästi hakkama arvestades asjaolu, et tegime suurema osa projektist kolmekesi. Võib öelda, et tööde jaotus oli päris hea (2 inimest androidi kallal ja 1 back-end’i kallal), sest viimase iteratsiooni lõpuks saime mõlemas osas kõik vajaliku enam-vähem tehtud. Samuti võib rahul olla omandatud oskustega (androidi arendajatel ei olnud varasemast erilist kogemust androidi arendusega).
