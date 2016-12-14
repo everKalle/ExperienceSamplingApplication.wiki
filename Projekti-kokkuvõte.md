@@ -14,4 +14,4 @@ Me oleks pidanud androidi poole peal tegema suuremaid disaini otsuseid teisel et
 Ootamatult tuli meie jaoks ühe projektikaaslase lahkumine, mille järel tegeles back-end’i kallal ainult üks tiimi liige ning kõigi liikmete töö muutus veidike mahukamaks. 
 
 ## Kliendi arvamus ja edasised plaanid
-//TODO
+Klient pole tagasisidet veel andnud
