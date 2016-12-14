@@ -11,7 +11,7 @@ Me oleks pidanud androidi poole peal tegema suuremaid disaini otsuseid teisel et
 Üldiselt saime enda arvates küllaltki hästi hakkama arvestades asjaolu, et tegime suurema osa projektist kolmekesi. Võib öelda, et tööde jaotus oli päris hea (2 inimest androidi kallal ja 1 back-end’i kallal), sest viimase iteratsiooni lõpuks saime mõlemas osas kõik vajaliku enam-vähem tehtud. Samuti võib rahul olla omandatud oskustega (androidi arendajatel ei olnud varasemast erilist kogemust androidi arendusega).
 
 ## Ilmnenud muudatused
-Ootamatult tuli meie jaoks ühe projektikaaslase lahkumine, mille järel tegeles back-end’i kallal ainult üks tiimi liige ning kõigi liikmete töö muutus veidike mahukamaks 
+Ootamatult tuli meie jaoks ühe projektikaaslase lahkumine, mille järel tegeles back-end’i kallal ainult üks tiimi liige ning kõigi liikmete töö muutus veidike mahukamaks. 
 
 ## Kliendi arvamus ja edasised plaanid
 //TODO
