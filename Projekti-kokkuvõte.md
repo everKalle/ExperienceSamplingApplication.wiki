@@ -14,4 +14,5 @@ Me oleks pidanud androidi poole peal tegema suuremaid disaini otsuseid teisel et
 Ootamatult tuli meie jaoks ühe projektikaaslase lahkumine, mille järel tegeles back-end’i kallal ainult üks tiimi liige ning kõigi liikmete töö muutus veidike mahukamaks. 
 
 ## Kliendi arvamus ja edasised plaanid
-Klient pole tagasisidet veel andnud
+Klient on loodud rakendusega üldiselt väga rahul: "Üldiselt olen väga rahul - rakendus näeb hea välja ja seda on lihtne kasutada, st nii androidi pool kui ka administreerimisliides."         
+Edasi on plaanis rakendust veidi intensiivsemalt katsetada ning pärast seda hakata seda kohe reaalsete uuringute läbiviimiseks kasutama.
